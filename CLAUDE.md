@@ -1,0 +1,33 @@
+# Tết Nhà Mình — hướng dẫn cho Claude
+
+## Người dùng & kênh
+- Người dùng nói tiếng Việt → luôn trả lời tiếng Việt, **ngắn, dạng gạch đầu dòng**, không dài dòng.
+- Muốn đi **từng bước**: làm đúng việc được yêu cầu, không tự lên kế hoạch lớn khi chưa được hỏi.
+- Kênh TikTok Affiliate **"Tết Nhà Mình"** — Tết Nguyên đán Đinh Mùi 2027, **mùng 1 = 06/02/2027**.
+  Bio: "🌸 Tết là để về, nhà là để thương. 🧧 Mang hương Tết đến mọi nhà." Giọng kênh: ấm áp, "nhà mình", gia đình.
+- Đối thủ tham khảo: @tetnayconseve2026 — video đếm ngược / thông tin kéo view mạnh (10K–2M), video gắn giỏ view thấp.
+- Nội dung làm bằng AI: **hình bằng AI video (Kling / Veo / Hailuo…)**, **voice làm riêng bằng ElevenLabs** — không bao giờ dùng tiếng của video AI hay tiếng video gốc.
+
+## Quyết định đã chốt
+- Nghiên cứu **toàn nền tảng TikTok** (từ khoá + hashtag + đối thủ), không chỉ kênh đối thủ.
+- Dashboard **giống hệt MYTOOL** (https://shopapi.vn/vps1/): font Be Vietnam Pro (chữ) + Chakra Petch (số/nhãn), token màu, chip, viền, dấu mộc THẮNG / THUA / CHỜ 48H / ĐANG NỔ ở góc thẻ. **Không tự thiết kế khác.**
+- Luật tag: < 48h → CHỜ 48H (hoặc ĐANG NỔ nếu đã vượt ngưỡng); ≥ 48h → THẮNG nếu view ≥ ngưỡng, không thì THUA.
+  Ngưỡng = max(10.000, 3 × trung vị view kênh nếu kênh có ≥ 3 video trong kho, nếu không thì = số follower).
+- Content phải lấy **từ chính video mẫu** (lời thoại, khung hình, ảnh bìa, caption) rồi **xào 5–10 bản / video thắng** (hiện làm 6 bản × 10 video/ngày).
+- Mỗi bản xào phải có **prompt video AI từng cảnh, chân thật và cuốn hút**, bám sát video mẫu — không prompt nửa vời, giả trân. Chi tiết: skill `/xao-content`.
+- Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về `serve.js`.
+
+## Git
+- Repo: https://github.com/adragon3333/tet-nha-minh-tool (công khai).
+- Data (`data/`, `dashboard/img/`, `dashboard/index.html`) chỉ được đẩy **tạm thời** ngày 04/12/2026 để người dùng làm ở nhà.
+  **Từ nay commit chỉ code, không kèm data** (sắp chuyển lên VPS). Khi làm việc đó: thêm data vào `.gitignore`, hỏi trước khi gỡ data đã có trên repo.
+
+## Cách chạy
+- `node serve.js` → http://localhost:4527 (preview `tet-dashboard` trong `.claude/launch.json`). Không cần npm install.
+- Quy trình hằng ngày: `QUY-TRINH-SANG.md`. Tác vụ 6h sáng: `docs/tac-vu-6h-sang.md`.
+- Sau khi sửa `dashboard/template.html` luôn chạy `node build.js`.
+
+## Giới hạn an toàn
+- Gặp CAPTCHA / trang xác minh TikTok: **không giải**, bỏ qua nguồn đó.
+- Không đăng nhập hộ, không mua hàng, không đăng video, không nhắn tin / bình luận thay người dùng.
+- Trang sản phẩm TikTok Shop thường bị CAPTCHA → không có giá / đã bán / hoa hồng; chỉ lấy sản phẩm từ giỏ hàng trong video.
