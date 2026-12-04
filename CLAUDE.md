@@ -21,6 +21,7 @@
   **Mỗi sản phẩm 6 kịch bản = 6 dạng video cố định D1–D6** (`config.json → dang_kich_ban`): người dùng đăng cả 6 để xem dạng nào win, rồi bám dạng đó làm tiếp.
   Chi tiết: skill `/xao-content` mục 3a–3c; kiểm tra bằng `node kiem-tra-kich-ban.js <ngày>`.
 - **Theo dõi dạng nào win**: người dùng đăng xong dán link vào ô "Ghi video đã đăng" dưới kịch bản (tab Kịch bản) → `data/kenh-minh.json` (kho riêng, không trộn vào video thị trường) → bảng "Dạng video nào đang win" chấm THẮNG/THUA theo cùng luật 48h. Dạng nào win thì bám dạng đó làm tiếp. `node theo-doi.js [--bang]`.
+- **Xưởng video** (tab Xưởng trong dashboard, `xuong.js` + `/api/xuong`): sản phẩm win → Start → 6 video D1–D6, mỗi video 2 shot × 10s (prompt tự tách từ cảnh kịch bản) → tự ghép 20s bằng ffmpeg vào `dashboard/vid/` (data, không commit). Tạo shot qua cầu nối DM AI Studio của người dùng (`xuong-muse.js`, cổng 4528) hoặc tải file shot lên tay.
 - Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về `serve.js`.
 
 ## Git

@@ -9,12 +9,17 @@
 //   GET  /api/da-dang       video kênh mình đã đăng theo kịch bản + bảng dạng nào win
 //   POST /api/da-dang       { url, product_id, dang_id, ten, ngay_kb } → ghi video đã đăng, dựng lại dashboard
 //   POST /api/da-dang/xoa   { id } → bỏ video ghi nhầm
+//   GET  /api/xuong         Xưởng video: sản phẩm đang làm + trạng thái 6 video × 2 shot
+//   POST /api/xuong/them    { product_id, day }   ·  POST /api/xuong/bo { product_id }
+//   POST /api/xuong/shot    { product_id, dang_id, shot, patch:{status,task,progress,error,prompt} }
+//   POST /api/xuong/clip?pid=&d=&s=   body = file video của shot → đủ 2 shot thì tự ghép (ffmpeg)
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const { DATA, cfg, readJSON, writeJSON, today, tagVideos, norm } = require('./lib');
 const { IMG, itemToVideo, fetchTranscript, mergeVideo } = require('./tiktok');
 const theoDoi = require('./theo-doi');
+const xuong = require('./xuong');
 const { execFile } = require('child_process');
 // Dựng lại dashboard/index.html sau khi ghi video đã đăng
 const rebuild = () => new Promise(r => execFile(process.execPath, [path.join(__dirname, 'build.js')], { cwd: __dirname }, e => { if (e) log('error', 'build: ' + e.message); r(); }));
@@ -24,7 +29,7 @@ const port = cfg().dashboard.cong || 4527;
 const DBF = path.join(DATA, 'videos.json');
 const STF = path.join(DATA, 'extension-status.json');
 const LOGF = path.join(DATA, 'extension-log.txt');
-const types = { '.html': 'text/html; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css' };
+const types = { '.html': 'text/html; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.mp4': 'video/mp4' };
 
 const status = readJSON(STF, { lastIngest: 0, day: today(), today: 0, total: 0, lastSource: '', captchaAt: 0 });
 const log = (level, msg) => fs.appendFileSync(LOGF, `${new Date().toISOString()} [${level}] ${msg}\n`);
@@ -141,6 +146,16 @@ http.createServer(async (req, res) => {
       if (p === '/api/da-dang' && req.method === 'GET') return json(200, theoDoi.summary());
       if (p === '/api/da-dang' && req.method === 'POST') { const b = await readBody(req, 1e5); const r = await serial(() => theoDoi.addPosted(b)); await rebuild(); log('da-dang', `${r.id} ${b.product_id} ${b.dang_id}`); return json(200, r); }
       if (p === '/api/da-dang/xoa' && req.method === 'POST') { const b = await readBody(req, 1e4); const r = await serial(() => theoDoi.removePosted(String(b.id || ''))); await rebuild(); return json(200, r); }
+      if (p === '/api/xuong' && req.method === 'GET') return json(200, xuong.load());
+      if (p === '/api/xuong/them' && req.method === 'POST') return json(200, xuong.them(await readBody(req, 1e4)));
+      if (p === '/api/xuong/bo' && req.method === 'POST') return json(200, xuong.bo(await readBody(req, 1e4)));
+      if (p === '/api/xuong/shot' && req.method === 'POST') return json(200, xuong.shot(await readBody(req, 1e5)));
+      if (p === '/api/xuong/clip' && req.method === 'POST') {
+        const q = new URL(req.url, 'http://x').searchParams;
+        await xuong.clip(req, q);
+        log('xuong', `clip ${q.get('pid')} ${q.get('d')} shot ${q.get('s')}`);
+        return json(200, await xuong.ghep(q.get('pid'), q.get('d')));
+      }
       if (p === '/api/log' && req.method === 'POST') {
         const b = await readBody(req, 1e5);
         log(String(b.level || 'info').slice(0, 20), String(b.msg || '').slice(0, 500));
@@ -153,9 +168,23 @@ http.createServer(async (req, res) => {
   if (p === '/') p = '/index.html';
   const file = path.normalize(path.join(root, p));
   if (!file.startsWith(root)) { res.writeHead(403); return res.end(); }
+  if (path.extname(file) === '.mp4') {   // video Xưởng: hỗ trợ tua (Range)
+    return fs.stat(file, (err, st) => {
+      if (err) { res.writeHead(404); return res.end('not found'); }
+      const m = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
+      const start = m && m[1] ? Number(m[1]) : 0, end = m && m[2] ? Math.min(Number(m[2]), st.size - 1) : st.size - 1;
+      if (m && (start > end || start >= st.size)) { res.writeHead(416, { 'Content-Range': `bytes */${st.size}` }); return res.end(); }
+      res.writeHead(m ? 206 : 200, { 'Content-Type': 'video/mp4', 'Accept-Ranges': 'bytes', 'Content-Length': end - start + 1, 'Cache-Control': 'no-store',
+        ...(m ? { 'Content-Range': `bytes ${start}-${end}/${st.size}` } : {}) });
+      fs.createReadStream(file, { start, end }).pipe(res);
+    });
+  }
   fs.readFile(file, (err, buf) => {
     if (err) { res.writeHead(404); return res.end('not found'); }
     res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
     res.end(buf);
   });
-}).listen(port, '127.0.0.1', () => console.log(`Dashboard: http://localhost:${port}`));
+}).listen(port, '127.0.0.1', () => {
+  console.log(`Dashboard: http://localhost:${port}`);
+  require('./xuong-muse').start();
+});

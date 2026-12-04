@@ -253,6 +253,53 @@ input.nut{cursor:text;font:500 12.5px var(--f-chu)} input.nut::placeholder{color
 .gp{display:flex;gap:12px;align-items:center;padding:10px;border-radius:12px;margin-bottom:8px;background:rgba(15,23,38,.8);border:1px solid var(--vien)}
 .gp img{width:62px;height:62px;border-radius:10px;object-fit:cover;background:#0b1220;flex:none}
 
+/* xưởng video */
+.xg-luoi{display:grid;grid-template-columns:310px minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:1000px){.xg-luoi{grid-template-columns:minmax(0,1fr)}}
+.xg-kho{max-height:calc(100vh - 160px);overflow:auto;position:sticky;top:74px}
+.xg-muc{display:flex;gap:10px;align-items:center;padding:8px;border-radius:10px;border:1px solid transparent}
+.xg-muc:hover{background:var(--the2);border-color:var(--vien)}
+.xg-muc img{width:46px;height:46px;border-radius:9px;object-fit:cover;background:#0b1220;flex:none}
+.xg-muc .t{font-weight:600;font-size:12.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.xg-muc .s{font:600 11px var(--f-hud);color:var(--mo);margin-top:2px}
+.xg-muc .nut{margin-left:auto;padding:4px 9px}
+.xg-sp{margin-bottom:16px;overflow:hidden}
+.xg-dau{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--vien);background:linear-gradient(90deg,rgba(46,230,197,.05),transparent 50%)}
+.xg-dau img{width:58px;height:58px;border-radius:11px;object-fit:cover;background:#0b1220;border:1px solid var(--vien);flex:none}
+.xg-dau .ten{font-weight:700;font-size:14.5px;line-height:1.35}
+.xg-dau .tien{display:flex;align-items:center;gap:10px;margin-top:7px;font:600 11.5px var(--f-hud);color:var(--mo)}
+.xg-dau .tien .thanh-tien{flex:1;max-width:280px}
+.xg-6{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:12px;padding:14px 16px 16px}
+.xg-vd{position:relative;display:flex;flex-direction:column;border-radius:13px;background:rgba(15,23,38,.85);border:1px solid var(--vien);overflow:hidden;transition:border-color .2s}
+.xg-vd.xong{border-color:rgba(52,211,153,.45)} .xg-vd.dang{border-color:rgba(167,139,250,.5);box-shadow:0 0 18px -10px var(--tim)} .xg-vd.loi{border-color:rgba(248,113,113,.4)}
+.xg-man{position:relative;aspect-ratio:9/12;background:#0b1220;display:grid;place-items:center;overflow:hidden}
+.xg-man video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.xg-man img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.45) brightness(.38)}
+.xg-man .giua{position:relative;text-align:center;padding:0 14px}
+.xg-man .giua b{display:block;font:700 24px/1 var(--f-hud);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.xg-man .giua span{display:block;margin-top:6px;font:600 10.5px var(--f-hud);letter-spacing:.14em;text-transform:uppercase;color:var(--mo)}
+.xg-man .goc-trai{position:absolute;left:8px;top:8px;display:flex;flex-direction:column;gap:4px;align-items:flex-start;z-index:1}
+.xg-man .goc-trai .chip{background:rgba(5,9,18,.8)}
+.xg-man .dau-moc{z-index:1}
+.xg-noi{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.xg-noi>b{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px;margin-bottom:4px}
+.xg-shot{padding:7px 0 6px;border-top:1px dashed rgba(125,160,215,.13)}
+.xg-shot .d{display:flex;align-items:center;gap:6px;font:700 10.5px var(--f-hud);letter-spacing:.1em;color:var(--mo)}
+.xg-shot .d .chip{margin-left:auto;letter-spacing:0}
+.xg-shot .thanh-tien{height:4px;margin-top:6px}
+.xg-shot .thanh-tien.chay>b{background:linear-gradient(90deg,var(--ai2),var(--tim),var(--ai2));background-size:200% 100%;animation:xg-chay 1.4s linear infinite}
+@keyframes xg-chay{to{background-position:-200% 0}}
+.xg-shot .loi{font-size:11px;color:#ff8a87;margin-top:4px;line-height:1.35}
+.xg-shot .nho-nut{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+.xg-shot .nho-nut .nut,.xg-chan .nut{padding:3px 8px;font-size:11px;border-radius:8px}
+.xg-chan{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.xg-bang{display:grid;gap:10px}
+.xg-bang label{display:grid;gap:5px;font:700 10.5px var(--f-hud);letter-spacing:.12em;text-transform:uppercase;color:var(--mo)}
+.xg-bang textarea,.xg-bang input{width:100%;padding:9px 11px;border-radius:10px;border:1px solid var(--vien2);background:#050912;color:var(--chu);font:12.5px/1.55 var(--f-ma);letter-spacing:0;text-transform:none;resize:vertical}
+.xg-bang input{font-family:var(--f-chu)}
+.xg-bang textarea:focus,.xg-bang input:focus{outline:none;border-color:rgba(46,230,197,.5);box-shadow:0 0 0 3px rgba(46,230,197,.1)}
+.nut:disabled{opacity:.45;cursor:not-allowed}
+
 /* toast */
 .khay-toast{position:fixed;right:18px;bottom:18px;z-index:95;display:flex;flex-direction:column;gap:8px;pointer-events:none}
 .toast{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;font-size:12.5px;background:rgba(10,16,28,.96);border:1px solid var(--vien2);
@@ -321,6 +368,13 @@ input.nut{cursor:text;font:500 12.5px var(--f-chu)} input.nut::placeholder{color
     <div class="tieu-trang"><div class="tren">Lịch đăng đề xuất</div><h1>Hôm nay đăng gì, mấy giờ</h1></div>
     <div class="panel goc vang"><div class="panel-than" id="lich"></div></div>
   </section>
+
+  <!-- XƯỞNG VIDEO -->
+  <section id="t-xg" class="an">
+    <div class="tieu-trang"><div class="tren">Xưởng video AI · 6 dạng D1–D6 / sản phẩm</div><h1>Chọn sản phẩm win → Start → 6 video 20s</h1></div>
+    <div class="hud-hang" id="xgHud"></div>
+    <div class="xg-luoi"><div class="panel xg-kho"><div class="panel-than" id="xgKho"></div></div><div id="xgBan"></div></div>
+  </section>
 </main>
 
 <div class="hop-lon-lop" id="modal"><div class="hop-lon"><div class="hop-lon-dau"><div class="hop-lon-tieu" id="mTitle"></div><button class="dong-x" onclick="closeModal()" id="mClose"></button></div><div class="hop-lon-than" id="mbox"></div></div></div>
@@ -378,13 +432,14 @@ const tagsTxt = kb => (kb.hashtag || []).map(h => '#' + String(h).replace(/^#/, 
 // ---------- thanh trên ----------
 $('#logoIc').innerHTML = ic('gift', 'lon');
 $('#mClose').innerHTML = ic('x');
-const TABS = [['tong', 'map', 'Chiến trường'], ['sp', 'box', 'Sản phẩm'], ['kb', 'scroll', 'Kịch bản'], ['vm', 'trophy', 'Chiến tích'], ['ld', 'cal', 'Lịch đăng']];
+const TABS = [['tong', 'map', 'Chiến trường'], ['sp', 'box', 'Sản phẩm'], ['kb', 'scroll', 'Kịch bản'], ['vm', 'trophy', 'Chiến tích'], ['ld', 'cal', 'Lịch đăng'], ['xg', 'film', 'Xưởng']];
 $('#nav').innerHTML = TABS.map(([k, i, t]) => `<a class="tab ${k === 'tong' ? 'on' : ''}" data-t="${k}">${ic(i)}<span>${t}</span></a>`).join('');
 $$('#nav .tab').forEach(b => b.onclick = () => show(b.dataset.t));
 function show(t){
   $$('#nav .tab').forEach(b => b.classList.toggle('on', b.dataset.t === t));
   $$('main > section').forEach(s => s.classList.toggle('an', s.id !== 't-' + t));
   scrollTo(0, 0);
+  history.replaceState(null, '', t === 'xg' ? '#xuong' : location.pathname);
 }
 const daysLeft = Math.ceil((new Date(D.kenh.ngay_tet + 'T00:00:00+07:00') - Date.now()) / 864e5);
 $('#countdown').innerHTML = daysLeft > 0 ? `${ic('clock')} CÒN ${daysLeft} NGÀY ĐẾN TẾT` : 'CHÚC MỪNG NĂM MỚI';
@@ -525,7 +580,7 @@ function renderProducts(){
       </div></div>
       ${an ? `<div class="ly-do">${ic('brain')}<span>${esc(an.ly_do)}</span></div>` : ''}
       <div class="hang-nut">
-        ${an ? `<button class="nut on" onclick="openScript('${p.id}')">${ic('scroll')} ${an.kich_ban.length} kịch bản</button>` : ''}
+        ${an ? `<button class="nut on" onclick="openScript('${p.id}')">${ic('scroll')} ${an.kich_ban.length} kịch bản</button><button class="nut" onclick="xgThem('${p.id}')">${ic('film')} Đưa vào Xưởng</button>` : ''}
         <button class="nut" onclick="vmProduct='${p.id}';show('vm');renderVideos()">${ic('film')} Video mẫu</button>
         <a class="nut" href="https://shop.tiktok.com/vn/pdp/${p.id}" target="_blank">${ic('cart')} Mở sản phẩm</a>
       </div></div>`;
@@ -627,7 +682,7 @@ function renderScripts(){
     ${it.kb.length > 1 ? variantPicker(it.kb, scriptIdx, 'pickScript') : ''}
     ${kbHTML(it.kb[scriptIdx], 0)}
     ${it.p.product_id && it.kb[scriptIdx]?.dang_id ? postedHTML(it.p.product_id, it.kb[scriptIdx]) : ''}
-    ${it.p.product_id ? `<div class="hang-nut"><a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
+    ${it.p.product_id ? `<div class="hang-nut"><button class="nut on" onclick="xgThem('${it.p.product_id}')">${ic('film')} Đưa vào Xưởng · tạo ${it.kb.length} video</button><a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
     ${refs.length ? `<div class="panel-dau" style="padding:18px 0 10px"><h2>${ic('trophy')} Video mẫu đã thắng dùng để xào lại</h2></div><div class="tg-tran">${refs.map(vCard).join('')}</div>` : ''}`;
 }
 function pickScript(j){ scriptIdx = j; renderScripts(); }
@@ -795,9 +850,279 @@ function renderSchedule(){
     `<tr><td class="giay">${esc(r.gio)}</td><td><span class="chip tim">${esc(r.loai)}</span></td><td>${esc(r.noi_dung)}</td></tr>`).join('')}</tbody></table>` : '<div class="trong">Chưa có lịch đăng.</div>';
 }
 
-function renderAll(){ renderOverview(); renderProducts(); renderScripts(); renderVideos(); renderSchedule(); }
+// ---------- xưởng video: sản phẩm win → 6 kịch bản D1–D6 → mỗi video 2 shot × 10s → ghép 20s ----------
+// Trạng thái lưu ở máy chủ (data/xuong.json). Tạo shot qua cầu nối DM AI Studio (cổng 4528, API key chỉ giữ trong tab này).
+// Không có công cụ tạo video thì vẫn dùng được: copy prompt từng shot, tạo ở đâu cũng được, rồi "Tải lên" file shot.
+const BR = 'http://127.0.0.1:4528/api/muse';
+const XG_ST = { cho: ['Chưa tạo', ''], hang: ['Chờ gửi', 'xanh'], gui: ['Đang gửi', 'xanh'], dang: ['Đang tạo', 'tim'], tai: ['Đang tải về', 'tim'], xong: ['Xong', 'tot'], loi: ['Lỗi', 'dich'] };
+let XG = {}, xgKey = sessionStorage.getItem('xgKey') || '', xgCong = null, xgBom = false, xgHoi = false;
+async function xgApi(p, body){
+  const r = await fetch('api/xuong' + p, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : { cache: 'no-store' });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || 'Máy chủ dashboard báo lỗi');
+  return j;
+}
+async function brApi(p, { body, blob } = {}){
+  let r;
+  try {
+    r = await fetch(BR + p, { method: body ? 'POST' : 'GET', cache: 'no-store',
+      headers: { ...(xgKey ? { Authorization: 'Bearer ' + xgKey } : {}), ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  } catch { const e = new Error('Chưa mở DM AI Studio (cầu nối cổng 4528 không trả lời)'); e.status = 0; throw e; }
+  if (!r.ok) { const j = await r.json().catch(() => ({})); const e = new Error(j.error || 'DM AI Studio báo lỗi'); e.status = r.status; throw e; }
+  return blob ? r.blob() : r.json();
+}
+const xgSp = (pid, day0) => { for (const d of [day0, ...days]) { const p = (D.analyses[d]?.san_pham || []).find(x => x.product_id === pid); if (p) return p; } };
+const xgKbs = sp => DG.map(d => (sp?.kich_ban || []).find(k => k.dang_id === d.id)).filter(Boolean);
+const xgVid = (pid, d) => XG[pid]?.videos?.[d] || { shots: [{ status: 'cho' }, { status: 'cho' }] };
+// Prompt 1 shot 10s: phong cách chung của kịch bản + diễn biến các cảnh trong 10s đó (giờ tính lại từ 0) + style/avoid chung
+function xgPrompt(kb, s){
+  const saved = XG_PROMPT(kb, s);
+  if (saved) return saved;
+  // cảnh thuộc shot theo điểm giữa; giờ tính lại trong 0–10s, cảnh đầu bắt đầu 0, cảnh cuối kết thúc 10
+  const khoang = c => String(c.giay || '').replace(/,/g, '.').split(/[–-]/).map(parseFloat);
+  const canh = (kb.canh || []).filter(c => { const [x, y] = khoang(c); return ((x + (isNaN(y) ? x : y)) / 2 < 10) === (s === 1); });
+  const lo = s === 1 ? 0 : 10, g = v => Math.round(Math.max(0, Math.min(10, v - lo)) * 10) / 10;
+  const beat = (c, i) => { const [x, y] = khoang(c); return `${i ? g(x) : 0}–${i === canh.length - 1 ? 10 : g(y)}s: ${shots(c)[0] || c.hinh}`; };
+  return fullPrompt(`Shot ${s} of 2 — one continuous 10-second take.\nLook: ${kb.prompt_ai || ''}\nAction timeline:\n${canh.map(beat).join('\n')}\nNo on-screen text, no subtitles, nobody talks to camera (voice-over is added later).`, true);
+}
+function XG_PROMPT(kb, s){ const pid = kb.__pid; return pid ? XG[pid]?.videos?.[kb.dang_id]?.shots?.[s - 1]?.prompt : ''; }
+const xgVoice = kb => kb.voice?.kich_ban || (kb.canh || []).map(c => c.loi).filter(Boolean).join('\n');
+
+async function xgLoad(){
+  try { XG = await xgApi(''); } catch (e) { toast(e.message); }
+  renderXuong();
+}
+async function xgCheck(){
+  try { const h = await brApi('/health'); xgCong = { acc: h.accounts_count }; } catch { xgCong = null; }
+  renderXgHud();
+}
+async function xgThem(pid){
+  try { await xgApi('/them', { product_id: pid, day }); await xgLoad(); closeModal(); show('xg'); toast('Đã đưa sản phẩm vào Xưởng'); }
+  catch (e) { toast(e.message); }
+}
+async function xgBo(pid){
+  if (!confirm('Bỏ sản phẩm này khỏi Xưởng? (video đã tạo vẫn giữ trong dashboard/vid)')) return;
+  try { await xgApi('/bo', { product_id: pid }); await xgLoad(); } catch (e) { toast(e.message); }
+}
+const xgPatch = (pid, d, s, patch) => xgApi('/shot', { product_id: pid, dang_id: d, shot: s, patch });
+
+// Start: mọi shot chưa có file của 6 video → hàng chờ → gửi lần lượt sang DM AI Studio
+async function xgStartSp(pid){
+  if (!xgKey) return xgKetNoi(() => xgStartSp(pid));
+  const sp = xgSp(pid, XG[pid]?.day);
+  const todo = [];
+  for (const kb of xgKbs(sp)) for (const s of [1, 2]) {
+    const sh = xgVid(pid, kb.dang_id).shots[s - 1];
+    if (!sh.file && ['cho', 'loi'].includes(sh.status)) todo.push([kb.dang_id, s]);
+  }
+  if (!todo.length) return toast('Không còn shot nào cần tạo');
+  try { for (const [d, s] of todo) await xgPatch(pid, d, s, { status: 'hang', error: '' }); } catch (e) { return toast(e.message); }
+  await xgLoad();
+  toast(`Đã xếp ${todo.length} shot vào hàng chờ`);
+  xgBomShot();
+}
+async function xgDung(pid){
+  const v = XG[pid]?.videos || {};
+  for (const [d, x] of Object.entries(v)) for (const s of [1, 2]) if (x.shots[s - 1].status === 'hang') await xgPatch(pid, d, s, { status: 'cho' }).catch(() => {});
+  await xgLoad();
+  toast('Đã dừng gửi thêm. Shot đã gửi sang DM AI Studio vẫn chạy tiếp.');
+}
+async function xgLaiShot(pid, d, s){
+  if (!xgKey) return xgKetNoi(() => xgLaiShot(pid, d, s));
+  await xgPatch(pid, d, s, { status: 'hang', error: '' }).catch(e => toast(e.message));
+  await xgLoad(); xgBomShot();
+}
+async function xgBomShot(){
+  if (xgBom || !xgKey) return;
+  xgBom = true; renderXgHud();
+  try {
+    for (;;) {
+      const next = Object.entries(XG).flatMap(([pid, sp]) => Object.entries(sp.videos || {}).flatMap(([d, v]) => v.shots.map((sh, i) => ({ pid, d, s: i + 1, sh }))))
+        .find(x => x.sh.status === 'hang');
+      if (!next) break;
+      const { pid, d, s } = next;
+      const kb = xgKbs(xgSp(pid, XG[pid].day)).find(k => k.dang_id === d);
+      if (!kb) { await xgPatch(pid, d, s, { status: 'loi', error: 'Không thấy kịch bản của dạng này' }); await xgLoad(); continue; }
+      await xgPatch(pid, d, s, { status: 'gui' }); await xgLoad();
+      try {
+        const r = await brApi('/videos', { body: { prompt: xgPrompt({ ...kb, __pid: pid }, s), aspect_ratio: '9:16', duration: 10, native_audio: false } });
+        if (!/^TASK_[0-9a-f]{32}$/i.test(r.id || '')) throw new Error('DM AI Studio chưa trả mã tác vụ');
+        await xgPatch(pid, d, s, { status: 'dang', task: r.id, progress: 0, error: '' });
+      } catch (e) {
+        if (e.status === 401) { xgKey = ''; sessionStorage.removeItem('xgKey'); }
+        const giu = e.status === 401 || e.status === 0 || e.status === 409;   // chưa kết nối / chưa mở app / chưa đăng nhập: để lại hàng chờ
+        await xgPatch(pid, d, s, giu ? { status: 'hang', error: e.message } : { status: 'loi', error: e.message });
+        await xgLoad();
+        toast(e.message);
+        if (giu) break;
+      }
+      await xgLoad();
+    }
+  } finally { xgBom = false; renderXgHud(); }
+}
+// Hỏi tiến độ shot đang tạo; xong thì tải file về máy chủ dashboard (tự ghép khi đủ 2 shot)
+async function xgHoiShot(){
+  if (xgHoi || !xgKey) return;
+  const dang = Object.entries(XG).flatMap(([pid, sp]) => Object.entries(sp.videos || {}).flatMap(([d, v]) => v.shots.map((sh, i) => ({ pid, d, s: i + 1, sh }))))
+    .filter(x => x.sh.task && ['dang', 'tai'].includes(x.sh.status));
+  if (!dang.length) return;
+  xgHoi = true;
+  let doi = false;
+  try {
+    for (const { pid, d, s, sh } of dang) {
+      let r;
+      try { r = await brApi('/videos/' + sh.task); } catch (e) { if (e.status === 401) { xgKey = ''; sessionStorage.removeItem('xgKey'); } if (e.status === 404) { await xgPatch(pid, d, s, { status: 'loi', error: 'DM AI Studio không còn tác vụ này' }); doi = true; } continue; }
+      if (r.status === 'completed' && r.downloadable) {
+        await xgPatch(pid, d, s, { status: 'tai' });
+        try { const blob = await brApi('/videos/' + sh.task + '/download', { blob: true }); await xgUp(pid, d, s, blob, true); }
+        catch (e) { await xgPatch(pid, d, s, { status: 'loi', error: 'Tải video về lỗi: ' + e.message }); }
+        doi = true;
+      } else if (r.status === 'completed') {
+        await xgPatch(pid, d, s, { status: 'loi', error: 'DM AI Studio báo xong nhưng chưa thấy file — lấy file trong app rồi bấm Tải lên' }); doi = true;
+      } else if (/failed|interrupted|cancelled/i.test(r.status)) {
+        await xgPatch(pid, d, s, { status: 'loi', error: r.error || 'Tác vụ lỗi trong DM AI Studio' }); doi = true;
+      } else if (r.progress !== sh.progress) { await xgPatch(pid, d, s, { progress: r.progress }); doi = true; }
+    }
+  } finally { xgHoi = false; if (doi) await xgLoad(); }
+}
+async function xgUp(pid, d, s, file, im){
+  const r = await fetch(`api/xuong/clip?pid=${pid}&d=${d}&s=${s}`, { method: 'POST', body: file });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || 'Không lưu được file');
+  if (!im) { await xgLoad(); toast(j.final ? 'Đã ghép xong video 20s' : 'Đã nhận shot ' + s); }
+  return j;
+}
+function xgChonFile(pid, d, s){
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = 'video/mp4,video/quicktime,video/webm';
+  inp.onchange = async () => { const f = inp.files[0]; if (!f) return; toast('Đang tải shot ' + s + ' lên…'); try { await xgUp(pid, d, s, f); } catch (e) { toast(e.message); } };
+  inp.click();
+}
+function xgKetNoi(sau){
+  $('#mTitle').textContent = 'Kết nối DM AI Studio';
+  $('#mbox').innerHTML = `<div style="grid-column:1/-1;max-width:560px"><form class="xg-bang" id="xgKeyF">
+    <div class="mo">Mở DM AI Studio trên máy → <b>Local API</b> → <b>Copy API key</b> → dán vào đây. Key chỉ giữ trong tab này, đóng tab là quên.</div>
+    <label>API key<input name="k" type="password" autocomplete="off" spellcheck="false" required></label>
+    <div class="mo nho" id="xgKeyMsg"></div>
+    <div class="hang-nut"><button class="nut on" type="submit">${ic('plug')} Kết nối</button>${xgKey ? `<button class="nut" type="button" id="xgNgat">Ngắt kết nối</button>` : ''}</div></form></div>`;
+  $('#modal').classList.add('hien');
+  if ($('#xgNgat')) $('#xgNgat').onclick = () => { xgKey = ''; sessionStorage.removeItem('xgKey'); closeModal(); renderXgHud(); };
+  $('#xgKeyF').onsubmit = async e => {
+    e.preventDefault();
+    const k = e.target.k.value.trim();
+    $('#xgKeyMsg').textContent = 'Đang kiểm tra…';
+    const cu = xgKey; xgKey = k;
+    try { await brApi('/connect'); sessionStorage.setItem('xgKey', k); closeModal(); await xgCheck(); toast('Đã kết nối DM AI Studio'); if (sau) sau(); }
+    catch (err) { xgKey = cu; $('#xgKeyMsg').textContent = err.message; }
+  };
+}
+function xgSuaPrompt(pid, d){
+  const kb = { ...xgKbs(xgSp(pid, XG[pid]?.day)).find(k => k.dang_id === d), __pid: pid };
+  $('#mTitle').textContent = `Prompt ${d} · ${kb.ten || ''}`;
+  $('#mbox').innerHTML = `<div style="grid-column:1/-1"><form class="xg-bang" id="xgPF">
+    ${[1, 2].map(s => `<label>Shot ${s} · ${s === 1 ? '0–10s' : '10–20s'}<textarea name="s${s}" rows="11">${esc(xgPrompt(kb, s))}</textarea></label>`).join('')}
+    <div class="hang-nut"><button class="nut on" type="submit">${ic('save')} Lưu prompt</button><button class="nut" type="button" id="xgPMacDinh">Về prompt tự động</button>
+      <button class="nut" type="button" onclick="copy($('#xgPF').s1.value)">${ic('copy')} Copy shot 1</button><button class="nut" type="button" onclick="copy($('#xgPF').s2.value)">${ic('copy')} Copy shot 2</button></div>
+    <div class="mo nho">Shot nào đã có file thì sửa prompt không ảnh hưởng; bấm "Tạo lại" ở shot đó nếu muốn tạo lại.</div></form></div>`;
+  $('#modal').classList.add('hien');
+  const luu = async (v1, v2) => { try { await xgPatch(pid, d, 1, { prompt: v1 }); await xgPatch(pid, d, 2, { prompt: v2 }); await xgLoad(); closeModal(); toast('Đã lưu prompt'); } catch (e) { toast(e.message); } };
+  $('#xgPF').onsubmit = e => { e.preventDefault(); luu(e.target.s1.value.trim(), e.target.s2.value.trim()); };
+  $('#xgPMacDinh').onclick = () => luu('', '');
+}
+async function xgTaoLai(pid, d, s){
+  if (!confirm(`Tạo lại shot ${s} của ${d}? File cũ sẽ bị thay khi có bản mới.`)) return;
+  await xgPatch(pid, d, s, { status: 'cho' }).catch(e => toast(e.message));
+  await xgLaiShot(pid, d, s);
+}
+
+function renderXgHud(){
+  const all = Object.values(XG).flatMap(sp => DG.map(g => sp.videos?.[g.id] || { shots: [{}, {}] }));
+  const xong = all.filter(v => v.final).length;
+  const chay = all.flatMap(v => v.shots).filter(s => ['gui', 'dang', 'tai'].includes(s.status)).length;
+  const cho = all.flatMap(v => v.shots).filter(s => s.status === 'hang').length;
+  const cong = !xgCong ? ['dich', 'Chưa mở', 'Mở DM AI Studio + bật Local API'] : !xgKey ? ['vang', 'Chưa kết nối', 'Bấm để dán API key'] : xgCong.acc ? ['', 'Sẵn sàng', `${xgCong.acc} tài khoản đã đăng nhập trong app`] : ['vang', 'Chưa đăng nhập', 'Đăng nhập Muse trong DM AI Studio'];
+  $('#xgHud').innerHTML = [
+    ['box', '', 'Sản phẩm trong xưởng', Object.keys(XG).length, 'mỗi sản phẩm 6 video'],
+    ['film', 'xanh', 'Video hoàn thành', `${xong}<small>/ ${all.length}</small>`, '20s · đã ghép 2 shot'],
+    ['zap', 'tim', 'Shot đang tạo', `${chay}<small>+ ${cho} chờ</small>`, xgBom ? 'đang gửi lần lượt…' : '10s / shot · 9:16'],
+    ['plug', cong[0], 'Công cụ tạo video', `<span style="font-size:20px">${cong[1]}</span>`, cong[2]]
+  ].map(([i, c, n, v, p], k) => `<div class="panel o-hud vao" ${k === 3 ? 'style="cursor:pointer" onclick="xgKetNoi()" title="Kết nối DM AI Studio"' : ''}><div class="nhan"><span class="bieu ${c}">${ic(i)}</span>${n}</div><div class="gt">${v}</div><div class="phu">${p}</div></div>`).join('');
+}
+function xgCard(pid, kb, imgSrc){
+  const v = xgVid(pid, kb.dang_id), sh = v.shots;
+  const g = DG.find(x => x.id === kb.dang_id);
+  const st = v.final ? 'xong' : sh.some(s => ['gui', 'dang', 'tai'].includes(s.status)) ? 'dang' : sh.some(s => s.status === 'loi') ? 'loi' : sh.some(s => s.status === 'hang') ? 'cho' : sh.some(s => s.file) ? 'dang' : '';
+  const moc = { xong: ['thang', 'XONG'], dang: ['cho', 'ĐANG TẠO'], loi: ['thua', 'LỖI'], cho: ['no', 'CHỜ'] }[st];
+  const pct = Math.round(sh.reduce((a, s) => a + (s.file ? 100 : s.progress || 0), 0) / 2);
+  const preview = v.final || sh.find(s => s.file)?.file;
+  const man = preview
+    ? `<video src="${preview}?t=${v.finalAt || sh[0].at || 0}" controls playsinline preload="metadata" poster="${imgSrc}"></video>`
+    : `<img src="${imgSrc}" onerror="${noImg}"><div class="giua"><b>${st ? pct + '%' : '2 × 10s'}</b><span>${st === 'cho' ? 'đang xếp hàng' : st ? 'đang tạo shot' : 'chưa tạo'}</span></div>`;
+  const shotHTML = (s, i) => {
+    const [t, c] = XG_ST[s.status] || XG_ST.cho;
+    const chay = ['gui', 'dang', 'tai'].includes(s.status);
+    return `<div class="xg-shot"><div class="d">SHOT ${i + 1} · ${i ? '10–20S' : '0–10S'}<span class="chip ${c}">${t}${s.status === 'dang' && s.progress ? ' ' + s.progress + '%' : ''}</span></div>
+      <div class="thanh-tien ${chay ? 'chay' : ''}"><b style="width:${s.file ? 100 : chay ? Math.max(8, s.progress || 0) : 0}%"></b></div>
+      ${s.error ? `<div class="loi">${esc(s.error)}</div>` : ''}
+      <div class="nho-nut">
+        <button class="nut" title="Copy prompt shot này" onclick="copy(xgPrompt({...xgKbs(xgSp('${pid}',XG['${pid}'].day)).find(k=>k.dang_id==='${kb.dang_id}'),__pid:'${pid}'},${i + 1}))">${ic('copy')} Prompt</button>
+        <button class="nut" title="Tải file shot đã tạo ở công cụ khác" onclick="xgChonFile('${pid}','${kb.dang_id}',${i + 1})">${ic('save')} Tải lên</button>
+        ${s.status === 'loi' ? `<button class="nut" onclick="xgLaiShot('${pid}','${kb.dang_id}',${i + 1})">${ic('zap')} Thử lại</button>` : s.file ? `<button class="nut" onclick="xgTaoLai('${pid}','${kb.dang_id}',${i + 1})">${ic('zap')} Tạo lại</button>` : ''}
+      </div></div>`;
+  };
+  return `<div class="xg-vd ${st}"><div class="xg-man">${man}
+      <div class="goc-trai"><span class="chip ta hud">${esc(kb.dang_id)}</span><span class="chip">${esc(g?.ten || kb.dang || '')}</span></div>
+      ${moc ? `<i class="dau-moc ${moc[0]}">${moc[1]}</i>` : ''}</div>
+    <div class="xg-noi"><b title="${esc(kb.ten)}">${esc(kb.ten)}</b>
+      ${sh.map(shotHTML).join('')}
+      ${v.ghepLoi ? `<div class="loi nho" style="color:#ff8a87">${esc(v.ghepLoi)}</div>` : ''}
+      <div class="xg-chan">
+        ${v.final ? `<a class="nut on" href="${v.final}" download="tet-nha-minh-${pid}-${kb.dang_id}.mp4">${ic('save')} Tải video</a>` : ''}
+        <button class="nut" onclick="copy(xgVoice(xgKbs(xgSp('${pid}',XG['${pid}'].day)).find(k=>k.dang_id==='${kb.dang_id}')))">${ic('mic')} Lời voice</button>
+        <button class="nut" onclick="xgSuaPrompt('${pid}','${kb.dang_id}')">${ic('type')} Sửa prompt</button>
+        <button class="nut" title="Xem kịch bản đầy đủ" onclick="xgXemKb('${pid}','${kb.dang_id}')">${ic('scroll')}</button>
+      </div></div></div>`;
+}
+function xgXemKb(pid, d){
+  const it = kbItems().find(i => i.p?.product_id === pid);
+  if (!it) return toast('Kịch bản thuộc ngày phân tích khác — đổi ngày ở góc trên');
+  curScript = it.key; scriptIdx = Math.max(0, it.kb.findIndex(k => k.dang_id === d)); show('kb'); renderScripts();
+}
+function renderXuong(){
+  renderXgHud();
+  const trong = new Set(Object.keys(XG));
+  const win = (A()?.san_pham || []).filter(p => p.kich_ban?.length).sort((x, y) => x.hang - y.hang);
+  $('#xgKho').innerHTML = `<div class="kb-nhom" style="margin-top:2px">Sản phẩm win · ${day.slice(8)}/${day.slice(5, 7)} (${win.length})</div>` + (win.length ? win.map(p => `<div class="xg-muc">
+      <img src="${imgP(p.product_id)}" onerror="${noImg}"><div style="min-width:0;flex:1"><div class="t">${esc(p.ten)}</div><div class="s">#${p.hang} · ${p.diem} điểm · ${xgKbs(p).length} kịch bản</div></div>
+      ${trong.has(p.product_id) ? `<span class="chip ta" title="Đã có trong xưởng">${ic('film')}</span>` : `<button class="nut" onclick="xgThem('${p.product_id}')">+ Thêm</button>`}</div>`).join('')
+    : '<div class="trong">Ngày này chưa có sản phẩm có kịch bản.</div>');
+  const ds = Object.values(XG).sort((a, b) => b.addedAt - a.addedAt);
+  $('#xgBan').innerHTML = ds.length ? ds.map(rec => {
+    const pid = rec.product_id, sp = xgSp(pid, rec.day), kbs = xgKbs(sp), info = pById[pid];
+    const shots = kbs.flatMap(k => xgVid(pid, k.dang_id).shots);
+    const coFile = shots.filter(s => s.file).length, xong = kbs.filter(k => xgVid(pid, k.dang_id).final).length;
+    const conLam = shots.some(s => !s.file && ['cho', 'loi'].includes(s.status));
+    const dangChay = shots.some(s => ['hang', 'gui', 'dang', 'tai'].includes(s.status));
+    const img = imgP(pid);
+    return `<div class="panel goc xg-sp vao"><div class="xg-dau"><img src="${img}" onerror="${noImg}">
+        <div style="flex:1;min-width:220px"><div class="ten">${esc(sp?.ten || info?.title || pid)}</div>
+          <div class="tien"><span class="chip vang">${xong}/${kbs.length} video</span><div class="thanh-tien"><b style="width:${shots.length ? Math.round(coFile / shots.length * 100) : 0}%"></b></div><span>${coFile}/${shots.length} shot</span></div></div>
+        <div class="hang-nut" style="margin-top:0">
+          ${conLam ? `<button class="nut on" onclick="xgStartSp('${pid}')">${ic('play')} ${coFile || dangChay ? 'Tạo tiếp' : 'Start · tạo ' + kbs.length + ' video'}</button>` : ''}
+          ${shots.some(s => s.status === 'hang') ? `<button class="nut" onclick="xgDung('${pid}')">Dừng</button>` : ''}
+          <a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${pid}">${ic('cart')}</a>
+          <button class="nut" title="Bỏ khỏi xưởng" onclick="xgBo('${pid}')">${ic('x')}</button></div></div>
+      ${kbs.length ? `<div class="xg-6">${kbs.map(k => xgCard(pid, k, img)).join('')}</div>` : '<div class="panel-than"><div class="trong">Sản phẩm này chưa có 6 kịch bản D1–D6.</div></div>'}</div>`;
+  }).join('') : `<div class="panel goc"><div class="panel-than"><div class="trong">Chọn sản phẩm win ở cột trái → <b>+ Thêm</b> → bấm <b>Start</b>: Xưởng tạo 6 video (D1–D6), mỗi video 2 shot × 10s rồi tự ghép thành 20s.</div></div></div>`;
+}
+setInterval(() => { xgHoiShot(); }, 5000);
+setInterval(xgCheck, 20000);
+xgCheck(); xgLoad().then(() => { if (xgKey) { xgBomShot(); xgHoiShot(); } });
+
+function renderAll(){ renderOverview(); renderProducts(); renderScripts(); renderVideos(); renderSchedule(); renderXuong(); }
 try { const k = JSON.parse(sessionStorage.getItem('kbPos') || 'null'); if (k) { sessionStorage.removeItem('kbPos'); curScript = k.curScript; scriptIdx = k.scriptIdx; show('kb'); } } catch {}
 renderAll();
+if (location.hash === '#xuong') show('xg');
 </script>
 </body>
 </html>
