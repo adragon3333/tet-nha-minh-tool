@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Tết Nhà Mình – Trợ lý quét TikTok",
+  "version": "1.0.0",
+  "description": "Gửi số liệu video TikTok (view, giỏ hàng, lời thoại, khung hình) về dashboard Tết Nhà Mình chạy trên máy bạn.",
+  "permissions": ["storage", "alarms", "tabs"],
+  "host_permissions": [
+    "https://www.tiktok.com/*",
+    "http://127.0.0.1:4527/*",
+    "http://localhost:4527/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["relay.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Tết Nhà Mình" }
+}

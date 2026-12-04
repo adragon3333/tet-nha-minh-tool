@@ -1,0 +1,6 @@
+2026-12-04T09:40:44.822Z [ingest] lì xì test: +0 mới, 1 cập nhật, 0 bỏ qua
+2026-12-04T09:50:12.156Z [ingest] bao lì xì tết 2027: +3 mới, 7 cập nhật, 2 bỏ qua
+2026-12-04T09:50:47.714Z [ingest] xem-video: +0 mới, 1 cập nhật, 16 bỏ qua
+2026-12-04T09:51:05.853Z [frames] 7655761405546761492: quá giờ tải
+2026-12-04T09:51:09.937Z [ingest] xem-video: +0 mới, 0 cập nhật, 8 bỏ qua
+2026-12-04T09:52:10.512Z [ingest] xem-video: +1 mới, 0 cập nhật, 12 bỏ qua

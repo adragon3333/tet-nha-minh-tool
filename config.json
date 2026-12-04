@@ -1,0 +1,57 @@
+{
+  "kenh": {
+    "ten": "Tết Nhà Mình",
+    "bio": "🌸 Tết là để về, nhà là để thương. 🧧 Mang hương Tết đến mọi nhà.",
+    "giong_noi": "ấm áp, gần gũi như người nhà; xưng 'mình', gọi người xem là 'cả nhà'; câu ngắn, cảm xúc sum vầy, không hô hào bán hàng",
+    "ngay_tet": "2027-02-06",
+    "nam_am_lich": "Đinh Mùi (con Dê)"
+  },
+  "nguon": {
+    "ghi_chu": "Quét toàn TikTok: tìm kiếm theo từ khoá + hashtag + kênh tham khảo. Video cũ hơn bo_qua_cu_hon_ngay bị bỏ (trừ kênh tham khảo).",
+    "tu_khoa_tim_kiem": [
+      "bao lì xì tết 2027", "lì xì gieo quẻ", "lì xì đinh mùi",
+      "hộp quà tết", "giỏ quà tết", "quà tết biếu sếp", "quà tết cho bố mẹ", "set quà tết",
+      "mứt tết 2027", "hạt dinh dưỡng tết", "bánh kẹo tết", "khay mứt tết", "trà biếu tết 2027",
+      "trang trí tết", "cành đào giả tết 2027", "cây mai giả tết 2027", "câu đối tết", "đèn lồng tết", "decor tết ban công", "hoa giả tết", "tranh tết 2027", "lịch tết 2027",
+      "áo dài tết 2027", "áo dài cho bé tết 2027", "set đồ tết gia đình 2027",
+      "dọn nhà đón tết 2027", "sắm tết 2027"
+    ],
+    "ghi_chu_tim_kiem": "Chưa đăng nhập: mỗi từ khoá trả ~12 video, cuộn không tải thêm. Từ khoá có '2027' ra video mới hơn.",
+    "hashtag": ["baolixitet2027", "lixitet", "tet2027", "tetdinhmui", "tetnguyendan", "trangtritet", "decortet", "quatet", "hopquatet", "gioquatet", "muttet", "aodaitet", "samtet", "demnguoctet", "dontet"],
+    "kenh_doi_thu": ["tetnayconseve2026"],
+    "so_video_moi_nguon": 25,
+    "bo_qua_cu_hon_ngay": 45
+  },
+  "luat_thang_thua": {
+    "gio_cho": 48,
+    "view_thang_toi_thieu": 10000,
+    "boi_so_trung_vi_kenh": 3,
+    "ghi_chu": "Video >= 48h tuổi: THẮNG nếu view >= max(view_thang_toi_thieu, X), ngược lại THUA. X = boi_so x trung vị view của kênh (kênh có >= 3 video trong kho) hoặc = số follower của kênh (kênh ít video hơn). Dưới 48h: CHỜ 48H, đã vượt ngưỡng thì ĐANG NỔ."
+  },
+  "tuyen_noi_dung": [
+    { "id": "dem-nguoc", "ten": "Đếm ngược Tết", "khoi": "keo-view", "mau": "#f59e0b",
+      "mo_ta": "Video đếm ngược, lịch nghỉ Tết, mốc thời gian. Không gắn giỏ — kéo follow.",
+      "tu_khoa": ["ngày nữa", "đếm ngược", "demnguoc", "lịch nghỉ", "còn bao nhiêu"] },
+    { "id": "li-xi", "ten": "Lì xì & lời chúc", "khoi": "ban-hang", "mau": "#ef4444",
+      "mo_ta": "Bao lì xì, hộp gieo quẻ, lì xì 3D, câu chúc.",
+      "tu_khoa": ["lì xì", "li xi", "lixi", "gieo quẻ", "bao lì", "phong bì"] },
+    { "id": "trang-tri", "ten": "Trang trí nhà Tết", "khoi": "ban-hang", "mau": "#ec4899",
+      "mo_ta": "Mai/đào giả, liễn treo, câu đối, đèn lồng, dây treo, decal.",
+      "tu_khoa": ["trang trí", "mai", "đào", "câu đối", "liễn", "đèn lồng", "treo", "decal", "dây đèn"] },
+    { "id": "qua-tet", "ten": "Quà Tết biếu", "khoi": "ban-hang", "mau": "#a855f7",
+      "mo_ta": "Hộp quà, giỏ quà, mứt, hạt, bánh kẹo, trà, rượu.",
+      "tu_khoa": ["hộp quà", "giỏ quà", "quà tết", "mứt", "hạt", "bánh", "kẹo", "trà", "combo"] },
+    { "id": "ao-dai", "ten": "Áo dài & diện Tết", "khoi": "ban-hang", "mau": "#06b6d4",
+      "mo_ta": "Áo dài, set đồ Tết cho bé/gia đình, phụ kiện.",
+      "tu_khoa": ["áo dài", "aodai", "đồ tết", "set", "váy", "khăn"] },
+    { "id": "don-nha", "ten": "Dọn nhà đón Tết", "khoi": "ban-hang", "mau": "#22c55e",
+      "mo_ta": "Đồ dọn dẹp, lau kính, khử mùi, sắp xếp nhà cửa.",
+      "tu_khoa": ["dọn", "lau", "tẩy", "vệ sinh", "sắp xếp", "khử mùi"] },
+    { "id": "cam-xuc", "ten": "Về nhà & cảm xúc Tết", "khoi": "keo-view", "mau": "#f97316",
+      "mo_ta": "Câu chuyện về quê, sum vầy, ký ức Tết. Gắn sản phẩm nhẹ nhàng.",
+      "tu_khoa": ["về quê", "về nhà", "sum vầy", "ba mẹ", "ký ức", "tết xưa"] }
+  ],
+  "dashboard": {
+    "cong": 4527
+  }
+}
