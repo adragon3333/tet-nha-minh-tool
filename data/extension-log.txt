@@ -6,3 +6,5 @@
 2026-12-04T09:52:10.512Z [ingest] xem-video: +1 mới, 0 cập nhật, 12 bỏ qua
 2026-12-04T09:52:31.658Z [ingest] xem-video: +2 mới, 0 cập nhật, 7 bỏ qua
 2026-12-04T09:52:48.258Z [ingest] xem-video: +0 mới, 0 cập nhật, 10 bỏ qua
+2026-12-04T09:54:42.564Z [ingest] foryou: +1 mới, 0 cập nhật, 4 bỏ qua
+2026-12-04T09:55:09.409Z [ingest] xem-video: +0 mới, 0 cập nhật, 9 bỏ qua
