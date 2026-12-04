@@ -211,6 +211,10 @@ select.nut option{background:#0f1726;color:var(--chu)}
 .bang td{padding:9px 10px;border-bottom:1px solid var(--vien);vertical-align:top;line-height:1.5}
 .bang tr:last-child td{border-bottom:0}
 .bang td.giay{font:700 12px var(--f-hud);color:var(--tranh);white-space:nowrap}
+.o-win{display:inline-flex;align-items:center;justify-content:center;min-width:54px;padding:3px 8px;border:2px solid currentColor;border-radius:6px;font:700 11px/1 var(--f-hud);letter-spacing:.1em}
+.o-win.thang{color:var(--tot)} .o-win.thua{color:var(--hong)} .o-win.cho{color:var(--tim)} .o-win.no{color:var(--vang)} .o-win.trong{color:var(--mo2);border-style:dashed}
+input.nut{cursor:text;font:500 12.5px var(--f-chu)} input.nut::placeholder{color:var(--mo2)}
+.bang td.giay .phan{display:block;margin-top:4px;font:700 9.5px var(--f-hud);letter-spacing:.1em;text-transform:uppercase;color:var(--mo)}
 .bang td.chu-mh{color:var(--vang);font-weight:600}
 .o-chu{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(15,23,38,.8);border:1px solid var(--vien);white-space:pre-wrap;font-size:13px;line-height:1.55}
 .o-chu h5,.muc-ngan h5{margin:0 0 6px;font:700 11px/1 var(--f-hud);letter-spacing:.16em;text-transform:uppercase;color:var(--mo);display:flex;align-items:center;gap:6px}
@@ -301,6 +305,7 @@ select.nut option{background:#0f1726;color:var(--chu)}
   <!-- KỊCH BẢN -->
   <section id="t-kb" class="an">
     <div class="tieu-trang"><div class="tren">Kho content xào lại cho Tết Nhà Mình</div><h1>Chọn video thắng / sản phẩm → lấy kịch bản → quay</h1></div>
+    <div class="panel goc" id="winDang" style="margin-bottom:16px"></div>
     <div class="kb-luoi"><div class="panel kb-ds"><div class="panel-than" id="slist"></div></div><div class="panel goc"><div class="panel-than" id="script"></div></div></div>
   </section>
 
@@ -547,7 +552,7 @@ function kbHTML(kb, n){
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${kb.dang ? `<span class="chip tim">${esc(kb.dang)}</span>` : ''}${kb.thoi_luong ? `<span class="chip">${ic('clock')} ${esc(kb.thoi_luong)}</span>` : ''}${kb.goc_nhin ? `<span class="chip xanh">${esc(kb.goc_nhin)}</span>` : ''}${kb.san_pham_id && pById[kb.san_pham_id] ? `<span class="chip vang">${ic('cart')} ${esc(pById[kb.san_pham_id].title.slice(0, 48))}</span>` : ''}</div>
     <div class="hook"><span class="nhan-h">HOOK 3S</span><span>${esc(kb.hook)}</span></div>
     <table class="bang"><thead><tr><th>Giây</th><th>Hình ảnh / cảnh quay</th><th>Lời thoại</th><th>Chữ trên màn hình</th></tr></thead>
-    <tbody>${(kb.canh || []).map(c => `<tr><td class="giay">${esc(c.giay)}</td><td>${esc(c.hinh)}</td><td>${esc(c.loi)}</td><td class="chu-mh">${esc(c.chu)}</td></tr>`).join('')}</tbody></table>
+    <tbody>${(kb.canh || []).map(c => `<tr><td class="giay">${esc(c.giay)}${c.phan ? `<span class="phan">${esc(c.phan)}</span>` : ''}</td><td>${esc(c.hinh)}</td><td>${esc(c.loi)}</td><td class="chu-mh">${esc(c.chu)}</td></tr>`).join('')}</tbody></table>
     ${promptHTML(kb, n)}
     ${voiceHTML(kb, n)}
     <div class="o-chu"><h5>${ic('msg')} Caption</h5>${esc(kb.caption)}\n\n<span style="color:var(--xanh)">${esc(tagsTxt(kb))}</span></div>
@@ -602,6 +607,7 @@ function variantPicker(list, idx, onPick){
   return `<div class="bt-luoi">${list.map((k, j) => `<div class="the-nho bt ${j === idx ? 'on' : ''}" onclick="${onPick}(${j})"><div class="so-bt">BẢN ${j + 1}${k.goc_nhin ? ' · ' + esc(k.goc_nhin).toUpperCase() : ''}</div><b>${esc(k.ten)}</b><div class="h">${esc(k.hook)}</div></div>`).join('')}</div>`;
 }
 function renderScripts(){
+  renderWinDang();
   const items = kbItems();
   if (!items.length) { $('#slist').innerHTML = ''; $('#script').innerHTML = '<div class="trong">Chưa có kịch bản.</div>'; return; }
   if (!items.find(i => i.key === curScript)) curScript = items[0].key;
@@ -620,10 +626,69 @@ function renderScripts(){
       <button class="nut" style="margin-left:auto" onclick="copy(kbItems().find(i=>i.key==='${it.key}').kb.map((k,j)=>'===== BẢN '+(j+1)+' =====\\n'+kbText(k)).join('\\n\\n'))">${ic('copy')} Copy tất cả ${it.kb.length} bản</button></div>
     ${it.kb.length > 1 ? variantPicker(it.kb, scriptIdx, 'pickScript') : ''}
     ${kbHTML(it.kb[scriptIdx], 0)}
+    ${it.p.product_id && it.kb[scriptIdx]?.dang_id ? postedHTML(it.p.product_id, it.kb[scriptIdx]) : ''}
     ${it.p.product_id ? `<div class="hang-nut"><a class="nut" target="_blank" href="https://www.tiktok.com/view/product/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
     ${refs.length ? `<div class="panel-dau" style="padding:18px 0 10px"><h2>${ic('trophy')} Video mẫu đã thắng dùng để xào lại</h2></div><div class="tg-tran">${refs.map(vCard).join('')}</div>` : ''}`;
 }
 function pickScript(j){ scriptIdx = j; renderScripts(); }
+
+// ---------- theo dõi video kênh mình: dạng nào win ----------
+const KM = D.kenhMinh || { bang: [], videos: [] };
+const DG = (D.dangCfg?.ds || []);
+const postedOf = (pid, dang) => KM.videos.filter(v => v.kb?.product_id === pid && (!dang || v.kb?.dang_id === dang));
+const bestTag = vs => ['THẮNG', 'ĐANG NỔ', 'CHỜ 48H', 'CHƯA QUÉT', 'THUA'].find(t => vs.some(v => v.tag === t));
+function ownCard(v){
+  return `<div class="tran-the ${tagCls(v.tag)}" onclick="window.open('${esc(v.url)}','_blank')" title="${esc(v.desc || v.url)}">
+    <div class="tran-anh"><img src="${imgV(v.id)}" loading="lazy" onerror="${noImg}"><span class="dau-moc ${tagCls(v.tag)}">${v.tag}</span>
+      <div class="goc-trai"><span class="chip tim">${esc(v.kb?.dang_id || '')}</span></div>
+      <div class="goc-duoi"><button class="nut" style="padding:2px 8px" onclick="event.stopPropagation();xoaDaDang('${v.id}')">${ic('x')} Bỏ</button></div></div>
+    <div class="tran-noi"><b>${esc(v.desc || v.kb?.ten || '(chưa đọc được caption)')}</b>
+      <div class="tran-meta"><span>${ic('eye')}${fmt(v.views)}</span><span>${ic('heart')}${fmt(v.likes)}</span><span>${ic('save')}${fmt(v.saves)}</span><span>${ic('clock')}${ddmm(v.createTime)} · ${age(v.ageH)}</span></div>
+      <div class="tran-chan"><span class="chip">ngưỡng thắng ${fmt(v.winBar)}</span></div></div></div>`;
+}
+function postedHTML(pid, kb){
+  const list = postedOf(pid, kb.dang_id);
+  return `<div class="o-chu" style="white-space:normal"><h5>${ic('trophy')} Video kênh mình đã đăng theo kịch bản này · ${esc(kb.dang || kb.dang_id)}</h5>
+    ${list.length ? `<div class="tg-tran" style="margin:8px 0">${list.map(ownCard).join('')}</div>` : '<div class="mo nho" style="margin-bottom:8px">Chưa có video nào. Đăng xong dán link TikTok vào đây — dashboard tự theo dõi view và chấm THẮNG / THUA sau 48 giờ.</div>'}
+    <div class="hang-nut" style="margin-top:0"><input class="nut" id="ddLink" placeholder="Dán link video TikTok đã đăng (tiktok.com/@kenh/video/… hoặc vt.tiktok.com/…)" style="flex:1;min-width:260px">
+      <button class="nut on" id="ddBtn" onclick="ghiDaDang('${pid}','${esc(kb.dang_id)}')">${ic('trophy')} Ghi video đã đăng</button></div></div>`;
+}
+async function apiDaDang(path, body){
+  if (location.protocol === 'file:') throw new Error('Mở dashboard qua http://localhost:4527 (node serve.js) để ghi');
+  const r = await fetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error(j.error || 'HTTP ' + r.status);
+  return j;
+}
+const reloadKeep = () => { sessionStorage.setItem('kbPos', JSON.stringify({ curScript, scriptIdx })); location.reload(); };
+async function ghiDaDang(pid, dang){
+  const url = $('#ddLink').value.trim();
+  if (!url) return toast('Dán link video trước nha');
+  $('#ddBtn').disabled = true; $('#ddBtn').textContent = 'Đang lấy số liệu…';
+  try {
+    const r = await apiDaDang('/api/da-dang', { url, product_id: pid, dang_id: dang, ten: CUR_KB[0]?.ten, ngay_kb: day });
+    toast(r.scraped ? 'Đã ghi + lấy số liệu' : 'Đã ghi link · ' + r.warn);
+    setTimeout(reloadKeep, r.scraped ? 700 : 2200);
+  } catch (e) { toast(e.message); $('#ddBtn').disabled = false; $('#ddBtn').textContent = 'Ghi video đã đăng'; }
+}
+async function xoaDaDang(id){
+  if (!confirm('Bỏ video này khỏi theo dõi? (chỉ xoá khỏi dashboard, không đụng tới TikTok)')) return;
+  try { await apiDaDang('/api/da-dang/xoa', { id }); reloadKeep(); } catch (e) { toast(e.message); }
+}
+function renderWinDang(){
+  const a = A(), sps = a?.san_pham || [];
+  const r = KM.bang, tong = KM.videos.length;
+  const max = Math.max(0, ...r.filter(x => x.tile != null).map(x => x.tile));
+  const cell = (pid, d) => { const vs = postedOf(pid, d); const t = bestTag(vs);
+    return vs.length ? `<span class="o-win ${tagCls(t)}" title="${vs.length} video">${t}${vs.length > 1 ? ' ×' + vs.length : ''}</span>` : '<span class="o-win trong">—</span>'; };
+  $('#winDang').innerHTML = `<div class="panel-dau"><h2>${ic('trophy')} Dạng video nào đang win · kênh Tết Nhà Mình</h2><span class="phu">${tong} video đã đăng · luật như video thị trường: ≥ 48h, view ≥ ngưỡng → THẮNG</span></div>
+    <div class="panel-than">${tong ? '' : '<div class="mo nho" style="margin-bottom:10px">Chưa có video nào. Chọn sản phẩm bên dưới → chọn bản D1–D6 → đăng lên TikTok → dán link vào ô "Ghi video đã đăng".</div>'}
+    <table class="bang"><thead><tr><th>Dạng</th><th>Đã đăng</th><th>Thắng</th><th>Đang nổ</th><th>Chờ 48h</th><th>Thua</th><th>Tỉ lệ thắng</th><th>View trung vị</th></tr></thead>
+    <tbody>${r.map(x => `<tr><td><span class="chip tim">${esc(x.id)}</span> ${esc(x.ten)}</td><td class="giay">${x.dang}</td><td class="giay" style="color:var(--tot)">${x.thang}</td><td class="giay" style="color:var(--vang)">${x.no}</td><td class="giay" style="color:var(--tim)">${x.cho}</td><td class="giay" style="color:var(--hong)">${x.thua}</td>
+      <td class="giay">${x.tile == null ? '—' : x.tile + '%'}${x.tile != null && x.tile === max && max > 0 ? ' <span class="chip ta">dạng mạnh nhất</span>' : ''}</td><td class="giay">${fmt(x.viewTV)}</td></tr>`).join('')}</tbody></table>
+    ${sps.length ? `<table class="bang" style="margin-top:12px"><thead><tr><th>Sản phẩm</th>${DG.map(d => `<th title="${esc(d.ten)}">${esc(d.id)}</th>`).join('')}</tr></thead>
+    <tbody>${sps.map(p => `<tr><td>#${p.hang} ${esc(p.ten)}</td>${DG.map(d => `<td>${cell(p.product_id, d.id)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</div>`;
+}
 
 // ---------- hộp chi tiết video ----------
 let mTab = 'goc', mId = null, mVar = 0;
@@ -731,6 +796,7 @@ function renderSchedule(){
 }
 
 function renderAll(){ renderOverview(); renderProducts(); renderScripts(); renderVideos(); renderSchedule(); }
+try { const k = JSON.parse(sessionStorage.getItem('kbPos') || 'null'); if (k) { sessionStorage.removeItem('kbPos'); curScript = k.curScript; scriptIdx = k.scriptIdx; show('kb'); } } catch {}
 renderAll();
 </script>
 </body>

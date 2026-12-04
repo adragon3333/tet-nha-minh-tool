@@ -21,7 +21,9 @@ Cuối cùng chạy **ĐOẠN 2**, ghi vào `data/inbox/<YYYY-MM-DD>.txt`. Gặp
 ```
 node scrape.js
 node scrape.js --thang
+node theo-doi.js
 ```
+`theo-doi.js`: quét lại video **kênh mình** đã đăng theo kịch bản (`data/kenh-minh.json`) → bảng dạng D1–D6 nào win. TikTok hay trả trang chống bot cho máy chủ → **không lách**; extension Chrome tự cập nhật view khi quét kênh của bạn. Báo cáo sáng ghi kèm `node theo-doi.js --bang` (dạng nào đang win).
 Quét lại video dưới 7 ngày tuổi (để CHỜ 48H thành THẮNG/THUA; bỏ qua video extension vừa cập nhật trong 3 giờ), rồi lấy lời thoại cho video THẮNG / ĐANG NỔ còn thiếu.
 
 ## 3. Chấm điểm sản phẩm
@@ -37,7 +39,11 @@ Với **mỗi video THẮNG / ĐANG NỔ mới (tối đa 20/ngày, ưu tiên vi
 - **khung hình** `dashboard/img/f/<id>/0.jpg … 7.jpg` nếu có (đọc từng ảnh: cảnh gì, chữ trên màn hình là gì; thời điểm ở `frameTimes`). Bài ảnh (slide) thì các ảnh slide nằm ở cùng thư mục.
 Ghi `noi_dung_goc.canh_goc` = phân cảnh thật của video gốc `[{giay, hinh, loi, chu}]` + hook, cấu trúc, chữ trên màn hình, vì sao thắng.
 
-Chọn **8–12 sản phẩm** đáng làm nhất (có video thắng → nhiều kênh cùng bán → hợp giai đoạn còn X ngày đến Tết), mỗi sản phẩm **2 kịch bản** khác dạng; thêm 2–3 kịch bản **kéo view** (đếm ngược với số ngày đúng hôm nay).
+Chọn **8–12 sản phẩm** đáng làm nhất (có video thắng → nhiều kênh cùng bán → hợp giai đoạn còn X ngày đến Tết), mỗi sản phẩm **6 kịch bản = 6 dạng video D1–D6** (`config.json → dang_kich_ban`, ghi `dang_id`) để đăng thử xem dạng nào win; thêm 2–3 kịch bản **kéo view** (đếm ngược với số ngày đúng hôm nay).
+**Mọi kịch bản có giỏ hàng** theo skill `/xao-content` mục 3a–3c:
+- **Nghiên cứu sản phẩm trước** (tên đầy đủ, ảnh `dashboard/img/p/<pid>.jpg`, mọi video đang bán nó) → ghi `san_pham[].nghien_cuu`.
+- Lời thoại chia **Mở bài** (chào + hook) → **Thân bài** → **Kết bài** (giỏ hàng + lời chúc Tết), mỗi cảnh ghi `phan`.
+- **Thiên biến vạn hoá**: cùng khung nhưng mỗi sản phẩm, mỗi bản đổi kiểu mở bài, lời chào, người nói, khoảnh khắc Tết, câu chúc.
 
 ```json
 {
@@ -53,7 +59,10 @@ Chọn **8–12 sản phẩm** đáng làm nhất (có video thắng → nhiều
   "lich_dang": [{"gio": "07:00", "loai": "Kéo view", "noi_dung": "..."}]
 }
 ```
-`KICH_BAN` = `{ten, goc_nhin, dang, thoi_luong, hook, canh:[{giay,hinh,loi,chu}], caption, hashtag[], cta, prompt_ai, giong_doc, san_pham_id}`.
+`KICH_BAN` = `{dang_id, ten, goc_nhin, dang, thoi_luong, hook, canh:[{phan,giay,hinh,loi,chu}], caption, hashtag[], cta, prompt_ai, giong_doc, san_pham_id}`.
+`san_pham[].nghien_cuu` = `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac}`.
+
+Ghi xong chạy `node kiem-tra-kich-ban.js <ngày>` và sửa đến khi hết lỗi.
 
 ## 5. Xào 5–10 content cho mỗi video thắng (Claude) → `data/bien-the/<ngày>.js`
 Cho **10 video thắng mới nhiều view nhất** (hoặc tất cả nếu ít hơn): mỗi video **6 bản** (5–10), xuất `module.exports = { "<video_id>": [KICH_BAN × 6] }` (xem mẫu `data/bien-the/2026-12-04.js`, có hàm `K(...)` viết gọn).
@@ -75,7 +84,7 @@ Rồi chạy:
 ```
 node merge-variants.js <ngày>
 ```
-(kiểm tra id video / sản phẩm, số prompt khớp số cảnh, gộp vào `video_thang[].bien_the`; lời voice tự ghép từ cột lời thoại).
+(kiểm tra id video / sản phẩm, số prompt khớp số cảnh, gộp vào `video_thang[].bien_the`; lời voice tự ghép từ cột lời thoại; cuối cùng tự chạy kiểm tra kịch bản — còn lỗi thì sửa rồi chạy lại).
 
 ## 6. Dựng dashboard & báo
 ```

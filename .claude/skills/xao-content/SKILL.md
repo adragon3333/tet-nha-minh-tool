@@ -1,6 +1,6 @@
 ---
 name: xao-content
-description: Xào lại content từ video TikTok THẮNG cho kênh "Tết Nhà Mình" — 6 bản/video, kèm prompt video AI từng cảnh (chân thật, bám video mẫu) và kịch bản voice ElevenLabs. Dùng khi người dùng nói "xào content", "làm bản xào", "viết prompt video", hoặc bước 5–5b của QUY-TRINH-SANG.md.
+description: Xào lại content từ video TikTok THẮNG cho kênh "Tết Nhà Mình" — 6 bản/video, kèm prompt video AI từng cảnh (chân thật, bám video mẫu) và kịch bản voice ElevenLabs. Dùng khi người dùng nói "xào content", "làm bản xào", "viết kịch bản", "viết lời thoại", "viết prompt video", hoặc bước 4 (kịch bản sản phẩm) và 5–5b của QUY-TRINH-SANG.md. Mọi kịch bản có giỏ hàng đều theo mục 3a–3c (nghiên cứu sản phẩm, thiên biến vạn hoá, Mở bài – Thân bài – Kết bài).
 ---
 
 # Xào content + prompt video AI — Tết Nhà Mình
@@ -37,6 +37,66 @@ Xuất `module.exports = { "<video_id>": [K(...) × 6] }`.
 - Mỗi bản gắn `san_pham_id` **có trong `data/products.json`**.
 - Hashtag không dấu, không khoảng trắng (`samtet`, `12congiap`, `tet2027`).
 - Số ngày đếm ngược phải đúng với hôm nay (mùng 1 = 06/02/2027).
+
+## 3a. Nghiên cứu sản phẩm — bắt buộc trước khi viết bất kỳ kịch bản nào
+Áp dụng cho **mọi sản phẩm win** quét được (kịch bản sản phẩm ở bước 4 QUY-TRINH-SANG và bản xào gắn `san_pham_id`).
+Không nghiên cứu = không viết. Mỗi sản phẩm một hồ sơ riêng, không dùng chung mẫu câu cho mọi sản phẩm.
+1. `data/products.json`: đọc **tên đầy đủ** (`title`) + `categoryPath` — tên thường lộ số lượng, kích thước, chất liệu, dịp dùng.
+2. **Mở ảnh** `dashboard/img/p/<pid>.jpg`: đếm mẫu, đọc chữ trên sản phẩm, màu, bộ sưu tập, phụ kiện kèm theo.
+3. **Mọi video đang bán sản phẩm** (`products.json → videos`): caption, `transcript`, ảnh bìa, khung hình. Ghi lại người bán khác nhấn vào điểm gì, video nào thắng nhờ góc nào, khách hay hỏi gì.
+4. Ghi hồ sơ vào `san_pham[].nghien_cuu` (trong `data/analysis/<ngày>.json`):
+   `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac}`
+   - `diem_an_tien`: điều **nhìn thấy được trong ảnh/video** khiến người xem muốn mua (vd "có bộ chú dê đúng năm Đinh Mùi").
+   - `chua_chac`: chi tiết chưa xác minh được (kích thước, chất liệu…) → không khẳng định trong lời thoại.
+Kịch bản phải dùng ít nhất 1 `diem_an_tien` và trả lời ít nhất 1 `thac_mac` hoặc gắn đúng `khoanh_khac_tet` của sản phẩm đó.
+
+## 3b. Thiên biến vạn hoá — cùng khung, không bản nào giống bản nào
+**Mỗi sản phẩm win = 6 kịch bản = 6 dạng video cố định D1–D6** (`config.json → dang_kich_ban`), ghi `dang_id` + `dang: "D3 · Kể chuyện cảm xúc"`:
+D1 Cận tay khoe sản phẩm · D2 Giải đáp thắc mắc · D3 Kể chuyện cảm xúc · D4 Khoảnh khắc gia đình / trò chơi · D5 Trước – sau · D6 Mẹo / liệt kê 3 ý.
+Dạng cố định để người dùng đăng cả 6, so được **dạng nào win trên nhiều sản phẩm**, rồi nhân bản đúng dạng đó.
+Mẫu đủ 6 dạng: 6 sản phẩm trong `data/analysis/2026-12-04.json`.
+
+Khung **Mở bài → Thân bài → Kết bài** giữ cố định. Nội dung bên trong thì đổi theo từng sản phẩm, từng bản:
+- **Kiểu mở bài** (xoay vòng, không lặp trong cùng sản phẩm): chào + câu hỏi tò mò · chào + khoe "ơ xinh vậy" · chào + kể chuyện nhà mình · chào + nỗi lo ngày Tết · chào + sự thật bất ngờ · chào + đếm ngược.
+- **Lời chào** cũng đổi: "Chào cả nhà nè…", "Cả nhà ơi…", "Mấy chị em ơi…", "Nhà mình ơi…", "Hello cả nhà…", "Ông bà mình hay nói…".
+- **Người nói / khoảnh khắc Tết / dạng video** khác nhau giữa các bản (mẹ bỉm, con đi làm xa, bà, cặp đôi trẻ · mùng 1, 28 Tết, về quê, đi chợ Tết · thử nghiệm, so sánh, kể chuyện, ASMR, liệt kê).
+- **Kết bài**: lời chúc hợp sản phẩm (lì xì → "nhiều lộc"; đèn trang trí → "nhà mình rực rỡ"; đồ ăn → "Tết đầm ấm, ngọt ngào"), không lặp một câu chúc cho mọi video.
+- Không có hai kịch bản trong cùng một ngày mở bài giống nhau (lệnh kiểm tra báo lỗi nếu trùng 6 chữ đầu).
+
+## 3c. Lời thoại — phải nghe như người thật kể cho người nhà
+Áp dụng cho cột `loi` ở **mọi kịch bản có giỏ hàng** (bản xào và kịch bản sản phẩm trong `data/analysis`).
+Lời ngang, đọc như văn quảng cáo = hỏng, viết lại.
+
+Trước khi viết, **đặt mình là người đang lướt TikTok**:
+- 2 giây đầu nghe câu này có muốn dừng lại không? (tò mò, thấy mình trong đó, thấy "ơ xinh vậy")
+- Nghe xong có tự nghĩ "cái này hợp nhà mình / mua cho mẹ, cho mấy đứa nhỏ" không?
+- Có câu nào nghe như đang bị bán hàng không? Có thì bỏ.
+
+Cấu trúc bắt buộc — mỗi cảnh ghi `phan` (dashboard hiện dưới cột Giây):
+- **Mở bài** (0–4s): **chào hỏi ngắn** ("Chào cả nhà nè…", "Cả nhà ơi…") nối liền **hook** trong cùng một câu. Lời chào tối đa ~1 giây, không chào dài làm mất hook.
+- **Thân bài**: 1–2 cảnh, một ý chính, gắn sản phẩm với khoảnh khắc Tết.
+- **Kết bài** (4–6s cuối): CTA mềm (giỏ hàng) + **lời chúc Tết** ("chúc cả nhà mình Tết thật đủ đầy").
+Ví dụ: `{phan: 'Mở bài', giay: '0–4', hinh, loi: 'Chào cả nhà nè… Tết này nhà mình lì xì bằng mấy bé xíu này đó.', chu}`.
+Trong `data/bien-the/<ngày>.js`: mỗi cảnh viết `[giay, hinh, loi, chu, phan]` và cho hàm `K` map thêm `phan`.
+
+Cách viết:
+- Nói như kể cho chị em, bạn thân: câu ngắn, từ đệm tự nhiên (`nè`, `nha`, `á`, `ta`, `luôn`, `xíu`), ngắt nghỉ bằng `…`.
+- Gắn sản phẩm vào **khoảnh khắc Tết cụ thể**: sáng mùng 1, lì xì ông bà, mấy đứa nhỏ xếp hàng chúc Tết, dọn nhà 28 Tết, về quê.
+- Lời nói cái **mắt chưa thấy** (dùng cho ai, lúc nào, cảm giác); số liệu khô (60 cái, 6 màu) để ở chữ trên màn hình.
+- Một video = một ý chính. Không liệt kê tính năng.
+- CTA cuối mềm: "để ở giỏ hàng nha", "nhà nào cần thì xem giỏ hàng". Không "mua ngay", "giá sốc", "số lượng có hạn".
+- **Chỉ nói điều thật** về sản phẩm (xem tên + ảnh `dashboard/img/p/<pid>.jpg`). Không bịa giá, chất liệu, độ dày, "mình dùng 3 năm rồi". Không đóng vai người mua review thật.
+  Chi tiết chưa chắc (vừa tiền không, kích thước) → ghi `(kiểm tra hàng thật)` ở cột `hinh` để người dùng xác nhận.
+- Nhịp ~4 tiếng/giây: đếm tiếng mỗi câu, không vượt thời lượng cảnh.
+
+Ví dụ:
+- ❌ "Set sáu mươi cái ở giỏ hàng nha." / "Sản phẩm đẹp, giá rẻ, mua ngay."
+- ✅ "Nhà nào đông cháu như nhà mình… một set là lì xì đủ cả Tết luôn nha."
+
+Tự chấm trước khi lưu: **đọc to cả lời**. Nghe như người thật nói chuyện, không vấp, có ít nhất 1 câu làm người xem thấy nhà mình trong đó → mới đạt.
+
+Sau khi ghi file, chạy **`node kiem-tra-kich-ban.js <ngày>`** (merge-variants cũng tự chạy). Hết lỗi mới báo người dùng.
+Lệnh này kiểm tra: đủ Mở bài / Thân bài / Kết bài, lời không vượt ~4 tiếng/giây, kết bài có lời chúc, không có câu quảng cáo cấm, mở bài không trùng nhau, sản phẩm có `nghien_cuu`, mỗi sản phẩm đủ 6 dạng D1–D6.
 
 ## 4. Prompt video AI + voice → `data/prompt/<ngày>-a.js`, `-b.js`…
 Mẫu: `data/prompt/2026-12-04-a.js`. Mỗi bản: `V(giọng, tag, [prompt cảnh 1..n], ghi_chú)`.

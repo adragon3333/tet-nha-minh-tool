@@ -114,11 +114,14 @@ async function runScan(manual) {
   if (!manual && st?.day === today() && st.pages >= s.maxPerDay) return;
   let conf;
   try { conf = await api('/api/config'); } catch { await set({ last: { at: Date.now(), ok: false, error: 'Không kết nối được dashboard' } }); return; }
-  const targets = [
+  const base = [
     ...conf.keywords.map(k => 'https://www.tiktok.com/search/video?q=' + encodeURIComponent(k)),
     ...conf.hashtags.map(t => 'https://www.tiktok.com/tag/' + encodeURIComponent(t)),
     ...conf.competitors.map(c => 'https://www.tiktok.com/@' + c)
   ];
+  // Kênh của mình (video đã đăng theo kịch bản): xen vào sau mỗi 4 trang để cập nhật view thường xuyên → biết dạng nào win
+  const own = (conf.own || []).map(c => 'https://www.tiktok.com/@' + encodeURIComponent(c));
+  const targets = own.length ? base.flatMap((u, i) => i % 4 === 3 ? [u, own[(i >> 2) % own.length]] : [u]) : base;
   running = true;
   const keepAlive = setInterval(() => chrome.runtime.getPlatformInfo(() => {}), 20000);   // giữ service worker sống trong lúc quét
   try {

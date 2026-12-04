@@ -6,11 +6,18 @@
 //   POST /api/ingest        { page, source, items:[itemStruct] }
 //   POST /api/frames        { id, times:[s], frames:[dataURL jpeg] }
 //   POST /api/log           { level, msg }  (vd: gặp CAPTCHA → extension tự dừng)
+//   GET  /api/da-dang       video kênh mình đã đăng theo kịch bản + bảng dạng nào win
+//   POST /api/da-dang       { url, product_id, dang_id, ten, ngay_kb } → ghi video đã đăng, dựng lại dashboard
+//   POST /api/da-dang/xoa   { id } → bỏ video ghi nhầm
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const { DATA, cfg, readJSON, writeJSON, today, tagVideos, norm } = require('./lib');
 const { IMG, itemToVideo, fetchTranscript, mergeVideo } = require('./tiktok');
+const theoDoi = require('./theo-doi');
+const { execFile } = require('child_process');
+// Dựng lại dashboard/index.html sau khi ghi video đã đăng
+const rebuild = () => new Promise(r => execFile(process.execPath, [path.join(__dirname, 'build.js')], { cwd: __dirname }, e => { if (e) log('error', 'build: ' + e.message); r(); }));
 
 const root = path.join(__dirname, 'dashboard');
 const port = cfg().dashboard.cong || 4527;
@@ -48,9 +55,12 @@ async function ingest(body) {
   const maxAge = (config.nguon.bo_qua_cu_hon_ngay || 45) * 86400;
   const competitors = new Set((config.nguon.kenh_doi_thu || []).map(x => x.toLowerCase()));
   let added = 0, updated = 0, skipped = 0;
+  const ownSet = new Set(theoDoi.ownHandles());
   for (const it of body.items || []) {
     if (!it?.id || !it.author) { skipped++; continue; }
     const v = itemToVideo(it);
+    if (await theoDoi.absorb(v, config)) { updated++; continue; }   // video kênh mình → kho riêng
+    if (ownSet.has(String(v.author).toLowerCase())) { skipped++; continue; }   // video khác của kênh mình: không trộn vào thị trường
     const isRef = competitors.has(String(v.author).toLowerCase());
     if (!db[v.id] && !isRef && Date.now() / 1000 - v.createTime > maxAge) { skipped++; continue; }
     if (!db[v.id] && broad && !isTet(v.desc + ' ' + v.products.map(p => p.title).join(' '))) { skipped++; continue; }
@@ -123,11 +133,14 @@ http.createServer(async (req, res) => {
       if (p === '/api/status' && req.method === 'GET') return json(200, status);
       if (p === '/api/config' && req.method === 'GET') {
         const c = cfg();
-        return json(200, { keywords: c.nguon.tu_khoa_tim_kiem, hashtags: c.nguon.hashtag, competitors: c.nguon.kenh_doi_thu, extension: c.extension || {} });
+        return json(200, { keywords: c.nguon.tu_khoa_tim_kiem, hashtags: c.nguon.hashtag, competitors: c.nguon.kenh_doi_thu, own: theoDoi.ownHandles(), extension: c.extension || {} });
       }
       if (p === '/api/need-frames' && req.method === 'GET') return json(200, needFrames());
       if (p === '/api/ingest' && req.method === 'POST') { const b = await readBody(req); return json(200, await serial(() => ingest(b))); }
       if (p === '/api/frames' && req.method === 'POST') { const b = await readBody(req); return json(200, await serial(() => saveFrames(b))); }
+      if (p === '/api/da-dang' && req.method === 'GET') return json(200, theoDoi.summary());
+      if (p === '/api/da-dang' && req.method === 'POST') { const b = await readBody(req, 1e5); const r = await serial(() => theoDoi.addPosted(b)); await rebuild(); log('da-dang', `${r.id} ${b.product_id} ${b.dang_id}`); return json(200, r); }
+      if (p === '/api/da-dang/xoa' && req.method === 'POST') { const b = await readBody(req, 1e4); const r = await serial(() => theoDoi.removePosted(String(b.id || ''))); await rebuild(); return json(200, r); }
       if (p === '/api/log' && req.method === 'POST') {
         const b = await readBody(req, 1e5);
         log(String(b.level || 'info').slice(0, 20), String(b.msg || '').slice(0, 500));
