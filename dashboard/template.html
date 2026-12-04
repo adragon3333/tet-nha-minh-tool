@@ -548,18 +548,55 @@ function kbHTML(kb, n){
     <div class="hook"><span class="nhan-h">HOOK 3S</span><span>${esc(kb.hook)}</span></div>
     <table class="bang"><thead><tr><th>Giây</th><th>Hình ảnh / cảnh quay</th><th>Lời thoại</th><th>Chữ trên màn hình</th></tr></thead>
     <tbody>${(kb.canh || []).map(c => `<tr><td class="giay">${esc(c.giay)}</td><td>${esc(c.hinh)}</td><td>${esc(c.loi)}</td><td class="chu-mh">${esc(c.chu)}</td></tr>`).join('')}</tbody></table>
+    ${promptHTML(kb, n)}
+    ${voiceHTML(kb, n)}
     <div class="o-chu"><h5>${ic('msg')} Caption</h5>${esc(kb.caption)}\n\n<span style="color:var(--xanh)">${esc(tagsTxt(kb))}</span></div>
     ${kb.cta ? `<div class="o-chu"><h5>${ic('target')} CTA / bình luận ghim</h5>${esc(kb.cta)}</div>` : ''}
-    ${kb.prompt_ai ? `<div class="o-chu"><h5>${ic('spark')} Prompt AI (ảnh / video)</h5><div class="terminal" style="margin-top:4px">${esc(kb.prompt_ai)}</div></div>` : ''}
+    ${kb.prompt_ai && !hasPrompts(kb) ? `<div class="o-chu"><h5>${ic('spark')} Prompt AI (ảnh / video)</h5><div class="terminal" style="margin-top:4px">${esc(kb.prompt_ai)}</div></div>` : ''}
     ${kb.giong_doc ? `<div class="o-chu"><h5>${ic('mic')} Giọng đọc & nhạc</h5>${esc(kb.giong_doc)}</div>` : ''}
     <div class="hang-nut"><button class="nut on" onclick="copy(kbText(CUR_KB[${n}]))">${ic('copy')} Copy kịch bản</button><button class="nut" onclick="copy(CUR_KB[${n}].caption + '\\n' + tagsTxt(CUR_KB[${n}]))">${ic('copy')} Copy caption</button>
-      ${kb.prompt_ai ? `<button class="nut" onclick="copy(CUR_KB[${n}].prompt_ai)">${ic('copy')} Copy prompt AI</button>` : ''}</div>`;
+      ${hasPrompts(kb) ? `<button class="nut" onclick="copy(allPrompts(CUR_KB[${n}]))">${ic('film')} Copy tất cả prompt cảnh</button>` : kb.prompt_ai ? `<button class="nut" onclick="copy(CUR_KB[${n}].prompt_ai)">${ic('copy')} Copy prompt AI</button>` : ''}</div>`;
+}
+// ---- prompt video từng cảnh + voice ElevenLabs ----
+const PC = D.promptCfg || {};
+const hasPrompts = kb => (kb.canh || []).some(c => c.prompt);
+const shots = c => Array.isArray(c.prompt) ? c.prompt : c.prompt ? [c.prompt] : [];
+function fullPrompt(p, ref){
+  return (ref ? 'Image-to-video: use the attached real product photo as the first frame and reference; keep the product\'s exact shape, colors, pattern and printing unchanged throughout the shot.\n\n' : '') +
+    p + (PC.phong_cach ? `\n\nStyle: ${PC.phong_cach}` : '') + (PC.tranh ? `\nAvoid: ${PC.tranh}` : '');
+}
+function allPrompts(kb){
+  return (kb.canh || []).map((c, i) => shots(c).map((p, j) => `=== CẢNH ${i + 1}${shots(c).length > 1 ? String.fromCharCode(65 + j) : ''} (${c.giay})${c.ref ? ' · dùng ảnh sản phẩm thật' : ''} ===\n${fullPrompt(p, c.ref)}`).join('\n\n')).join('\n\n');
+}
+function promptHTML(kb, n){
+  if (!hasPrompts(kb)) return '';
+  const pid = kb.san_pham_id;
+  return `<div class="o-chu" style="white-space:normal"><h5>${ic('film')} Prompt tạo video AI · từng cảnh (clip 5–8s, 9:16, không chữ, không lời)</h5>
+    <div class="mo nho" style="margin-bottom:8px">${esc(PC.cong_cu || '')}</div>
+    ${(kb.canh || []).map((c, i) => shots(c).map((p, j) => `<div class="the-nho" style="margin-top:8px;padding:10px 12px">
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px"><span class="chip tranh hud">CẢNH ${i + 1}${shots(c).length > 1 ? String.fromCharCode(65 + j) : ''} · ${esc(c.giay)}</span>
+        ${c.ref && pid ? `<a class="chip vang" href="${imgP(pid)}" download="san-pham-${pid}.jpg" title="Tải ảnh sản phẩm thật làm khung đầu">${ic('cart')} Image-to-video: dùng ảnh SP thật ↓</a>` : c.ref ? `<span class="chip vang">${ic('cart')} Dùng ảnh sản phẩm thật</span>` : `<span class="chip">Text-to-video</span>`}
+        <button class="nut" style="margin-left:auto" onclick="copy(fullPrompt(shots(CUR_KB[${n}].canh[${i}])[${j}], CUR_KB[${n}].canh[${i}].ref))">${ic('copy')} Copy prompt</button></div>
+      <div class="terminal" style="max-height:none">${esc(p)}</div></div>`).join('')).join('')}
+    <div class="mo nho" style="margin-top:8px">Khi copy, prompt tự ghép thêm phần <b>Style</b> (quay như thật bằng điện thoại) và <b>Avoid</b> (tránh chữ, tay méo, da nhựa, nhép môi…).</div></div>`;
+}
+function voiceHTML(kb, n){
+  const v = kb.voice;
+  if (!v) return '';
+  return `<div class="o-chu" style="white-space:normal"><h5>${ic('mic')} Voice · ElevenLabs (làm riêng, không dùng tiếng của video AI)</h5>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><span class="chip tim">${esc(v.giong)}</span>${v.tag ? `<span class="chip hud">${esc(v.tag)}</span>` : ''}</div>
+    ${v.kich_ban ? `<div class="terminal" style="max-height:none">${esc(v.kich_ban)}</div>
+      <div class="hang-nut" style="margin-top:8px"><button class="nut on" onclick="copy(CUR_KB[${n}].voice.kich_ban)">${ic('copy')} Copy lời voice</button></div>` : ''}
+    ${v.ghi_chu ? `<div class="ly-do">${ic('brain')}<span>${esc(v.ghi_chu)}</span></div>` : ''}
+    ${PC.voice && v.kich_ban ? `<div class="mo nho" style="margin-top:8px">${esc(PC.voice)}</div>` : ''}</div>`;
 }
 const CUR_KB = [];
 function kbText(kb){
   if (!kb) return '';
   return `${kb.ten}\n${kb.dang || ''} · ${kb.thoi_luong || ''}\nHOOK: ${kb.hook}\n\n` + (kb.canh || []).map(c => `[${c.giay}] HÌNH: ${c.hinh}\n  LỜI: ${c.loi}\n  CHỮ: ${c.chu}`).join('\n') +
-    `\n\nCAPTION: ${kb.caption}\n${tagsTxt(kb)}\nCTA: ${kb.cta || ''}\nPROMPT AI: ${kb.prompt_ai || ''}\nGIỌNG: ${kb.giong_doc || ''}`;
+    `\n\nCAPTION: ${kb.caption}\n${tagsTxt(kb)}\nCTA: ${kb.cta || ''}` +
+    (kb.voice ? `\n\nVOICE (ElevenLabs) — ${kb.voice.giong}\n${kb.voice.kich_ban || ''}` : `\nGIỌNG: ${kb.giong_doc || ''}`) +
+    (hasPrompts(kb) ? `\n\nPROMPT VIDEO TỪNG CẢNH:\n${allPrompts(kb)}` : `\nPROMPT AI: ${kb.prompt_ai || ''}`);
 }
 function variantPicker(list, idx, onPick){
   return `<div class="bt-luoi">${list.map((k, j) => `<div class="the-nho bt ${j === idx ? 'on' : ''}" onclick="${onPick}(${j})"><div class="so-bt">BẢN ${j + 1}${k.goc_nhin ? ' · ' + esc(k.goc_nhin).toUpperCase() : ''}</div><b>${esc(k.ten)}</b><div class="h">${esc(k.hook)}</div></div>`).join('')}</div>`;

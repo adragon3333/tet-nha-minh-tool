@@ -96,25 +96,33 @@
               "giay": "0–2s",
               "hinh": "Cận 2 bao mini 2 màu sát ống kính, nền bàn gỗ, đèn vàng ấm",
               "loi": "(không lời, nhạc trend)",
-              "chu": "Năm nay nhà mình lì xì bằng mấy bé này 🧧"
+              "chu": "Năm nay nhà mình lì xì bằng mấy bé này 🧧",
+              "prompt": "Close-up at chest height: two hands with glossy nude manicured nails hold two mini square lì xì envelopes from the reference photo (one pink, one mint) side by side toward the lens, filling most of the frame. Dark cozy room behind, warm table-lamp glow on the right edge, a sprig of red berries blurred at top left. The envelopes tilt slightly, catching the light, tiny natural hand tremor.",
+              "ref": true
             },
             {
               "giay": "2–10s",
               "hinh": "Rút lần lượt 5 mẫu, mỗi mẫu 1,5s, lật mặt chữ thư pháp",
               "loi": "",
-              "chu": "An Khang · Tấn Tài · Như Ý · Bình An · Phát Lộc"
+              "chu": "An Khang · Tấn Tài · Như Ý · Bình An · Phát Lộc",
+              "prompt": "Top-down over a soft grey shag rug in a dim room: one hand takes mini envelopes one at a time from a small stack and lays them in a neat row, five envelopes, one clean motion each, slight paper flex on each pick-up. Warm lamp light from the right throws soft shadows across the rug fibers.",
+              "ref": true
             },
             {
               "giay": "10–16s",
               "hinh": "Xoè cả xấp 60 cái thành hình quạt",
               "loi": "",
-              "chu": "60 cái · 6 màu · không in năm → dùng nhiều Tết"
+              "chu": "60 cái · 6 màu · không in năm → dùng nhiều Tết",
+              "prompt": "Overhead shot on the same grey rug: two hands slowly sweep a thick stack of mini envelopes in six pastel and red colors into a wide fan shape, then lift away out of frame. Camera pushes in gently about 10 percent. Warm, low-key evening light.",
+              "ref": true
             },
             {
               "giay": "16–19s",
               "hinh": "Đặt xấp lên khay mứt, tay chỉ giỏ hàng",
               "loi": "",
-              "chu": "Giỏ hàng góc trái 👇"
+              "chu": "Giỏ hàng góc trái 👇",
+              "prompt": "Medium shot on a low wooden tea table: the fanned mini envelopes rest on a dark wooden Tết candy tray next to a small kumquat pot and a steaming cup of tea; a hand enters from the bottom left and taps the lower-left corner of the frame twice, as if pointing to a shopping basket. Warm evening light, cozy Vietnamese living room softly blurred.",
+              "ref": true
             }
           ],
           "caption": "Bao lì xì năm nay nhỏ xíu mà xinh xỉu luôn á 🧧 Nhà mình chốt mẫu nào?",
@@ -129,7 +137,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Nhà bạn thích màu nào nhất? Comment màu để mình gửi ảnh cận nha",
           "prompt_ai": "Hands holding two pastel mini square red envelopes close to camera, Vietnamese calligraphy, warm tungsten light, wooden table, Tet decorations blurred, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc trend Tết (thêm trong CapCut)",
+            "tag": "",
+            "ghi_chu": "Bản không lời: nhạc trend + chữ trên màn hình làm trong CapCut. Cảnh 1 nên chia đôi màn hình giống mẫu gốc.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Mỗi mẫu = 1 lời chúc cho 1 người trong nhà",
@@ -142,25 +155,33 @@
               "giay": "0–3s",
               "hinh": "Bàn có ảnh gia đình nhỏ, tay đặt bao \"Bình An\" cạnh ảnh bà",
               "loi": "Bao Bình An này để dành cho bà nội",
-              "chu": "Bình An → Bà nội"
+              "chu": "Bình An → Bà nội",
+              "prompt": "Top-down on a light wooden table: a small framed photo of an elderly Vietnamese grandmother stands at the top; a hand gently places one mini red lì xì envelope from the reference photo right in front of the frame and smooths it flat with two fingers. Soft window daylight from the left, a sprig of peach blossom at the edge.",
+              "ref": true
             },
             {
               "giay": "3–9s",
               "hinh": "Đặt tiếp các bao cạnh từng ảnh/đồ vật tượng trưng (cặp sách, chìa khoá xe)",
               "loi": "Tấn Tài cho bố, Học Giỏi cho bé út, Như Ý cho mẹ",
-              "chu": "Tấn Tài → Bố · Học Giỏi → Bé út"
+              "chu": "Tấn Tài → Bố · Học Giỏi → Bé út",
+              "prompt": "Same top-down table, wider: the hand places more mini envelopes, each next to a small object that represents a family member — a child's pencil case, a set of motorbike keys, a pair of reading glasses. Each placement is slow and deliberate. Morning daylight, gentle shadows.",
+              "ref": true
             },
             {
               "giay": "9–15s",
               "hinh": "Toàn cảnh bàn, xấp còn lại xoè ra",
               "loi": "Một set 60 cái 6 màu, lì xì cả họ vẫn dư",
-              "chu": "60 bao · đủ cả họ"
+              "chu": "60 bao · đủ cả họ",
+              "prompt": "Slow overhead push-in over the whole table: every family object now has its own colorful mini envelope beside it; the remaining envelopes lie fanned in the center. Still, calm composition, natural daylight, warm Tết mood.",
+              "ref": true
             },
             {
               "giay": "15–19s",
               "hinh": "Tay chỉ giỏ hàng",
               "loi": "Link ở giỏ hàng nha",
-              "chu": "Bạn sẽ tặng ai bao nào?"
+              "chu": "Bạn sẽ tặng ai bao nào?",
+              "prompt": "Close-up: a hand holds the remaining stack of mini envelopes toward the camera and slowly lowers it, revealing the decorated table behind; then the index finger points down to the lower-left corner. Shallow depth of field, soft daylight.",
+              "ref": true
             }
           ],
           "caption": "Mỗi người trong nhà một lời chúc riêng 🧧 Tết này lì xì có tâm hơn nha",
@@ -175,7 +196,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Bạn sẽ lì xì bao \"Bình An\" cho ai? Tag người đó vào đây 👇",
           "prompt_ai": "Flat lay of mini red envelopes placed next to small family photo frames on wooden table, Tet atmosphere, soft light, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc ấm, kể chậm như đang tâm sự",
+            "tag": "[warm] [soft]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [soft] Bao Bình An này để dành cho bà nội\n…\n[warm] [soft] Tấn Tài cho bố, Học Giỏi cho bé út, Như Ý cho mẹ\n…\n[warm] [soft] Một set 60 cái 6 màu, lì xì cả họ vẫn dư\n…\n[warm] [soft] Link ở giỏ hàng nha"
+          }
         },
         {
           "ten": "So bao to vs bao mini",
@@ -188,25 +214,33 @@
               "giay": "0–3s",
               "hinh": "Tay trái bao to, tay phải bao mini, đặt cạnh nhau",
               "loi": "",
-              "chu": "Bao cũ 🆚 Bao mini 2027"
+              "chu": "Bao cũ 🆚 Bao mini 2027",
+              "prompt": "Close-up against a plain warm-beige wall: left hand holds a large traditional long red envelope, right hand holds a mini square envelope from the reference photo; both are raised side by side to the lens, then the right hand moves slightly forward to emphasize the size difference. Soft daylight.",
+              "ref": true
             },
             {
               "giay": "3–9s",
               "hinh": "Gấp tờ tiền gọn vào bao mini, vừa khít",
               "loi": "",
-              "chu": "Gấp 2 lần là vừa · không lộ tiền"
+              "chu": "Gấp 2 lần là vừa · không lộ tiền",
+              "prompt": "Close-up on a wooden table: a pair of hands folds a Vietnamese polymer banknote in half and then in half again in two quick creases, then slides it into a small square red envelope until it disappears inside. Natural daylight from a window, realistic paper texture, fingers move naturally and slowly.",
+              "ref": false
             },
             {
               "giay": "9–15s",
               "hinh": "Bỏ 5 bao mini vào túi áo/ví nhỏ",
               "loi": "",
-              "chu": "Bỏ túi 10 cái vẫn gọn"
+              "chu": "Bỏ túi 10 cái vẫn gọn",
+              "prompt": "Medium close-up of a person's chest in a cream knit sweater (face out of frame): a hand slips five small square red envelopes into the shirt pocket one after another; the pocket barely bulges. Soft indoor daylight.",
+              "ref": false
             },
             {
               "giay": "15–19s",
               "hinh": "Xoè cả set",
               "loi": "",
-              "chu": "Mini mà sang · link giỏ hàng"
+              "chu": "Mini mà sang · link giỏ hàng",
+              "prompt": "Top-down on a woven rattan placemat: hands spread a stack of mini envelopes from the reference photo into a neat fan, then pull away. Warm daylight, crisp paper edges, no motion blur.",
+              "ref": true
             }
           ],
           "caption": "Lì xì năm nay đổi sang size mini cho xinh và gọn nha cả nhà 🧧",
@@ -221,7 +255,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Team bao to hay team bao mini? 🧧",
           "prompt_ai": "Side by side comparison of large traditional red envelope and mini square envelope in hands, clean background, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Nam/Bắc tự nhiên, nhanh, vui",
+            "tag": "[playful]",
+            "ghi_chu": "",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "ASMR mở set bao lì xì",
@@ -234,25 +273,33 @@
               "giay": "0–3s",
               "hinh": "Cận xé màng co, âm thanh rõ",
               "loi": "(ASMR, không nhạc)",
-              "chu": "Unbox set lì xì 60 cái 🎧"
+              "chu": "Unbox set lì xì 60 cái 🎧",
+              "prompt": "Macro close-up: fingers peel the clear plastic shrink-wrap off a thick pack of mini lì xì envelopes from the reference photo; the plastic crinkles and stretches realistically before tearing. Dark background, single warm key light from the right, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "3–12s",
               "hinh": "Lấy từng tệp màu ra xếp hàng ngang",
               "loi": "",
-              "chu": "6 màu · giấy dày · ép kim"
+              "chu": "6 màu · giấy dày · ép kim",
+              "prompt": "Top-down on a black linen cloth: hands take the envelopes out color by color and line them up in six short stacks, side by side. Slow, satisfying, precise movements. Warm side light, visible paper texture.",
+              "ref": true
             },
             {
               "giay": "12–17s",
               "hinh": "Miết tay lên chữ nổi",
               "loi": "",
-              "chu": "Sờ là thấy nổi chữ"
+              "chu": "Sờ là thấy nổi chữ",
+              "prompt": "Extreme macro: a fingertip slowly slides across the embossed gold foil pattern on a red mini envelope; light glints as the finger moves. Very shallow depth of field, dark background.",
+              "ref": true
             },
             {
               "giay": "17–20s",
               "hinh": "Xếp thành hình chữ \"2027\"",
               "loi": "",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Overhead: hands arrange mini envelopes into the shape of the number 2027 on the black cloth, then withdraw. Camera stays locked, warm light, slight vignette.",
+              "ref": true
             }
           ],
           "caption": "Đeo tai nghe vào rồi xem nha 🎧🧧",
@@ -267,7 +314,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Muốn xem unbox thêm món đồ Tết nào, comment nha",
           "prompt_ai": "Close-up ASMR unboxing of a pack of mini red envelopes, plastic wrap tearing, macro, warm light, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc trend Tết (thêm trong CapCut)",
+            "tag": "",
+            "ghi_chu": "ASMR: thu tiếng xé màng co, tiếng giấy thật bằng điện thoại (hoặc SFX CapCut). Không nhạc nền.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Bé con chọn bao lì xì",
@@ -280,25 +332,33 @@
               "giay": "0–3s",
               "hinh": "Tay bé chọn trong xấp bao xoè trên bàn",
               "loi": "(giọng bé) Con thích bao này!",
-              "chu": "Bé nhà mình chọn bao lì xì 🧧"
+              "chu": "Bé nhà mình chọn bao lì xì 🧧",
+              "prompt": "Close-up from above a low table: small hands of a five-year-old Vietnamese girl reach into a fan of colorful mini envelopes from the reference photo and pick one out, holding it up proudly. Her face is out of frame, only small hands and a red sweater sleeve. Warm morning light.",
+              "ref": true
             },
             {
               "giay": "3–10s",
               "hinh": "Bé đưa từng bao lên má so độ to",
               "loi": "Nhỏ xíu như tay con nè",
-              "chu": "Mini 8cm · vừa tay bé"
+              "chu": "Mini 8cm · vừa tay bé",
+              "prompt": "Medium close-up from the side: the little girl, seen from behind her shoulder with pigtails, holds a mini envelope next to her own small hand to compare sizes, wiggling it playfully. Cozy living room, soft daylight, Tết decorations blurred.",
+              "ref": true
             },
             {
               "giay": "10–16s",
               "hinh": "Mẹ bỏ tiền vào, bé dán lại",
               "loi": "",
-              "chu": "Tự tay chuẩn bị lì xì cho ông bà"
+              "chu": "Tự tay chuẩn bị lì xì cho ông bà",
+              "prompt": "Close-up: an adult's hand slides a folded banknote into a mini envelope and passes it to the child's small hands, who press the flap down carefully. Wooden table, warm light, natural slow movements.",
+              "ref": true
             },
             {
               "giay": "16–20s",
               "hinh": "Bé cầm xấp vẫy chào",
               "loi": "Tết vui vẻ!",
-              "chu": "Link giỏ hàng nha cả nhà"
+              "chu": "Link giỏ hàng nha cả nhà",
+              "prompt": "Medium shot from behind: the little girl in a red áo dài walks toward her grandparents sitting on a wooden sofa, holding a fan of mini red envelopes; the grandparents smile warmly. Soft Tết morning light, peach blossom branch in the corner. Nobody speaks.",
+              "ref": false
             }
           ],
           "caption": "Để bé tự chọn bao lì xì tặng ông bà, Tết thêm vui 🥰",
@@ -313,7 +373,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Bé nhà bạn thích màu gì? 🧧",
           "prompt_ai": "Small child hands choosing among colorful mini red envelopes spread on table, cozy Tet home, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Bé gái 5–6 tuổi (giọng trẻ em ElevenLabs) + mẹ 30 tuổi giọng Bắc ấm",
+            "tag": "[cheerful] [childlike]",
+            "ghi_chu": "Không quay mặt bé nói chuyện (tránh lệch khẩu hình) — voice bé lồng sau.",
+            "kich_ban": "[cheerful] [childlike] [giọng bé] Con thích bao này!\n…\n[cheerful] [childlike] Nhỏ xíu như tay con nè\n…\n[cheerful] [childlike] Tết vui vẻ!"
+          }
         },
         {
           "ten": "3 cách gấp tiền vào bao mini",
@@ -326,31 +391,41 @@
               "giay": "0–3s",
               "hinh": "Tay cầm tờ 500K và bao mini",
               "loi": "Bao mini mà tiền to thì gấp sao?",
-              "chu": "3 cách gấp tiền vào bao mini"
+              "chu": "3 cách gấp tiền vào bao mini",
+              "prompt": "Close-up on a wooden table: one hand holds a Vietnamese 500,000 dong polymer note, the other holds a mini square red envelope from the reference photo; both are lifted toward the camera. Soft daylight, peach blossom blurred behind.",
+              "ref": true
             },
             {
               "giay": "3–8s",
               "hinh": "Cách 1: gấp đôi 2 lần",
               "loi": "Cách một gấp tư",
-              "chu": "① Gấp tư – nhanh"
+              "chu": "① Gấp tư – nhanh",
+              "prompt": "Top-down close-up: hands fold a banknote in half, then in half again into a small square, then slide it into a mini red envelope. Slow, clear movements, natural daylight, realistic paper.",
+              "ref": false
             },
             {
               "giay": "8–13s",
               "hinh": "Cách 2: gấp hình quạt",
               "loi": "Cách hai gấp quạt cho sang",
-              "chu": "② Gấp quạt – sang"
+              "chu": "② Gấp quạt – sang",
+              "prompt": "Top-down close-up: hands accordion-fold a banknote into a small fan shape, pinch the bottom, and tuck it into a mini red envelope so the fan peeks out of the top. Slow, clear movements, soft light.",
+              "ref": false
             },
             {
               "giay": "13–18s",
               "hinh": "Cách 3: cuộn tròn buộc chỉ đỏ",
               "loi": "Cách ba cuộn tròn buộc chỉ",
-              "chu": "③ Cuộn lộc – lạ"
+              "chu": "③ Cuộn lộc – lạ",
+              "prompt": "Top-down close-up: hands roll a banknote into a tight tube and tie it with a thin red string in a bow, then lay it next to a mini envelope. Slow movements, natural daylight.",
+              "ref": false
             },
             {
               "giay": "18–22s",
               "hinh": "Xếp 3 bao lên khay",
               "loi": "Bao ở giỏ hàng nha",
-              "chu": "Lưu lại để Tết dùng 📌"
+              "chu": "Lưu lại để Tết dùng 📌",
+              "prompt": "Overhead: three finished mini envelopes lie on a red lacquer tray, each showing a different folding style; a hand places a sprig of kumquat leaves beside them. Calm, still, warm light.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại để Tết lì xì cho đẹp nha 📌🧧",
@@ -365,7 +440,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Bạn hay gấp kiểu nào? 1, 2 hay 3?",
           "prompt_ai": "Hands folding Vietnamese banknotes into mini red envelope, three styles, top-down view, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc, rõ ràng kiểu hướng dẫn",
+            "tag": "[confident] [friendly]",
+            "ghi_chu": "",
+            "kich_ban": "[confident] [friendly] Bao mini mà tiền to thì gấp sao?\n…\n[confident] [friendly] Cách một gấp tư\n…\n[confident] [friendly] Cách hai gấp quạt cho sang\n…\n[confident] [friendly] Cách ba cuộn tròn buộc chỉ\n…\n[confident] [friendly] Bao ở giỏ hàng nha"
+          }
         }
       ]
     },
@@ -455,25 +535,33 @@
               "giay": "0–4s",
               "hinh": "Cận tay cầm bao mini, nền khay mứt",
               "loi": "Đám cưới phải có phong bì, Tết thì phải có lì xì mới vui",
-              "chu": "Tết năm nay lì xì khác một xíu 🧧"
+              "chu": "Tết năm nay lì xì khác một xíu 🧧",
+              "prompt": "Close-up: a hand holds one square red envelope from the reference photo with a cream calligraphy panel above a woven jute rug; a small bowl of mứt and a cup of tea are softly blurred behind. Natural afternoon sunlight from a window creates a warm stripe across the rug.",
+              "ref": true
             },
             {
               "giay": "4–12s",
               "hinh": "Thước đo 8cm đặt cạnh bao, miết giấy",
               "loi": "Bao vuông mini 8 phân, giấy dày, in sắc nét",
-              "chu": "8cm · giấy dày · in sắc"
+              "chu": "8cm · giấy dày · in sắc",
+              "prompt": "Close-up top-down on the jute rug: a small wooden ruler is laid beside the square envelope showing about 8 centimeters; a fingertip runs along the embossed leaf texture of the envelope. Natural sunlight, crisp paper and rug fibers.",
+              "ref": true
             },
             {
               "giay": "12–20s",
               "hinh": "Xoè 6 màu",
               "loi": "Một set 60 cái 6 màu, chữ thư pháp truyền thống",
-              "chu": "60 cái · 6 màu"
+              "chu": "60 cái · 6 màu",
+              "prompt": "Top-down on the jute rug: hands lay out six square envelopes in red, green, navy and orange from the reference photo in a staggered grid, one by one. Bright natural daylight, soft shadows under each envelope.",
+              "ref": true
             },
             {
               "giay": "20–26s",
               "hinh": "Lật mặt sau không in năm",
               "loi": "Không in năm nên Tết sau dùng tiếp được",
-              "chu": "Không in năm = dùng nhiều Tết"
+              "chu": "Không in năm = dùng nhiều Tết",
+              "prompt": "Close-up: a hand flips one envelope over to show its plain back without any year printed, then flips it back to the calligraphy side. Natural sunlight, slow motion of the hand, realistic paper.",
+              "ref": true
             }
           ],
           "caption": "Tết năm nay muốn lì xì khác một xíu thì thử bao vuông mini nha 🧧",
@@ -488,7 +576,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Bạn lì xì bao nhiêu người mỗi Tết? Set 60 cái có đủ không?",
           "prompt_ai": "Close-up of square mini red envelope next to ruler showing 8cm, Tet tray background, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc nhẹ nhàng, hơi duyên",
+            "tag": "[warm] [storytelling]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [storytelling] Đám cưới phải có phong bì, Tết thì phải có lì xì mới vui\n…\n[warm] [storytelling] Bao vuông mini 8 phân, giấy dày, in sắc nét\n…\n[warm] [storytelling] Một set 60 cái 6 màu, chữ thư pháp truyền thống\n…\n[warm] [storytelling] Không in năm nên Tết sau dùng tiếp được"
+          }
         },
         {
           "ten": "Lì xì cả họ hết bao nhiêu bao?",
@@ -501,25 +594,33 @@
               "giay": "0–4s",
               "hinh": "Giấy note ghi danh sách: ông bà, cháu, hàng xóm…",
               "loi": "Nhà mình đếm thử Tết này lì xì bao nhiêu người",
-              "chu": "Tết này lì xì bao nhiêu người?"
+              "chu": "Tết này lì xì bao nhiêu người?",
+              "prompt": "Top-down on a wooden desk: a hand writes a short handwritten list on a yellow sticky note with a black pen (the writing is illegible scribbles, small), next to a stack of square red envelopes. Soft daylight, a cup of tea at the edge.",
+              "ref": false
             },
             {
               "giay": "4–12s",
               "hinh": "Đếm từng nhóm, cộng lên 47",
               "loi": "Cháu nội ngoại 18, hàng xóm 12, đầu năm đi chúc 17",
-              "chu": "18 + 12 + 17 = 47 bao"
+              "chu": "18 + 12 + 17 = 47 bao",
+              "prompt": "Close-up on the sticky note: the pen taps three lines one after another, then draws a quick circle around the bottom of the list. Natural daylight, shallow depth of field.",
+              "ref": false
             },
             {
               "giay": "12–20s",
               "hinh": "Mở set 60 cái",
               "loi": "Set 60 cái là dư, có 6 màu chia nhóm luôn",
-              "chu": "Set 60 · dư 13 bao"
+              "chu": "Set 60 · dư 13 bao",
+              "prompt": "Top-down on a jute rug: hands open a box set of square envelopes from the reference photo, revealing neat stacks in six colors. Bright daylight.",
+              "ref": true
             },
             {
               "giay": "20–25s",
               "hinh": "Chia bao theo màu cho từng nhóm",
               "loi": "Màu đỏ cho người lớn, pastel cho trẻ con",
-              "chu": "Mẹo: chia màu theo nhóm"
+              "chu": "Mẹo: chia màu theo nhóm",
+              "prompt": "Top-down: hands sort the envelopes into two piles — deep red ones on the left, softer orange and green on the right. Calm, deliberate motions, daylight.",
+              "ref": true
             }
           ],
           "caption": "Tết này nhà bạn cần bao nhiêu bao lì xì? 🧮🧧",
@@ -534,7 +635,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Comment số bao nhà bạn cần, mình xem ai lì xì nhiều nhất 😆",
           "prompt_ai": "Handwritten checklist of family members for lucky money with stack of red envelopes, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28–32, giọng Bắc đời thường, vui",
+            "tag": "[casual] [thinking]",
+            "ghi_chu": "",
+            "kich_ban": "[casual] [thinking] Nhà mình đếm thử Tết này lì xì bao nhiêu người\n…\n[casual] [thinking] Cháu nội ngoại 18, hàng xóm 12, đầu năm đi chúc 17\n…\n[casual] [thinking] Set 60 cái là dư, có 6 màu chia nhóm luôn\n…\n[casual] [thinking] Màu đỏ cho người lớn, pastel cho trẻ con"
+          }
         },
         {
           "ten": "Lì xì vuông vs lì xì dài – phỏng vấn mẹ",
@@ -547,25 +653,33 @@
               "giay": "0–4s",
               "hinh": "Hai người ngồi bàn, con đưa bao mini",
               "loi": "Mẹ ơi năm nay mình lì xì bao vuông nha",
-              "chu": "\"Vuông thì bỏ tiền sao con?\""
+              "chu": "\"Vuông thì bỏ tiền sao con?\"",
+              "prompt": "Over-the-shoulder shot from behind a young woman: she slides a square red envelope from the reference photo across a wooden dining table toward her mother, whose hands rest on the table (mother's face out of focus). Warm evening light, Vietnamese home kitchen behind.",
+              "ref": true
             },
             {
               "giay": "4–12s",
               "hinh": "Con gấp tiền vào demo",
               "loi": "Gấp làm tư là vừa nè mẹ",
-              "chu": "Gấp tư là vừa khít"
+              "chu": "Gấp tư là vừa khít",
+              "prompt": "Close-up on the table: the daughter's hands fold a banknote in quarters and slip it neatly into the square envelope while the mother's hands are visible watching at the edge of frame. Warm tungsten light.",
+              "ref": false
             },
             {
               "giay": "12–20s",
               "hinh": "Mẹ cầm lên ngắm chữ thư pháp, gật gù",
               "loi": "Ừ chữ đẹp, nhìn sang",
-              "chu": "Mẹ duyệt ✅"
+              "chu": "Mẹ duyệt ✅",
+              "prompt": "Close-up: the mother's hands (mid-50s, a jade bracelet) pick up the square envelope and tilt it toward the light to look at the calligraphy, turning it slowly. Warm light, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cả hai cười",
               "loi": "",
-              "chu": "Link giỏ hàng góc trái"
+              "chu": "Link giỏ hàng góc trái",
+              "prompt": "Medium shot from the side, both women seen in profile at the dining table, laughing naturally, mouths only slightly open, shoulders relaxed. Warm home lighting, Tết decorations blurred behind. No talking toward camera.",
+              "ref": false
             }
           ],
           "caption": "Thuyết phục mẹ đổi bao lì xì thành công 😆🧧",
@@ -580,7 +694,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Nhà bạn ai là người lo lì xì Tết?",
           "prompt_ai": "Mother and daughter at home table discussing mini red envelopes, warm Tet decor, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "2 giọng: Con gái 22 tuổi (giọng Bắc trẻ) + Mẹ 52 tuổi (giọng Bắc ấm, hơi nghi ngờ)",
+            "tag": "[conversational]",
+            "ghi_chu": "Cảnh mặt người: góc nghiêng/sau vai để không lệch khẩu hình khi ghép voice.",
+            "kich_ban": "[conversational] Mẹ ơi năm nay mình lì xì bao vuông nha\n…\n[conversational] Gấp làm tư là vừa nè mẹ\n…\n[conversational] Ừ chữ đẹp, nhìn sang"
+          }
         },
         {
           "ten": "5 lý do nên đổi sang bao mini",
@@ -593,37 +712,49 @@
               "giay": "0–3s",
               "hinh": "Xấp bao xoè",
               "loi": "5 lý do nhà mình đổi sang bao mini",
-              "chu": "5 lý do đổi sang bao mini"
+              "chu": "5 lý do đổi sang bao mini",
+              "prompt": "Top-down on a jute rug: a wide fan of square envelopes from the reference photo; a hand slides in and taps the center. Bright daylight.",
+              "ref": true
             },
             {
               "giay": "3–7s",
               "hinh": "Bỏ vào túi áo",
               "loi": "Một, gọn bỏ túi",
-              "chu": "① Gọn"
+              "chu": "① Gọn",
+              "prompt": "Medium close-up: a hand slips three small square red envelopes into the chest pocket of a denim shirt; the pocket stays flat. Soft daylight.",
+              "ref": false
             },
             {
               "giay": "7–11s",
               "hinh": "Cận chữ thư pháp",
               "loi": "Hai, chữ đẹp sang",
-              "chu": "② Sang"
+              "chu": "② Sang",
+              "prompt": "Extreme close-up of the cream calligraphy panel on a red square envelope from the reference photo, camera slowly gliding across the brush strokes. Natural light, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "11–15s",
               "hinh": "Mặt sau trơn",
               "loi": "Ba, không in năm, dùng nhiều Tết",
-              "chu": "③ Không in năm"
+              "chu": "③ Không in năm",
+              "prompt": "Close-up: a hand flips a square envelope to show the plain back, holds it still for a beat. Daylight.",
+              "ref": true
             },
             {
               "giay": "15–19s",
               "hinh": "6 màu xếp hàng",
               "loi": "Bốn, sáu màu chia nhóm",
-              "chu": "④ 6 màu"
+              "chu": "④ 6 màu",
+              "prompt": "Top-down: six square envelopes in six colors slide into a line one after another, pushed by a finger. Daylight.",
+              "ref": true
             },
             {
               "giay": "19–23s",
               "hinh": "Set 60 cái",
               "loi": "Năm, một set lì xì đủ cả họ",
-              "chu": "⑤ 60 cái"
+              "chu": "⑤ 60 cái",
+              "prompt": "Overhead: a full box of 60 square envelopes, stacks neatly by color, camera slowly rises up. Daylight, warm tones.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại trước khi đi sắm Tết nha 📌",
@@ -638,7 +769,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Lý do nào thuyết phục bạn nhất?",
           "prompt_ai": "Mini red envelopes in shirt pocket, close-up calligraphy, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc nhanh, dứt khoát kiểu liệt kê",
+            "tag": "[energetic]",
+            "ghi_chu": "",
+            "kich_ban": "[energetic] 5 lý do nhà mình đổi sang bao mini\n…\n[energetic] Một, gọn bỏ túi\n…\n[energetic] Hai, chữ đẹp sang\n…\n[energetic] Ba, không in năm, dùng nhiều Tết\n…\n[energetic] Bốn, sáu màu chia nhóm\n…\n[energetic] Năm, một set lì xì đủ cả họ"
+          }
         },
         {
           "ten": "Lì xì gửi theo quà biếu",
@@ -651,25 +787,33 @@
               "giay": "0–4s",
               "hinh": "Giỏ quà Tết, tay kẹp bao mini vào nơ",
               "loi": "Biếu quà Tết nhà mình hay kẹp thêm bao lì xì mini",
-              "chu": "Mẹo biếu quà có tâm 🎁"
+              "chu": "Mẹo biếu quà có tâm 🎁",
+              "prompt": "Close-up: hands tuck one square red envelope from the reference photo under the red satin ribbon of a wicker Tết gift basket filled with wrapped boxes of tea and dried fruit. Soft daylight, warm tones.",
+              "ref": true
             },
             {
               "giay": "4–12s",
               "hinh": "Bao mini gài thiệp viết tay",
               "loi": "Kẹp với thiệp viết tay, người nhận thấy rất ấm",
-              "chu": "Bao mini + thiệp tay"
+              "chu": "Bao mini + thiệp tay",
+              "prompt": "Close-up: a small handwritten card (unreadable cursive) is clipped together with the square envelope on the basket handle. Natural light, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "12–20s",
               "hinh": "Đưa giỏ quà cho ông bà",
               "loi": "",
-              "chu": "Nhỏ thôi mà ý nghĩa"
+              "chu": "Nhỏ thôi mà ý nghĩa",
+              "prompt": "Medium shot from behind a young woman's shoulder: she hands the gift basket to an elderly couple sitting at a wooden table; their hands reach out to receive it. Warm interior light, peach blossom branch blurred. No dialogue on camera.",
+              "ref": false
             },
             {
               "giay": "20–24s",
               "hinh": "Cận set bao",
               "loi": "Set 60 cái ở giỏ hàng",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Close-up product shot: a stack of square envelopes from the reference photo on a jute rug, camera slowly orbits a few degrees. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Biếu quà Tết thêm một chút tinh tế 🎁🧧",
@@ -684,7 +828,12 @@
           "san_pham_id": "1737985360129001451",
           "cta": "Ghim: Bạn hay biếu gì dịp Tết?",
           "prompt_ai": "Tet gift basket with mini red envelope tucked into ribbon and handwritten card, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28–32, giọng Bắc ấm, tinh tế",
+            "tag": "[warm] [gentle]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [gentle] Biếu quà Tết nhà mình hay kẹp thêm bao lì xì mini\n…\n[warm] [gentle] Kẹp với thiệp viết tay, người nhận thấy rất ấm\n…\n[warm] [gentle] Set 60 cái ở giỏ hàng"
+          }
         },
         {
           "ten": "Bao mini làm đồ trang trí cây mai",
@@ -697,25 +846,33 @@
               "giay": "0–4s",
               "hinh": "Cây mai/đào giả chưa trang trí",
               "loi": "Bao lì xì dư đừng bỏ nha",
-              "chu": "Bao lì xì dư làm gì?"
+              "chu": "Bao lì xì dư làm gì?",
+              "prompt": "Medium shot: a bare artificial yellow mai (apricot blossom) tree in a ceramic pot stands in a Vietnamese living room corner by a window, no decorations yet. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Xỏ chỉ đỏ, treo bao mini lên cành",
               "loi": "Xỏ chỉ đỏ treo lên cành mai",
-              "chu": "Xỏ chỉ · treo cành"
+              "chu": "Xỏ chỉ · treo cành",
+              "prompt": "Close-up: hands thread a thin red string through the top of a square red envelope from the reference photo and hang it on a branch of the artificial mai tree; it swings gently. Daylight.",
+              "ref": true
             },
             {
               "giay": "14–20s",
               "hinh": "Cây mai đầy bao đỏ, đèn nháy bật",
               "loi": "",
-              "chu": "Trước 🆚 Sau"
+              "chu": "Trước 🆚 Sau",
+              "prompt": "Same mai tree now covered with dozens of small red envelopes hanging from its branches; a string of warm fairy lights switches on, glowing softly. Late afternoon light, warm and cozy.",
+              "ref": false
             },
             {
               "giay": "20–24s",
               "hinh": "Toàn cảnh phòng khách",
               "loi": "Set bao ở giỏ hàng",
-              "chu": "Lưu lại để Tết làm 📌"
+              "chu": "Lưu lại để Tết làm 📌",
+              "prompt": "Wide shot of the living room: the decorated mai tree beside a wooden sofa and a low table with a Tết candy tray, gentle slow push-in. Warm evening light.",
+              "ref": false
             }
           ],
           "caption": "Mẹo trang trí cây mai siêu rẻ bằng bao lì xì mini 🌼",
@@ -730,7 +887,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Nhà bạn chưng mai hay đào?",
           "prompt_ai": "Artificial apricot blossom tree decorated with hanging mini red envelopes and fairy lights, living room, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc vui, kiểu mẹo DIY",
+            "tag": "[cheerful]",
+            "ghi_chu": "",
+            "kich_ban": "[cheerful] Bao lì xì dư đừng bỏ nha\n…\n[cheerful] Xỏ chỉ đỏ treo lên cành mai\n…\n[cheerful] Set bao ở giỏ hàng"
+          }
         }
       ]
     },
@@ -820,25 +982,36 @@
               "giay": "0–4s",
               "hinh": "Ban công tối, bấm công tắc, 5 chùm pháo hoa LED bật sáng",
               "loi": "Tết này không cần đốt pháo cho nguy hiểm",
-              "chu": "Không đốt pháo vẫn rực rỡ 🎆"
+              "chu": "Không đốt pháo vẫn rực rỡ 🎆",
+              "prompt": "Night, front porch of a Vietnamese house: a hand plugs the LED firework light set from the reference photo into an outdoor socket; five silver starburst clusters hanging from the eaves above a kumquat tree light up at once. Real night exposure, slight sensor noise, warm porch light.",
+              "ref": true
             },
             {
               "giay": "4–14s",
               "hinh": "Cận từng chùm, dây bạc uốn xoè",
               "loi": "Năm chùm riêng, dây bạc phủ LED, uốn tròn xoè tuỳ ý",
-              "chu": "5 chùm · uốn được"
+              "chu": "5 chùm · uốn được",
+              "prompt": [
+                "Close-up at night: one starburst cluster of silver wires covered in tiny LEDs, a hand gently spreads the wires into a rounder ball shape. Bokeh of red lanterns behind.",
+                "Slow tilt up from the kumquat tree to three glowing starburst clusters hanging under the eaves, twinkling. Night, shallow depth of field."
+              ],
+              "ref": true
             },
             {
               "giay": "14–24s",
               "hinh": "Đổi các chế độ nháy",
               "loi": "Cắm điện 220V trực tiếp, nhiều chế độ nháy",
-              "chu": "220V · 8 chế độ"
+              "chu": "220V · 8 chế độ",
+              "prompt": "Medium shot at night: the light clusters switch between twinkle modes — steady glow, slow fade, quick sparkle — while the camera stays still on a tripod. Real exposure, no bloom exaggeration.",
+              "ref": true
             },
             {
               "giay": "24–30s",
               "hinh": "Cả nhà đứng ngắm ban công",
               "loi": "Treo ban công là cả xóm hỏi mua ở đâu",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Wide shot at night from the yard: a Vietnamese family of four, seen from behind, stands in front of the glowing porch with firework lights, peach blossom tree and red lanterns; the child points up. Warm, calm, handheld.",
+              "ref": false
             }
           ],
           "caption": "Không đốt pháo mà ban công vẫn rực rỡ như giao thừa 🎆",
@@ -853,7 +1026,12 @@
           "san_pham_id": "1738095583338071280",
           "cta": "Ghim: Nhà bạn treo ở ban công hay cổng?",
           "prompt_ai": "Balcony at night with five LED firework string lights bursting, Vietnamese Tet, family silhouettes, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28–32, giọng Nam/Bắc, hào hứng kiểu review",
+            "tag": "[excited]",
+            "ghi_chu": "",
+            "kich_ban": "[excited] Tết này không cần đốt pháo cho nguy hiểm\n…\n[excited] Năm chùm riêng, dây bạc phủ LED, uốn tròn xoè tuỳ ý\n…\n[excited] Cắm điện 220V trực tiếp, nhiều chế độ nháy\n…\n[excited] Treo ban công là cả xóm hỏi mua ở đâu"
+          }
         },
         {
           "ten": "Ban công trước – sau 1 phút",
@@ -866,25 +1044,33 @@
               "giay": "0–3s",
               "hinh": "Ban công tối trơn",
               "loi": "",
-              "chu": "Trước: tối thui 😶"
+              "chu": "Trước: tối thui 😶",
+              "prompt": "Locked-off shot at night of a small apartment balcony with plants and a railing, dark and plain, city lights far behind. Realistic low-light phone footage.",
+              "ref": false
             },
             {
               "giay": "3–6s",
               "hinh": "Bật đèn",
               "loi": "(tiếng tách + nhạc lên)",
-              "chu": "Sau: 🎆🎆🎆"
+              "chu": "Sau: 🎆🎆🎆",
+              "prompt": "Same locked-off framing: suddenly the LED firework clusters from the reference photo hanging along the balcony railing light up all at once. Realistic exposure change, slight phone auto-exposure adjustment.",
+              "ref": true
             },
             {
               "giay": "6–14s",
               "hinh": "Lia chậm từ dưới lên",
               "loi": "",
-              "chu": "5 chùm pháo hoa LED"
+              "chu": "5 chùm pháo hoa LED",
+              "prompt": "Slow upward pan along the balcony railing showing five glowing starburst clusters, wires shimmering. Night, natural bokeh.",
+              "ref": true
             },
             {
               "giay": "14–18s",
               "hinh": "Hàng xóm nhìn sang (diễn)",
               "loi": "",
-              "chu": "Cả xóm hỏi link 😆"
+              "chu": "Cả xóm hỏi link 😆",
+              "prompt": "Wide shot from the opposite building's window: the glowing balcony stands out among dark neighboring balconies; a neighbor's silhouette leans out to look. Night, handheld.",
+              "ref": false
             }
           ],
           "caption": "Biến ban công thành góc pháo hoa trong 1 phút 🎆",
@@ -899,7 +1085,12 @@
           "san_pham_id": "1738095583338071280",
           "cta": "Ghim: Cho mình xem ban công nhà bạn đi!",
           "prompt_ai": "Before and after of dark apartment balcony transformed by LED firework lights, night, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc trend Tết (thêm trong CapCut)",
+            "tag": "",
+            "ghi_chu": "Âm thanh: tiếng \"tách\" công tắc + nhạc lên ở cảnh 2.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Đêm giao thừa ở chung cư",
@@ -912,25 +1103,33 @@
               "giay": "0–5s",
               "hinh": "Cửa sổ chung cư, phố xa",
               "loi": "Ở chung cư không được đốt pháo",
-              "chu": "Giao thừa ở chung cư…"
+              "chu": "Giao thừa ở chung cư…",
+              "prompt": "Night, inside a Vietnamese apartment: view through a large window of a city skyline with distant buildings; reflections of a warm living room lamp in the glass. Calm, handheld, realistic.",
+              "ref": false
             },
             {
               "giay": "5–12s",
               "hinh": "Con nhỏ cùng bố treo đèn",
               "loi": "Nên năm nay hai bố con tự làm pháo hoa riêng",
-              "chu": "Pháo hoa của riêng nhà mình"
+              "chu": "Pháo hoa của riêng nhà mình",
+              "prompt": "Medium shot: a father and his young son, seen from behind, hang the LED firework light clusters from the reference photo along the window frame; the boy holds one cluster up carefully. Warm indoor light.",
+              "ref": true
             },
             {
               "giay": "12–20s",
               "hinh": "Đếm ngược 3-2-1 bật đèn",
               "loi": "Ba, hai, một!",
-              "chu": "3… 2… 1… 🎆"
+              "chu": "3… 2… 1… 🎆",
+              "prompt": "Close-up: the boy's small finger presses the switch on the light controller; the clusters burst into light. Night, the boy's face out of frame, warm glow on his hand.",
+              "ref": true
             },
             {
               "giay": "20–28s",
               "hinh": "Cả nhà ôm nhau ngắm",
               "loi": "Năm mới bình an nha cả nhà",
-              "chu": "Link đèn ở giỏ hàng"
+              "chu": "Link đèn ở giỏ hàng",
+              "prompt": "Medium shot from behind: the family of three sits close together on the floor in front of the glowing window, the mother rests her head on the father's shoulder. Warm, quiet, intimate.",
+              "ref": false
             }
           ],
           "caption": "Giao thừa ở chung cư vẫn có pháo hoa của riêng nhà mình ❤️",
@@ -945,7 +1144,12 @@
           "san_pham_id": "1738095583338071280",
           "cta": "Ghim: Giao thừa năm nay bạn đón ở đâu?",
           "prompt_ai": "Father and child hanging LED firework lights at apartment window on New Year eve, emotional, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Bắc trầm ấm, kể chuyện cảm xúc",
+            "tag": "[nostalgic] [soft]",
+            "ghi_chu": "",
+            "kich_ban": "[nostalgic] [soft] Ở chung cư không được đốt pháo\n…\n[nostalgic] [soft] Nên năm nay hai bố con tự làm pháo hoa riêng\n…\n[nostalgic] [soft] Ba, hai, một!\n…\n[nostalgic] [soft] Năm mới bình an nha cả nhà"
+          }
         },
         {
           "ten": "3 chỗ treo đèn pháo hoa đẹp nhất",
@@ -958,31 +1162,41 @@
               "giay": "0–3s",
               "hinh": "Cầm bộ đèn",
               "loi": "Có đèn pháo hoa rồi treo đâu cho đẹp?",
-              "chu": "3 chỗ treo đẹp nhất"
+              "chu": "3 chỗ treo đẹp nhất",
+              "prompt": "Close-up: hands hold the coiled LED firework light set from the reference photo in front of a wooden door at dusk. Natural light.",
+              "ref": true
             },
             {
               "giay": "3–9s",
               "hinh": "Treo cổng nhà",
               "loi": "Một, cổng nhà – khách tới là thấy",
-              "chu": "① Cổng"
+              "chu": "① Cổng",
+              "prompt": "Night: the light clusters hang over a Vietnamese house gate with red lanterns, glowing; camera slowly walks toward the gate. Realistic low light.",
+              "ref": true
             },
             {
               "giay": "9–15s",
               "hinh": "Treo cây mai/đào lớn",
               "loi": "Hai, quấn lên cây đào",
-              "chu": "② Cây đào"
+              "chu": "② Cây đào",
+              "prompt": "Night close-up: the silver LED wires wrapped around branches of a large peach blossom tree in a courtyard, pink flowers lit by tiny lights. Shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "15–21s",
               "hinh": "Treo trần phòng khách",
               "loi": "Ba, trần phòng khách chụp ảnh Tết",
-              "chu": "③ Phòng khách"
+              "chu": "③ Phòng khách",
+              "prompt": "Night interior: the clusters hang from the living room ceiling above a low table with a Tết candy tray; a young woman takes a phone photo underneath, seen from behind.",
+              "ref": true
             },
             {
               "giay": "21–25s",
               "hinh": "Ghép 3 cảnh",
               "loi": "Đèn ở giỏ hàng",
-              "chu": "Bạn chọn chỗ nào?"
+              "chu": "Bạn chọn chỗ nào?",
+              "prompt": "Night, slow steady push-in toward a Vietnamese house gate decorated with the glowing silver firework clusters and two red lanterns, a motorbike parked at the side, warm streetlight. Calm and clean.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại để Tết treo cho đẹp nha 📌🎆",
@@ -997,7 +1211,12 @@
           "san_pham_id": "1738095583338071280",
           "cta": "Ghim: Chọn 1, 2 hay 3?",
           "prompt_ai": "Three Tet locations decorated with LED firework lights: gate, peach tree, living room ceiling, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Bắc, nhanh, rõ ràng",
+            "tag": "[friendly]",
+            "ghi_chu": "Cảnh 5: ghép 3 cảnh trước thành chia 3 màn hình trong CapCut, clip này làm nền kết.",
+            "kich_ban": "[friendly] Có đèn pháo hoa rồi treo đâu cho đẹp?\n…\n[friendly] Một, cổng nhà – khách tới là thấy\n…\n[friendly] Hai, quấn lên cây đào\n…\n[friendly] Ba, trần phòng khách chụp ảnh Tết\n…\n[friendly] Đèn ở giỏ hàng"
+          }
         },
         {
           "ten": "Combo đèn pháo hoa + đèn lồng",
@@ -1010,25 +1229,33 @@
               "giay": "0–4s",
               "hinh": "Hai bộ đèn trên sàn",
               "loi": "Muốn nhà sáng kiểu phố cổ",
-              "chu": "Phối đèn kiểu phố cổ 🏮"
+              "chu": "Phối đèn kiểu phố cổ 🏮",
+              "prompt": "Top-down on wooden floor tiles: a coiled string of red lantern lights from the reference photo and a box of LED firework clusters lie side by side. Daylight.",
+              "ref": true
             },
             {
               "giay": "4–12s",
               "hinh": "Treo dây đèn lồng 8 khía dọc lan can",
               "loi": "Dây đèn lồng chạy dọc lan can",
-              "chu": "Đèn lồng 8 khía"
+              "chu": "Đèn lồng 8 khía",
+              "prompt": "Evening: hands hang the string of small red lantern lights along a balcony railing; lanterns light up softly red. Warm dusk light.",
+              "ref": true
             },
             {
               "giay": "12–20s",
               "hinh": "Thêm pháo hoa LED ở góc",
               "loi": "Thêm hai chùm pháo hoa ở góc",
-              "chu": "+ Pháo hoa LED"
+              "chu": "+ Pháo hoa LED",
+              "prompt": "Evening: two silver LED firework clusters are added at the balcony corners, glowing above the red lantern string. Handheld, realistic.",
+              "ref": true
             },
             {
               "giay": "20–26s",
               "hinh": "Toàn cảnh lung linh",
               "loi": "",
-              "chu": "Link 2 món ở giỏ hàng"
+              "chu": "Link 2 món ở giỏ hàng",
+              "prompt": "Wide night shot of the balcony glowing red and silver like an old-town street in Hội An, potted plants, a wooden chair; slow pan. Real night exposure.",
+              "ref": false
             }
           ],
           "caption": "Phối đèn kiểu phố cổ ngay tại nhà 🏮🎆",
@@ -1043,7 +1270,12 @@
           "san_pham_id": "1731597195249813825",
           "cta": "Ghim: Bạn thích đèn lồng hay pháo hoa hơn?",
           "prompt_ai": "Balcony railing with string of lantern lights and LED fireworks, Hoi An vibe, night, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25–30, giọng Nam ngọt, hơi hoài cổ",
+            "tag": "[dreamy]",
+            "ghi_chu": "",
+            "kich_ban": "[dreamy] Muốn nhà sáng kiểu phố cổ\n…\n[dreamy] Dây đèn lồng chạy dọc lan can\n…\n[dreamy] Thêm hai chùm pháo hoa ở góc"
+          }
         },
         {
           "ten": "Test đèn: có nóng, có tốn điện không?",
@@ -1056,25 +1288,33 @@
               "giay": "0–4s",
               "hinh": "Cầm ổ cắm + đồng hồ đo điện",
               "loi": "Treo cả đêm có tốn điện không?",
-              "chu": "Test thật: nóng? tốn điện?"
+              "chu": "Test thật: nóng? tốn điện?",
+              "prompt": "Close-up: a hand plugs a small digital power meter into a wall socket, then plugs the light set into it; the meter screen glows (numbers unreadable, small). Indoor daylight.",
+              "ref": false
             },
             {
               "giay": "4–12s",
               "hinh": "Đo công suất hiển thị",
               "loi": "Đo thử chỉ vài chục oát",
-              "chu": "Công suất thấp ✅"
+              "chu": "Công suất thấp ✅",
+              "prompt": "Extreme close-up of the power meter display (digits blurred), camera holds still, slight focus breathing. Indoor light.",
+              "ref": false
             },
             {
               "giay": "12–20s",
               "hinh": "Sờ tay vào bóng sau 2 giờ",
               "loi": "Hai tiếng sờ vẫn mát",
-              "chu": "Sau 2 tiếng vẫn mát ✅"
+              "chu": "Sau 2 tiếng vẫn mát ✅",
+              "prompt": "Close-up: after hours of use, a hand touches and squeezes several tiny LED bulbs on the silver wires from the reference photo, holding them without flinching. Night, warm light.",
+              "ref": true
             },
             {
               "giay": "20–25s",
               "hinh": "Cảnh đèn đẹp",
               "loi": "Yên tâm treo cả Tết",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Night wide shot: the glowing firework clusters over a porch with a kumquat tree, steady and calm. Realistic exposure.",
+              "ref": true
             }
           ],
           "caption": "Giải đáp thắc mắc hay gặp nhất về đèn pháo hoa LED 🎆",
@@ -1089,7 +1329,12 @@
           "san_pham_id": "1738095583338071280",
           "cta": "Ghim: Bạn còn thắc mắc gì về đèn? Comment mình test tiếp",
           "prompt_ai": "Hand touching LED string light bulbs with power meter showing low watts, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nam 30, giọng Bắc chắc chắn, kiểu test thật",
+            "tag": "[matter-of-fact]",
+            "ghi_chu": "Số hiển thị trên đồng hồ: chèn chữ trong CapCut (AI không tạo số chính xác).",
+            "kich_ban": "[matter-of-fact] Treo cả đêm có tốn điện không?\n…\n[matter-of-fact] Đo thử chỉ vài chục oát\n…\n[matter-of-fact] Hai tiếng sờ vẫn mát\n…\n[matter-of-fact] Yên tâm treo cả Tết"
+          }
         }
       ]
     },
@@ -1178,25 +1423,36 @@
               "giay": "0–4s",
               "hinh": "Mở nắp hộp lì xì gieo quẻ, 12 bao lộ ra",
               "loi": "Đầu năm cả nhà rút quẻ nè",
-              "chu": "Rút quẻ đầu năm 🎴"
+              "chu": "Rút quẻ đầu năm 🎴",
+              "prompt": "Medium close-up on a wooden table with a wooden wall behind: the red hexagonal fortune lì xì box from the reference photo stands in the center between white hydrangeas on the left and a small white lamp on the right; a hand lifts the red fortune sticks slightly so they rise out of the box. Soft indoor light.",
+              "ref": true
             },
             {
               "giay": "4–20s",
               "hinh": "Từng người rút, đọc to, phản ứng",
               "loi": "(bố) \"Tiền vào như nước\"… (mẹ) \"Vạn sự như ý\"",
-              "chu": "Bố: Tiền vào như nước 💰"
+              "chu": "Bố: Tiền vào như nước 💰",
+              "prompt": [
+                "Close-up: an older man's hand (father, 55, with a wristwatch) pulls one red fortune envelope stick from the box and unfolds the paper inside; his face stays out of frame. Warm light.",
+                "Close-up: a woman's hand with a jade bracelet pulls another stick from the box and holds it up; laughter-like body movement, face out of frame. Warm light."
+              ],
+              "ref": true
             },
             {
               "giay": "20–28s",
               "hinh": "Cận 12 quẻ 12 con giáp",
               "loi": "Mỗi bao một con giáp một lời chúc",
-              "chu": "12 con giáp · 12 lời chúc"
+              "chu": "12 con giáp · 12 lời chúc",
+              "prompt": "Top-down: twelve red fortune envelopes from the box are fanned out on the wooden table, each with a small cute zodiac animal illustration. Slow push-in. Soft light.",
+              "ref": true
             },
             {
               "giay": "28–32s",
               "hinh": "Cả nhà cười",
               "loi": "Hộp ở giỏ hàng nha",
-              "chu": "Nhà bạn rút được gì?"
+              "chu": "Nhà bạn rút được gì?",
+              "prompt": "Medium shot from behind the family: four people gathered around the table with the red box, shoulders shaking with laughter, a child leaning in. Warm Tết living room light. No faces talking to camera.",
+              "ref": false
             }
           ],
           "caption": "Lì xì kiểu này vui cả nhà luôn 🎴🧧",
@@ -1211,7 +1467,12 @@
           "san_pham_id": "1731153697547979003",
           "cta": "Ghim: Comment tuổi của bạn, mình rút quẻ và trả lời bằng video nha 🎴",
           "prompt_ai": "Family hands drawing fortune envelopes from red Tet box, 12 zodiac animals, warm, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc vui, kiểu dẫn trò chơi gia đình",
+            "tag": "[cheerful]",
+            "ghi_chu": "",
+            "kich_ban": "[cheerful] Đầu năm cả nhà rút quẻ nè\n…\n[cheerful] [bố] \"Tiền vào như nước\"… [mẹ] \"Vạn sự như ý\"\n…\n[cheerful] Mỗi bao một con giáp một lời chúc\n…\n[cheerful] Hộp ở giỏ hàng nha"
+          }
         },
         {
           "ten": "Rút quẻ cho từng con giáp (series)",
@@ -1224,25 +1485,33 @@
               "giay": "0–3s",
               "hinh": "Tay cầm hộp, chữ tuổi to",
               "loi": "Tuổi Mùi năm nay rút được gì?",
-              "chu": "Rút quẻ cho tuổi MÙI 🐐"
+              "chu": "Rút quẻ cho tuổi MÙI 🐐",
+              "prompt": "Close-up: a hand holds the red hexagonal fortune box from the reference photo toward the camera against a wooden wall, slowly rotating it to show the cute sheep illustrations. Soft light.",
+              "ref": true
             },
             {
               "giay": "3–10s",
               "hinh": "Rút 1 bao, lật chậm",
               "loi": "(hồi hộp)",
-              "chu": "…"
+              "chu": "…",
+              "prompt": "Extreme close-up: two fingers slowly pull one red fortune stick out of the box, inch by inch, building suspense. Shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "10–16s",
               "hinh": "Đọc lời chúc",
               "loi": "Quẻ \"Phúc lộc song toàn\"!",
-              "chu": "Phúc lộc song toàn ✨"
+              "chu": "Phúc lộc song toàn ✨",
+              "prompt": "Close-up: the fingers unfold a small red paper from the stick and hold it toward the camera (writing small and soft-focused). Warm light.",
+              "ref": true
             },
             {
               "giay": "16–20s",
               "hinh": "Chỉ vào bình luận",
               "loi": "Comment tuổi bạn, mình rút tiếp",
-              "chu": "Tuổi bạn là gì? 👇"
+              "chu": "Tuổi bạn là gì? 👇",
+              "prompt": "Close-up: the hand points down toward the bottom of the frame, then gives a small thumbs-up. Clean background, soft light.",
+              "ref": false
             }
           ],
           "caption": "Tuổi Mùi vào nhận quẻ nha 🐐🎴 Comment tuổi để mình rút tiếp",
@@ -1257,7 +1526,12 @@
           "san_pham_id": "1738679389256844629",
           "cta": "Ghim: Comment tuổi → mình rút quẻ trả lời bằng video",
           "prompt_ai": "Hand pulling a fortune red envelope labelled with goat zodiac, suspense, close-up, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc tinh nghịch, hồi hộp",
+            "tag": "[suspenseful] [playful]",
+            "ghi_chu": "Lời chúc trên quẻ: chèn chữ CapCut, không để AI tạo chữ.",
+            "kich_ban": "[suspenseful] [playful] Tuổi Mùi năm nay rút được gì?\n…\n[suspenseful] [playful] Quẻ \"Phúc lộc song toàn\"!\n…\n[suspenseful] [playful] Comment tuổi bạn, mình rút tiếp"
+          }
         },
         {
           "ten": "Chơi gieo quẻ ở công ty tất niên",
@@ -1270,25 +1544,36 @@
               "giay": "0–4s",
               "hinh": "Bàn tiệc tất niên, hộp quẻ giữa bàn",
               "loi": "Tất niên công ty mình chơi rút quẻ lì xì",
-              "chu": "Tất niên rút quẻ 🎴"
+              "chu": "Tất niên rút quẻ 🎴",
+              "prompt": "Medium shot: an office year-end party table with trays of food, drinks and the red hexagonal fortune box from the reference photo in the center; colleagues' hands reach toward it. Fluorescent office lights mixed with warm party lights.",
+              "ref": true
             },
             {
               "giay": "4–16s",
               "hinh": "Đồng nghiệp lần lượt rút, cười",
               "loi": "Sếp rút trúng quẻ \"Thăng quan tiến chức\"",
-              "chu": "Sếp: Thăng quan tiến chức 😆"
+              "chu": "Sếp: Thăng quan tiến chức 😆",
+              "prompt": [
+                "Close-up: a man in a blue office shirt and tie draws a fortune stick and holds it up high; colleagues around him clap, faces softly blurred.",
+                "Medium shot from behind: a group of young office workers leans in, laughing, one pats the man's shoulder."
+              ],
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Cả phòng vỗ tay",
               "loi": "",
-              "chu": "Vui hơn bốc thăm thường"
+              "chu": "Vui hơn bốc thăm thường",
+              "prompt": "Wide shot: the whole office group clapping and cheering around the table, red Tết decorations on the wall, realistic phone footage with slight motion.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Cận hộp",
               "loi": "Hộp ở giỏ hàng",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up product shot: the red fortune box on the party table among glasses and plates, camera slowly orbits.",
+              "ref": true
             }
           ],
           "caption": "Tất niên chơi trò này cả phòng cười xỉu 😆🎴",
@@ -1303,7 +1588,12 @@
           "san_pham_id": "1731153697547979003",
           "cta": "Ghim: Tag đồng nghiệp muốn rút quẻ cùng",
           "prompt_ai": "Office year-end party, colleagues drawing fortune envelopes, laughter, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 27, giọng Nam/Bắc vui, không khí văn phòng",
+            "tag": "[excited] [laughing]",
+            "ghi_chu": "",
+            "kich_ban": "[excited] [laughing] Tất niên công ty mình chơi rút quẻ lì xì\n…\n[excited] [laughing] Sếp rút trúng quẻ \"Thăng quan tiến chức\"\n…\n[excited] [laughing] Hộp ở giỏ hàng"
+          }
         },
         {
           "ten": "Ông bà rút quẻ cho cháu",
@@ -1316,25 +1606,33 @@
               "giay": "0–5s",
               "hinh": "Ông cầm hộp, gọi video với cháu",
               "loi": "Ông rút cho cháu một quẻ nhé",
-              "chu": "Cháu không về được, ông rút giùm 🥺"
+              "chu": "Cháu không về được, ông rút giùm 🥺",
+              "prompt": "Medium shot: an elderly Vietnamese man (70s, white hair, cardigan) sits on a wooden sofa holding the red fortune box from the reference photo, a smartphone propped on the table in front of him showing a video call (screen softly blurred). Warm afternoon light.",
+              "ref": true
             },
             {
               "giay": "5–15s",
               "hinh": "Ông đọc chậm lời chúc",
               "loi": "\"Bình an – thuận buồm xuôi gió\"",
-              "chu": "Bình an · thuận buồm xuôi gió"
+              "chu": "Bình an · thuận buồm xuôi gió",
+              "prompt": "Close-up: the grandfather's wrinkled hands slowly unfold a fortune paper; he squints at it with reading glasses on, his mouth closed in a gentle smile. Warm window light.",
+              "ref": true
             },
             {
               "giay": "15–22s",
               "hinh": "Cháu trên màn hình rưng rưng",
               "loi": "Con cảm ơn ông",
-              "chu": "Tết là để về…"
+              "chu": "Tết là để về…",
+              "prompt": "Close-up of the smartphone screen on the table showing a young person on a video call, blurred and low resolution, wiping an eye, in a small rented room. Realistic screen glare.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Cận bao quẻ",
               "loi": "",
-              "chu": "Gửi một quẻ bình an cho người ở xa"
+              "chu": "Gửi một quẻ bình an cho người ở xa",
+              "prompt": "Close-up: the fortune paper placed carefully back in the red box on the wooden table beside a cup of tea. Still and quiet, warm light.",
+              "ref": true
             }
           ],
           "caption": "Tết là để về, nhà là để thương 🧧 Ai đang xa nhà điểm danh",
@@ -1349,7 +1647,12 @@
           "san_pham_id": "1731153697547979003",
           "cta": "Ghim: Bạn đang ở đâu? Tết này có về nhà không?",
           "prompt_ai": "Elderly grandfather reading fortune envelope on video call with grandchild, emotional, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "2 giọng: Ông 70 tuổi (giọng Bắc chậm, trầm) + Cháu 24 tuổi (giọng xúc động)",
+            "tag": "[tender] [emotional]",
+            "ghi_chu": "Ông không nói trước camera (môi khép) — voice lồng như lời kể.",
+            "kich_ban": "[tender] [emotional] Ông rút cho cháu một quẻ nhé\n…\n[tender] [emotional] \"Bình an – thuận buồm xuôi gió\"\n…\n[tender] [emotional] Con cảm ơn ông"
+          }
         },
         {
           "ten": "Đọc hết 12 lời chúc trong 20 giây",
@@ -1362,19 +1665,25 @@
               "giay": "0–3s",
               "hinh": "Hộp mở",
               "loi": "12 quẻ trong hộp này viết gì?",
-              "chu": "12 quẻ · 20 giây"
+              "chu": "12 quẻ · 20 giây",
+              "prompt": "Top-down: the red hexagonal fortune box from the reference photo opens on a wooden table, revealing red sticks. Soft light.",
+              "ref": true
             },
             {
               "giay": "3–17s",
               "hinh": "Lật nhanh từng bao, chữ hiện lên",
               "loi": "(đọc nhanh từng lời chúc)",
-              "chu": "Tý: … · Sửu: … · Dần: …"
+              "chu": "Tý: … · Sửu: … · Dần: …",
+              "prompt": "Fast top-down sequence: hands flip twelve small red fortune papers one after another, each revealed for half a second, rhythmic movements. Soft even light.",
+              "ref": true
             },
             {
               "giay": "17–20s",
               "hinh": "Úp hộp lại",
               "loi": "Bạn thích quẻ nào?",
-              "chu": "Lưu lại 📌"
+              "chu": "Lưu lại 📌",
+              "prompt": "Top-down: hands put the papers back and close the box, then slide it to the center. Soft light.",
+              "ref": true
             }
           ],
           "caption": "Đủ 12 con giáp, ai cũng có quẻ 🎴",
@@ -1389,7 +1698,12 @@
           "san_pham_id": "1738679389256844629",
           "cta": "Ghim: Quẻ nào hay nhất?",
           "prompt_ai": "Fast flipping through 12 zodiac fortune envelopes, top-down, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc nhanh, nhịp vui",
+            "tag": "[upbeat] [fast]",
+            "ghi_chu": "Cảnh 2: chèn tên 12 con giáp + lời chúc bằng chữ CapCut theo nhịp.",
+            "kich_ban": "[upbeat] [fast] 12 quẻ trong hộp này viết gì?\n…\n[upbeat] [fast] Bạn thích quẻ nào?"
+          }
         },
         {
           "ten": "Lì xì gieo quẻ vs lì xì thường",
@@ -1402,25 +1716,33 @@
               "giay": "0–4s",
               "hinh": "Đưa bé bao thường",
               "loi": "Cùng năm chục nghìn…",
-              "chu": "Lì xì thường: 😐"
+              "chu": "Lì xì thường: 😐",
+              "prompt": "Medium close-up: a small boy (6, red t-shirt), seen from behind his shoulder, receives a plain red envelope from an adult hand and shrugs, unimpressed. Living room, daylight.",
+              "ref": false
             },
             {
               "giay": "4–12s",
               "hinh": "Đưa bé hộp quẻ, bé tự rút",
               "loi": "…nhưng cho bé tự rút quẻ",
-              "chu": "Lì xì gieo quẻ: 🤩"
+              "chu": "Lì xì gieo quẻ: 🤩",
+              "prompt": "Same boy from behind his shoulder: an adult hand holds out the red hexagonal fortune box from the reference photo; the boy's hand reaches in eagerly and pulls a stick. Daylight.",
+              "ref": true
             },
             {
               "giay": "12–20s",
               "hinh": "Bé đọc lời chúc to",
               "loi": "\"Học giỏi chăm ngoan\"!",
-              "chu": "Bé đọc to lời chúc"
+              "chu": "Bé đọc to lời chúc",
+              "prompt": "Close-up on the boy's small hands unfolding the fortune paper, wiggling with excitement. Daylight, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cận hộp",
               "loi": "Hộp ở giỏ hàng",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Product shot: the red fortune box on a wooden table next to a kumquat pot, slow push-in. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Lì xì có \"trò chơi\" thì trẻ con thích gấp đôi 🧧",
@@ -1435,7 +1757,12 @@
           "san_pham_id": "1731153697547979003",
           "cta": "Ghim: Bé nhà bạn thích kiểu nào?",
           "prompt_ai": "Child excitedly drawing a fortune envelope from a red box, reaction shot, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "2 giọng: Mẹ 30 tuổi giọng Bắc + bé trai 6 tuổi",
+            "tag": "[playful]",
+            "ghi_chu": "Không quay mặt bé nói — giữ góc sau vai.",
+            "kich_ban": "[playful] Cùng năm chục nghìn…\n…\n[playful] …nhưng cho bé tự rút quẻ\n…\n[playful] \"Học giỏi chăm ngoan\"!\n…\n[playful] Hộp ở giỏ hàng"
+          }
         }
       ]
     },
@@ -1523,25 +1850,36 @@
               "giay": "0–4s",
               "hinh": "Flycam/AI: hoàng hôn trên làng hoa cúc",
               "loi": "(nhạc Tết không lời)",
-              "chu": "Nhìn cảnh này mà nôn về nhà ăn Tết…"
+              "chu": "Nhìn cảnh này mà nôn về nhà ăn Tết…",
+              "prompt": "Drone shot at golden hour, slowly flying low over endless rows of round potted yellow chrysanthemum bushes in a Mekong Delta flower village; a farmer in a conical hat sprays water, mist glowing in the orange sun. Real drone footage look, slight haze.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Chuỗi cảnh: chợ hoa, phố đèn lồng, mâm ngũ quả",
               "loi": "",
-              "chu": "Còn 64 ngày nữa thôi"
+              "chu": "Còn 64 ngày nữa thôi",
+              "prompt": [
+                "Handheld walk through a busy Vietnamese Tết flower market at dusk: rows of kumquat trees, peach blossoms and orchids, people carrying pots, red lanterns overhead.",
+                "Close-up: a five-fruit tray on a wooden ancestral altar with incense smoke curling in warm light."
+              ],
+              "ref": false
             },
             {
               "giay": "14–22s",
               "hinh": "Cửa nhà, mẹ đứng đợi",
               "loi": "",
-              "chu": "Tết là để về, nhà là để thương 🌸"
+              "chu": "Tết là để về, nhà là để thương 🌸",
+              "prompt": "Medium shot at dusk: a Vietnamese mother in her 50s stands at the gate of a small yellow house with a red lantern, looking down the alley as if waiting for someone. Warm sunset light, gentle breeze.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Logo kênh",
               "loi": "",
-              "chu": "Follow Tết Nhà Mình để đếm ngược cùng nha"
+              "chu": "Follow Tết Nhà Mình để đếm ngược cùng nha",
+              "prompt": "Slow push-in on the yellow house gate at dusk, a red lantern swaying. Calm, warm.",
+              "ref": false
             }
           ],
           "caption": "Nhìn khung cảnh này mà nôn tới Tết…🌸🧧",
@@ -1556,7 +1894,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Bạn nhớ nhất cảnh gì của Tết quê?",
           "prompt_ai": "Golden hour aerial over Vietnamese chrysanthemum flower village, Tet market, lanterns, cinematic, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc trend Tết (thêm trong CapCut)",
+            "tag": "",
+            "ghi_chu": "Không lời. Chữ cảm xúc + logo kênh trong CapCut.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Tết quê 3 miền trong 20 giây",
@@ -1569,25 +1912,33 @@
               "giay": "0–6s",
               "hinh": "Cành đào, bánh chưng, phố Hà Nội",
               "loi": "",
-              "chu": "Miền Bắc: đào hồng · bánh chưng"
+              "chu": "Miền Bắc: đào hồng · bánh chưng",
+              "prompt": "Hanoi in early morning mist: a cyclist carries pink peach blossom branches along an old street with yellow colonial walls. Real street footage look.",
+              "ref": false
             },
             {
               "giay": "6–12s",
               "hinh": "Kinh thành Huế, bánh tét, hoa mai",
               "loi": "",
-              "chu": "Miền Trung: …"
+              "chu": "Miền Trung: …",
+              "prompt": "Huế: a quiet moat by the citadel wall at sunrise, a woman in a purple áo dài walks past yellow apricot flowers. Soft morning light.",
+              "ref": false
             },
             {
               "giay": "12–18s",
               "hinh": "Chợ hoa bến Bình Đông, mai vàng",
               "loi": "",
-              "chu": "Miền Nam: mai vàng · bánh tét"
+              "chu": "Miền Nam: mai vàng · bánh tét",
+              "prompt": "Saigon: a riverside Tết flower market at the Bình Đông wharf, boats unloading yellow mai trees, busy crowd at golden hour. Handheld documentary look.",
+              "ref": false
             },
             {
               "giay": "18–22s",
               "hinh": "Ghép 3 cảnh",
               "loi": "",
-              "chu": "Bạn ăn Tết miền nào? 👇"
+              "chu": "Bạn ăn Tết miền nào? 👇",
+              "prompt": "Three-panel feel is made in editing — generate: slow pan across a table holding bánh chưng, bánh tét and a tray of yellow mai flowers. Warm light.",
+              "ref": false
             }
           ],
           "caption": "Tết 3 miền, miền nào cũng thương 🌸🌼",
@@ -1602,7 +1953,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Comment miền của bạn: Bắc / Trung / Nam",
           "prompt_ai": "Split montage of Tet in Hanoi with peach blossoms, Hue, and Saigon flower market with yellow apricot, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc dịu, mỗi miền đổi chút ngữ điệu",
+            "tag": "[warm]",
+            "ghi_chu": "",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Tết ngày xưa vs Tết bây giờ",
@@ -1615,25 +1971,33 @@
               "giay": "0–6s",
               "hinh": "Cảnh AI phong cách film: nồi bánh chưng, pháo giấy",
               "loi": "",
-              "chu": "Tết ngày xưa: canh nồi bánh chưng cả đêm"
+              "chu": "Tết ngày xưa: canh nồi bánh chưng cả đêm",
+              "prompt": "Night in a 1990s Vietnamese rural yard: a family sits around a large pot of bánh chưng boiling over a wood fire, sparks rising, faces lit orange; film grain, faded colors like old home video.",
+              "ref": false
             },
             {
               "giay": "6–12s",
               "hinh": "Cảnh hiện đại: video call, đèn LED",
               "loi": "",
-              "chu": "Tết bây giờ: gọi video chúc Tết"
+              "chu": "Tết bây giờ: gọi video chúc Tết",
+              "prompt": "Modern apartment: a young woman holds a phone at arm's length on a video call with her parents (screen blurred), LED lights on a small artificial peach tree beside her. Clean realistic phone footage.",
+              "ref": false
             },
             {
               "giay": "12–20s",
               "hinh": "Cả nhà quây quần mâm cơm",
               "loi": "",
-              "chu": "Nhưng điều không đổi: về nhà"
+              "chu": "Nhưng điều không đổi: về nhà",
+              "prompt": "A multigenerational Vietnamese family sits around a Tết dinner table, seen from above at an angle, passing dishes, warm light, natural laughter without speaking to camera.",
+              "ref": false
             },
             {
               "giay": "20–24s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Tết là để về 🧧"
+              "chu": "Tết là để về 🧧",
+              "prompt": "Slow push-in on a family photo frame on a wooden shelf next to a vase of peach blossoms. Warm.",
+              "ref": false
             }
           ],
           "caption": "Dù xưa hay nay, Tết vẫn là để về nhà 🧧",
@@ -1648,7 +2012,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Kỷ niệm Tết xưa bạn nhớ nhất?",
           "prompt_ai": "Nostalgic film grain Vietnamese family boiling banh chung at night, 1990s, warm, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 32, giọng Bắc hoài niệm",
+            "tag": "[nostalgic]",
+            "ghi_chu": "",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Chợ hoa đêm 28 Tết (ASMR)",
@@ -1661,25 +2030,36 @@
               "giay": "0–4s",
               "hinh": "Chợ hoa ban đêm, tiếng rao",
               "loi": "(âm thanh môi trường)",
-              "chu": "Đeo tai nghe 🎧 chợ hoa đêm 28"
+              "chu": "Đeo tai nghe 🎧 chợ hoa đêm 28",
+              "prompt": "Night, crowded Tết flower market: motorbikes slowly pass carrying tall peach blossom branches, string lights overhead, handheld at walking pace. Real ambient sound recording style.",
+              "ref": false
             },
             {
               "giay": "4–16s",
               "hinh": "Xe máy chở đào, người mặc cả",
               "loi": "",
-              "chu": ""
+              "chu": "",
+              "prompt": [
+                "A vendor and a customer bargain over a kumquat tree, seen from behind, hands gesturing. Night market lights.",
+                "A woman ties a red ribbon on a pot of orchids. Night market bokeh."
+              ],
+              "ref": false
             },
             {
               "giay": "16–22s",
               "hinh": "Cận cành đào nở",
               "loi": "",
-              "chu": "Còn bao lâu nữa là Tết?"
+              "chu": "Còn bao lâu nữa là Tết?",
+              "prompt": "Extreme close-up of a peach blossom bud opening on a branch, soft bokeh lights behind. Night.",
+              "ref": false
             },
             {
               "giay": "22–25s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Follow để đếm ngược"
+              "chu": "Follow để đếm ngược",
+              "prompt": "Wide shot: the end of the market street, people walking away with flowers, lanterns swaying. Night.",
+              "ref": false
             }
           ],
           "caption": "Âm thanh của Tết 🎧🌸",
@@ -1694,7 +2074,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Âm thanh nào làm bạn thấy Tết nhất?",
           "prompt_ai": "Night Tet flower market, motorbikes carrying peach blossom branches, bokeh lights, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc trend Tết (thêm trong CapCut)",
+            "tag": "",
+            "ghi_chu": "ASMR: dùng tiếng chợ thật (SFX) — không nhạc.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Góc nhà mình đã sẵn sàng đón Tết",
@@ -1707,25 +2092,33 @@
               "giay": "0–4s",
               "hinh": "Phòng khách chưa trang trí",
               "loi": "Nôn Tết quá nên trang trí nhà trước luôn",
-              "chu": "Nôn Tết nên decor sớm 🌸"
+              "chu": "Nôn Tết nên decor sớm 🌸",
+              "prompt": "Wide shot: a plain modern Vietnamese living room with a sofa and bare white wall, no decorations. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Timelapse treo đèn lồng dê, cành đào",
               "loi": "",
-              "chu": "Đèn lồng dê Đinh Mùi 🐐"
+              "chu": "Đèn lồng dê Đinh Mùi 🐐",
+              "prompt": "Timelapse-style sequence: hands hang a red goat-shaped Tết lantern from the reference photo near the window, then place a tall peach blossom branch in a vase. Daylight.",
+              "ref": true
             },
             {
               "giay": "14–22s",
               "hinh": "Toàn cảnh ấm áp, tắt đèn trần",
               "loi": "",
-              "chu": "Nhìn là thấy Tết"
+              "chu": "Nhìn là thấy Tết",
+              "prompt": "Medium shot at dusk: the room now decorated, the goat lantern glowing warm red, overhead lights switch off leaving only warm lamps. Cozy.",
+              "ref": true
             },
             {
               "giay": "22–25s",
               "hinh": "Chỉ giỏ hàng",
               "loi": "",
-              "chu": "Đồ decor ở giỏ hàng"
+              "chu": "Đồ decor ở giỏ hàng",
+              "prompt": "Close-up: a hand gently taps the hanging goat lantern so it sways. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Nôn Tết quá nên decor nhà trước luôn 🏮",
@@ -1740,7 +2133,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Nhà bạn bắt đầu trang trí chưa?",
           "prompt_ai": "Living room timelapse decorated with goat-shaped red lanterns and peach blossom branch, warm, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc vui, nhẹ",
+            "tag": "[cheerful]",
+            "ghi_chu": "",
+            "kich_ban": "[cheerful] Nôn Tết quá nên trang trí nhà trước luôn"
+          }
         },
         {
           "ten": "Tết trong mắt người xa quê",
@@ -1753,25 +2151,33 @@
               "giay": "0–5s",
               "hinh": "Cửa sổ phòng trọ thành phố",
               "loi": "",
-              "chu": "Năm thứ 3 không về quê ăn Tết…"
+              "chu": "Năm thứ 3 không về quê ăn Tết…",
+              "prompt": "Night: a young woman (seen from behind) sits by the window of a small rented room in Saigon, city lights outside, a cup of instant noodles on the desk. Realistic low light.",
+              "ref": false
             },
             {
               "giay": "5–14s",
               "hinh": "Cảnh nhớ: mẹ gói bánh, bố cắm hoa",
               "loi": "",
-              "chu": "Nhớ mẹ gói bánh · nhớ bố cắm hoa"
+              "chu": "Nhớ mẹ gói bánh · nhớ bố cắm hoa",
+              "prompt": "Memory sequence with warm faded tones: a mother's hands wrap bánh chưng with dong leaves; a father arranges yellow chrysanthemums on an altar. Soft focus.",
+              "ref": false
             },
             {
               "giay": "14–22s",
               "hinh": "Cầm vé xe về quê",
               "loi": "",
-              "chu": "Năm nay nhất định phải về"
+              "chu": "Năm nay nhất định phải về",
+              "prompt": "Close-up: the young woman's hand holds a printed bus ticket and a backpack zipper, packing. Warm desk lamp.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Tết là để về, nhà là để thương"
+              "chu": "Tết là để về, nhà là để thương",
+              "prompt": "Wide shot at dawn: a coach bus pulls away from a city station, passengers with Tết gift bags. Soft morning light.",
+              "ref": false
             }
           ],
           "caption": "Năm nay nhất định phải về 🧧 Ai giống mình không?",
@@ -1786,7 +2192,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Bạn đã đặt vé về quê chưa?",
           "prompt_ai": "Young person looking out rented room window in city at night, memories of family Tet, cinematic, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 24, giọng Bắc trầm, kể chậm, có khoảng lặng",
+            "tag": "[melancholic] [soft]",
+            "ghi_chu": "",
+            "kich_ban": ""
+          }
         }
       ]
     },
@@ -1876,25 +2287,39 @@
               "giay": "0–4s",
               "hinh": "Vali mở, túi hạt dưa",
               "loi": "Muốn gửi hạt dưa sang nước ngoài ăn Tết",
-              "chu": "Gửi Tết cho người ở xa ✈️"
+              "chu": "Gửi Tết cho người ở xa ✈️",
+              "prompt": "Medium close-up: an open grey suitcase on a bed, half packed with clothes; a hand wearing a wooden bead bracelet places the red zip-lock bag of roasted watermelon seeds from the reference photo on top. Soft daylight from a window.",
+              "ref": true
             },
             {
               "giay": "4–14s",
               "hinh": "Cận túi zip kín, nhãn, hạn dùng",
               "loi": "Túi zip kín, nhãn rõ ràng, hạn dùng đầy đủ",
-              "chu": "Đóng gói kín · nhãn rõ"
+              "chu": "Đóng gói kín · nhãn rõ",
+              "prompt": [
+                "Close-up: the hand holds the red seed bag from the reference photo up in front of a white shelf with gold trim, tilting it so the zip seal and the clear window of black seeds catch the light.",
+                "Extreme close-up: fingers press along the zip-lock seal of the bag, closing it firmly. Daylight."
+              ],
+              "ref": true
             },
             {
               "giay": "14–24s",
               "hinh": "Cắn hạt, tiếng tách",
               "loi": "Rang củi, vị bơ, cắn giòn",
-              "chu": "Rang củi · vị bơ"
+              "chu": "Rang củi · vị bơ",
+              "prompt": [
+                "Macro close-up: two fingertips squeeze a single roasted black watermelon seed over a white saucer until the shell splits open and the pale kernel shows; shell halves drop onto the saucer. Daylight.",
+                "Close-up: a small white saucer piled with seed shells next to the open bag. Daylight."
+              ],
+              "ref": true
             },
             {
               "giay": "24–30s",
               "hinh": "Xếp vào thùng quà",
               "loi": "Link ở giỏ hàng",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Top-down: the seed bag is placed into a cardboard shipping box alongside a packet of tea and a small bánh chưng wrapped in leaves; hands fold the flaps closed. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Gửi chút vị Tết cho người thân ở xa ✈️🧧",
@@ -1909,7 +2334,12 @@
           "san_pham_id": "1735245149639181551",
           "cta": "Ghim: Nhà bạn có ai ở nước ngoài không?",
           "prompt_ai": "Suitcase packed with sealed bags of roasted watermelon seeds and Tet gifts, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Nam/Bắc chân thành, kiểu chia sẻ",
+            "tag": "[sincere]",
+            "ghi_chu": "",
+            "kich_ban": "[sincere] Muốn gửi hạt dưa sang nước ngoài ăn Tết\n…\n[sincere] Túi zip kín, nhãn rõ ràng, hạn dùng đầy đủ\n…\n[sincere] Rang củi, vị bơ, cắn giòn\n…\n[sincere] Link ở giỏ hàng"
+          }
         },
         {
           "ten": "Thi cắn hạt dưa",
@@ -1922,25 +2352,33 @@
               "giay": "0–3s",
               "hinh": "Ba người ngồi trước đĩa hạt",
               "loi": "Ai cắn hạt dưa nhanh nhất nhà?",
-              "chu": "Thử thách cắn hạt dưa 30s"
+              "chu": "Thử thách cắn hạt dưa 30s",
+              "prompt": "Medium shot from the side: three family members sit around a low wooden table with a plate of red watermelon seeds; a phone timer lies in the middle (screen blurred). Warm Tết living room.",
+              "ref": false
             },
             {
               "giay": "3–18s",
               "hinh": "Bấm giờ, cắn liên tục",
               "loi": "(tiếng tách tách)",
-              "chu": "⏱ 30 giây"
+              "chu": "⏱ 30 giây",
+              "prompt": "Close-up, fast rhythm: three pairs of hands quickly pick and crack seeds over separate small plates, shells piling up. Warm light, slight handheld energy.",
+              "ref": false
             },
             {
               "giay": "18–24s",
               "hinh": "Đếm vỏ",
               "loi": "Mẹ thắng 42 hạt!",
-              "chu": "Mẹ: 42 🏆"
+              "chu": "Mẹ: 42 🏆",
+              "prompt": "Close-up top-down: one hand pushes three plates of shells side by side, the middle plate clearly has the biggest pile. Warm light.",
+              "ref": false
             },
             {
               "giay": "24–28s",
               "hinh": "Cận túi hạt",
               "loi": "Hạt này dễ tách lắm",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up: the red seed bag from the reference photo set upright on the table beside the plates, slow push-in. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Tết nhà mình thi cắn hạt dưa 😆",
@@ -1955,7 +2393,12 @@
           "san_pham_id": "1735245149639181551",
           "cta": "Ghim: Bạn cắn được bao nhiêu hạt trong 30s?",
           "prompt_ai": "Family challenge cracking watermelon seeds on Tet table, timer, laughing, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "3 giọng: Mẹ 50 + bố 55 + con gái 20 — giọng Bắc vui, có tiếng cười",
+            "tag": "[playful] [laughing]",
+            "ghi_chu": "Số hạt / đồng hồ đếm: chữ CapCut.",
+            "kich_ban": "[playful] [laughing] Ai cắn hạt dưa nhanh nhất nhà?\n…\n[playful] [laughing] Mẹ thắng 42 hạt!\n…\n[playful] [laughing] Hạt này dễ tách lắm"
+          }
         },
         {
           "ten": "Khay mứt chuẩn 6 ngăn",
@@ -1968,25 +2411,33 @@
               "giay": "0–4s",
               "hinh": "Khay gỗ trống",
               "loi": "Khay mứt 6 ngăn xếp sao cho đẹp?",
-              "chu": "Xếp khay mứt chuẩn Tết"
+              "chu": "Xếp khay mứt chuẩn Tết",
+              "prompt": "Top-down: an empty dark walnut-grain wooden Tết candy tray with six compartments from the reference photo on a red tablecloth. Daylight.",
+              "ref": true
             },
             {
               "giay": "4–16s",
               "hinh": "Đổ lần lượt hạt dưa, hạt bí, mứt gừng…",
               "loi": "Hạt dưa ngăn giữa cho nổi",
-              "chu": "Hạt dưa đỏ ở giữa"
+              "chu": "Hạt dưa đỏ ở giữa",
+              "prompt": "Top-down: hands pour red watermelon seeds into the center compartment, then pumpkin seeds, candied ginger and coconut strips into the others, one by one. Natural motion, daylight.",
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Đậy nắp, quay xoay",
               "loi": "",
-              "chu": "Khay vân óc chó · 6 ngăn"
+              "chu": "Khay vân óc chó · 6 ngăn",
+              "prompt": "Close-up: hands close the lid of the tray, then rotate it 90 degrees to show the wood grain. Daylight, shallow depth of field.",
+              "ref": true
             },
             {
               "giay": "22–26s",
               "hinh": "Đặt lên bàn tiếp khách",
               "loi": "",
-              "chu": "Link khay + hạt ở giỏ"
+              "chu": "Link khay + hạt ở giỏ",
+              "prompt": "Medium shot: the filled tray on a living room coffee table next to a teapot and peach blossom branch. Warm light, slow orbit.",
+              "ref": true
             }
           ],
           "caption": "Xếp khay mứt Tết đẹp như tiệm 🍬",
@@ -2001,7 +2452,12 @@
           "san_pham_id": "1733074032730474259",
           "cta": "Ghim: Khay nhà bạn bao nhiêu ngăn?",
           "prompt_ai": "Top-down filling wooden 6-compartment Tet candy tray with seeds and candied fruits, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Bắc gọn gàng, hướng dẫn",
+            "tag": "[friendly]",
+            "ghi_chu": "",
+            "kich_ban": "[friendly] Khay mứt 6 ngăn xếp sao cho đẹp?\n…\n[friendly] Hạt dưa ngăn giữa cho nổi"
+          }
         },
         {
           "ten": "Cách chọn hạt dưa không phẩm màu",
@@ -2014,25 +2470,33 @@
               "giay": "0–4s",
               "hinh": "Hai đĩa hạt dưa",
               "loi": "Hạt dưa đỏ chót coi chừng phẩm màu",
-              "chu": "Mẹo thử hạt dưa có phẩm màu"
+              "chu": "Mẹo thử hạt dưa có phẩm màu",
+              "prompt": "Top-down on a white table: two small saucers of watermelon seeds side by side — the left one bright unnaturally red, the right one dark black with a subtle red edge. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–12s",
               "hinh": "Chà hạt lên khăn giấy ướt",
               "loi": "Chà lên khăn ướt, ra màu là có phẩm",
-              "chu": "Khăn ướt ra màu = ⚠️"
+              "chu": "Khăn ướt ra màu = ⚠️",
+              "prompt": "Close-up: a hand rubs a few bright red seeds on a wet white tissue; the tissue clearly turns pink-red. Daylight, macro detail.",
+              "ref": false
             },
             {
               "giay": "12–20s",
               "hinh": "Hạt rang củi không ra màu",
               "loi": "Loại rang củi này không ra màu",
-              "chu": "Không ra màu ✅"
+              "chu": "Không ra màu ✅",
+              "prompt": "Close-up: the hand rubs seeds from the red bag in the reference photo on another wet tissue; the tissue stays almost clean. Daylight.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cận túi",
               "loi": "Link ở giỏ hàng",
-              "chu": "Lưu lại 📌"
+              "chu": "Lưu lại 📌",
+              "prompt": "Close-up: the two tissues held side by side toward camera, then the red seed bag placed next to the clean one. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại mẹo này trước khi mua hạt Tết 📌",
@@ -2047,7 +2511,12 @@
           "san_pham_id": "1735245149639181551",
           "cta": "Ghim: Bạn từng mua phải hạt dưa ra màu chưa?",
           "prompt_ai": "Hands rubbing red watermelon seeds on wet tissue, comparison, kitchen, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 32, giọng Bắc chắc chắn, kiểu cảnh báo nhẹ",
+            "tag": "[serious] [helpful]",
+            "ghi_chu": "",
+            "kich_ban": "[serious] [helpful] Hạt dưa đỏ chót coi chừng phẩm màu\n…\n[serious] [helpful] Chà lên khăn ướt, ra màu là có phẩm\n…\n[serious] [helpful] Loại rang củi này không ra màu\n…\n[serious] [helpful] Link ở giỏ hàng"
+          }
         },
         {
           "ten": "Đếm ngược Tết bằng hạt dưa",
@@ -2060,19 +2529,25 @@
               "giay": "0–6s",
               "hinh": "Timelapse xếp hạt dưa thành số 64",
               "loi": "",
-              "chu": "Còn 64 ngày nữa là Tết"
+              "chu": "Còn 64 ngày nữa là Tết",
+              "prompt": "Top-down timelapse on a dark wooden table: hands arrange red watermelon seeds one by one into the shape of the number 64. Soft warm light, steady locked camera.",
+              "ref": false
             },
             {
               "giay": "6–12s",
               "hinh": "Thêm chữ \"Tết\"",
               "loi": "",
-              "chu": "Xếp bằng hạt dưa 🍉"
+              "chu": "Xếp bằng hạt dưa 🍉",
+              "prompt": "Top-down: hands add a small arrangement of seeds forming a heart shape beside the number. Warm light.",
+              "ref": false
             },
             {
               "giay": "12–16s",
               "hinh": "Bốc hạt ăn",
               "loi": "Xếp xong ăn luôn",
-              "chu": "Hạt ở giỏ hàng"
+              "chu": "Hạt ở giỏ hàng",
+              "prompt": "Close-up: a hand scoops some seeds back into the open red bag from the reference photo and takes one to eat. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Đếm ngược Tết theo cách nhà mình 🍉",
@@ -2087,7 +2562,12 @@
           "san_pham_id": "1735245149639181551",
           "cta": "Ghim: Mai đếm ngược bằng món gì tiếp?",
           "prompt_ai": "Timelapse arranging red watermelon seeds to form number 64 on wooden table, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc / âm thanh",
+            "tag": "",
+            "ghi_chu": "Số và chữ \"Tết\" xếp bằng hạt: AI dễ méo — nên chụp thật hoặc chèn chữ CapCut lên clip hạt.",
+            "kich_ban": ""
+          }
         },
         {
           "ten": "Mâm tiếp khách ngày Tết 100K",
@@ -2100,25 +2580,33 @@
               "giay": "0–4s",
               "hinh": "Tờ 100K trên bàn",
               "loi": "Tiếp khách ngày Tết chỉ 100 nghìn được không?",
-              "chu": "Mâm tiếp khách 100K?"
+              "chu": "Mâm tiếp khách 100K?",
+              "prompt": "Close-up: a single Vietnamese 100,000 dong note lies on a wooden tray. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–16s",
               "hinh": "Bày hạt dưa, trà, bánh",
               "loi": "Hạt dưa, ấm trà, vài cái bánh",
-              "chu": "Hạt dưa · trà · bánh"
+              "chu": "Hạt dưa · trà · bánh",
+              "prompt": "Top-down: hands set a plate of watermelon seeds from the reference photo bag, a clay teapot with two small cups, and a plate of simple Tết cakes on the tray. Daylight.",
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Mâm hoàn chỉnh",
               "loi": "Vẫn đầy đủ tươm tất",
-              "chu": "Vẫn tươm tất ✅"
+              "chu": "Vẫn tươm tất ✅",
+              "prompt": "Medium shot: the finished guest tray on a coffee table, a guest's hand (seen from the side) reaches for a teacup. Warm light.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Cận túi hạt",
               "loi": "Link ở giỏ",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up: the red seed bag from the reference photo placed beside the tray. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Tiếp khách Tết tiết kiệm mà vẫn tươm tất 🍵",
@@ -2133,7 +2621,12 @@
           "san_pham_id": "1735245149639181551",
           "cta": "Ghim: Bạn tiếp khách Tết bằng gì?",
           "prompt_ai": "Simple Tet guest table with seeds, tea pot and cakes, budget, warm, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Nam/Bắc tiết kiệm, vui",
+            "tag": "[cheerful]",
+            "ghi_chu": "",
+            "kich_ban": "[cheerful] Tiếp khách ngày Tết chỉ 100 nghìn được không?\n…\n[cheerful] Hạt dưa, ấm trà, vài cái bánh\n…\n[cheerful] Vẫn đầy đủ tươm tất\n…\n[cheerful] Link ở giỏ"
+          }
         }
       ]
     },
@@ -2358,25 +2851,36 @@
               "giay": "0–3s",
               "hinh": "Cả nhà cầm thẻ",
               "loi": "Sẵn sàng chưa? Cùng đếm nhé",
-              "chu": "5… 4… 3… 2… 1…"
+              "chu": "5… 4… 3… 2… 1…",
+              "prompt": "Medium shot: four family members' hands each hold a red lucky scratch card from the reference photo over a white table decorated with pink peonies and a pink gift bag. Warm daylight.",
+              "ref": true
             },
             {
               "giay": "3–18s",
               "hinh": "Cào thẻ, lộ số tiền/quà",
               "loi": "(hồi hộp, la hét)",
-              "chu": "Ai trúng 500K? 😱"
+              "chu": "Ai trúng 500K? 😱",
+              "prompt": [
+                "Close-up: a coin scratches the silver panel of a red lucky card, silver flakes falling, revealing a hidden area (no readable text). Macro, daylight.",
+                "Close-up: another hand scratches a second card quickly with a fingernail. Daylight."
+              ],
+              "ref": true
             },
             {
               "giay": "18–25s",
               "hinh": "Phản ứng bất ngờ",
               "loi": "Năm mới bình an!",
-              "chu": "Năm mới bình an 🧧"
+              "chu": "Năm mới bình an 🧧",
+              "prompt": "Medium shot from behind: family members jump up and hug, shoulders shaking with laughter, a teen girl raises her card high. Warm living room light.",
+              "ref": false
             },
             {
               "giay": "25–28s",
               "hinh": "Cận xấp thẻ",
               "loi": "Thẻ ở giỏ hàng",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Top-down: a stack of unscratched red lucky cards from the reference photo beside the pink peony. Slow push-in.",
+              "ref": true
             }
           ],
           "caption": "Lì xì kiểu cào thẻ hồi hộp hơn hẳn 😆🧧",
@@ -2391,7 +2895,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Bạn muốn cào ra bao nhiêu? 😆",
           "prompt_ai": "Family counting down then scratching lucky scratch cards, excitement, Tet living room, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Giọng nhóm: 1 nữ dẫn (giọng Bắc vui) + tiếng cả nhà đếm",
+            "tag": "[excited]",
+            "ghi_chu": "Số tiền trúng: chèn chữ CapCut. Tiếng đếm 5-4-3-2-1: thu thật hoặc ElevenLabs nhiều giọng.",
+            "kich_ban": "[excited] Sẵn sàng chưa? Cùng đếm nhé\n…\n[excited] Năm mới bình an!\n…\n[excited] Thẻ ở giỏ hàng"
+          }
         },
         {
           "ten": "Troll em trai bằng thẻ cào",
@@ -2404,25 +2913,33 @@
               "giay": "0–3s",
               "hinh": "Đưa thẻ cho em",
               "loi": "Cào đi, chị lì xì nè",
-              "chu": "Lì xì em trai bằng thẻ cào…"
+              "chu": "Lì xì em trai bằng thẻ cào…",
+              "prompt": "Over-the-shoulder from behind an older sister: she hands a red lucky scratch card from the reference photo to her teenage brother across a white table. Daylight.",
+              "ref": true
             },
             {
               "giay": "3–10s",
               "hinh": "Em cào, mặt hí hửng",
               "loi": "",
-              "chu": "…"
+              "chu": "…",
+              "prompt": "Close-up: the brother's hand scratches eagerly with a coin, silver flakes flying. Daylight.",
+              "ref": true
             },
             {
               "giay": "10–15s",
               "hinh": "Ra \"1.000đ\", mặt sượng",
               "loi": "Một nghìn hả chị???",
-              "chu": "1.000đ 💀"
+              "chu": "1.000đ 💀",
+              "prompt": "Medium shot from the side: the teenage brother leans back, slumps his shoulders dramatically and puts a hand on his forehead, mouth closed. Daylight, comedic timing.",
+              "ref": false
             },
             {
               "giay": "15–22s",
               "hinh": "Đưa thẻ thứ 2 ra 200K, em ôm chị",
               "loi": "Đùa thôi, thẻ này nè",
-              "chu": "Plot twist: 200K 🥹"
+              "chu": "Plot twist: 200K 🥹",
+              "prompt": "Medium shot: the sister slides a second card over; the brother scratches it, then turns and hugs her from the side. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Troll em xong phải bù 😆",
@@ -2437,7 +2954,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Tag anh chị em của bạn vào đây",
           "prompt_ai": "Siblings scratching scratch card, funny reaction, home, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "2 giọng: Chị 22 tuổi (giọng Bắc tinh nghịch) + Em trai 15 tuổi",
+            "tag": "[teasing] [funny]",
+            "ghi_chu": "Mặt nghiêng/sau lưng; không khẩu hình.",
+            "kich_ban": "[teasing] [funny] Cào đi, chị lì xì nè\n…\n[teasing] [funny] Một nghìn hả chị???\n…\n[teasing] [funny] Đùa thôi, thẻ này nè"
+          }
         },
         {
           "ten": "Tự làm thẻ cào lì xì tại nhà?",
@@ -2450,25 +2972,33 @@
               "giay": "0–4s",
               "hinh": "Nến, giấy, thẻ mua sẵn",
               "loi": "Tự làm thẻ cào hay mua sẵn?",
-              "chu": "DIY 🆚 Mua sẵn"
+              "chu": "DIY 🆚 Mua sẵn",
+              "prompt": "Top-down on a white table: a white candle, a bowl of dish soap, silver acrylic paint and blank paper cards laid out. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Thử tự làm: lem nhem",
               "loi": "Tự làm mất 20 phút mà lem",
-              "chu": "DIY: 20 phút · lem 😅"
+              "chu": "DIY: 20 phút · lem 😅",
+              "prompt": "Close-up: hands rub candle wax on a paper card and brush silver paint over it, the paint streaks unevenly and smudges onto fingers. Daylight.",
+              "ref": false
             },
             {
               "giay": "14–20s",
               "hinh": "Thẻ mua sẵn cào mượt",
               "loi": "Loại này cào mượt, in đẹp",
-              "chu": "Mua sẵn: đẹp · nhanh ✅"
+              "chu": "Mua sẵn: đẹp · nhanh ✅",
+              "prompt": "Close-up: a coin scratches a red lucky card from the reference photo; the silver layer comes off cleanly in one smooth stroke. Daylight.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cận xấp thẻ",
               "loi": "Link ở giỏ",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Top-down: the messy homemade card next to a neat stack of the red lucky cards. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Thử làm thẻ cào lì xì tại nhà và cái kết 😅",
@@ -2483,7 +3013,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Bạn sẽ tự làm hay mua?",
           "prompt_ai": "DIY scratch card with candle wax vs printed lucky scratch cards comparison, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc vui, kiểu thử nghiệm",
+            "tag": "[curious] [amused]",
+            "ghi_chu": "",
+            "kich_ban": "[curious] [amused] Tự làm thẻ cào hay mua sẵn?\n…\n[curious] [amused] Tự làm mất 20 phút mà lem\n…\n[curious] [amused] Loại này cào mượt, in đẹp\n…\n[curious] [amused] Link ở giỏ"
+          }
         },
         {
           "ten": "Thẻ cào lì xì cho nhân viên",
@@ -2496,25 +3031,36 @@
               "giay": "0–4s",
               "hinh": "Nhân viên xếp hàng",
               "loi": "Năm nay mình lì xì team bằng thẻ cào",
-              "chu": "Lì xì team kiểu mới 🧧"
+              "chu": "Lì xì team kiểu mới 🧧",
+              "prompt": "Medium shot: five young employees of a small clothing shop stand in a line among clothing racks, smiling, seen slightly from the side. Bright shop lighting.",
+              "ref": false
             },
             {
               "giay": "4–16s",
               "hinh": "Từng người cào, đọc to",
               "loi": "\"Thưởng nghỉ 1 ngày!\"… \"500K!\"",
-              "chu": "Nghỉ 1 ngày · 500K · 1 ly trà sữa"
+              "chu": "Nghỉ 1 ngày · 500K · 1 ly trà sữa",
+              "prompt": [
+                "Close-up: an employee scratches a red lucky card from the reference photo and holds it up.",
+                "Close-up: another employee scratches a card and covers her mouth in surprise, face partially turned away."
+              ],
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Cả team vỗ tay",
               "loi": "",
-              "chu": "Vui hơn phát phong bì"
+              "chu": "Vui hơn phát phong bì",
+              "prompt": "Medium shot: the team claps and cheers together in the shop, red Tết decorations on the racks. Realistic phone footage.",
+              "ref": false
             },
             {
               "giay": "22–25s",
               "hinh": "Cận thẻ",
               "loi": "Thẻ ở giỏ",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up: a fan of red lucky cards from the reference photo held in a hand. Bright light.",
+              "ref": true
             }
           ],
           "caption": "Sếp lì xì kiểu này ai mà không mê 😆",
@@ -2529,7 +3075,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Tag sếp của bạn vào xem 😆",
           "prompt_ai": "Small business team lining up scratching lucky cards, cheering, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 32, giọng Nam chủ shop, hào sảng",
+            "tag": "[enthusiastic]",
+            "ghi_chu": "",
+            "kich_ban": "[enthusiastic] Năm nay mình lì xì team bằng thẻ cào\n…\n[enthusiastic] \"Thưởng nghỉ 1 ngày!\"… \"500K!\"\n…\n[enthusiastic] Thẻ ở giỏ"
+          }
         },
         {
           "ten": "Viết lời chúc riêng lên thẻ",
@@ -2542,25 +3093,33 @@
               "giay": "0–4s",
               "hinh": "Bút + thẻ trắng mặt sau",
               "loi": "Thẻ cào này viết được lời chúc riêng",
-              "chu": "Lời chúc riêng cho từng người ✍️"
+              "chu": "Lời chúc riêng cho từng người ✍️",
+              "prompt": "Close-up: a hand writes a short line with a blue ballpoint pen in the window of a red lucky card from the reference photo (handwriting tiny and illegible) on a white table with pink peonies, exactly like the reference video's setup.",
+              "ref": true
             },
             {
               "giay": "4–14s",
               "hinh": "Viết \"Mẹ ơi con thương mẹ\" dưới lớp cào",
               "loi": "",
-              "chu": "Viết lời chúc dưới lớp cào"
+              "chu": "Viết lời chúc dưới lớp cào",
+              "prompt": "Close-up: the hand sticks a silver scratch-off sticker over the written window and smooths it down with a thumb. Daylight.",
+              "ref": true
             },
             {
               "giay": "14–22s",
               "hinh": "Mẹ cào ra, xúc động",
               "loi": "",
-              "chu": "Mẹ cào ra… 🥹"
+              "chu": "Mẹ cào ra… 🥹",
+              "prompt": "Close-up: an older woman's hands (50s, a gold ring) slowly scratch the card with a coin; her hand pauses and trembles slightly. Warm light.",
+              "ref": true
             },
             {
               "giay": "22–25s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Medium shot from behind: the mother pulls her daughter into a hug at the kitchen table. Warm, soft light.",
+              "ref": false
             }
           ],
           "caption": "Lì xì kèm một câu muốn nói mà chưa dám nói 🥹",
@@ -2575,7 +3134,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Bạn sẽ viết gì cho mẹ?",
           "prompt_ai": "Mother scratching a card revealing handwritten loving message, emotional, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 26, giọng Bắc nhỏ nhẹ, cảm động",
+            "tag": "[tender] [emotional]",
+            "ghi_chu": "Lời nhắn hiện ra: chèn chữ viết tay CapCut.",
+            "kich_ban": "[tender] [emotional] Thẻ cào này viết được lời chúc riêng"
+          }
         },
         {
           "ten": "Mở 10 thẻ liên tiếp",
@@ -2588,25 +3152,33 @@
               "giay": "0–3s",
               "hinh": "Xếp 10 thẻ",
               "loi": "Mở 10 thẻ liên tiếp nhé",
-              "chu": "10 thẻ · tổng bao nhiêu?"
+              "chu": "10 thẻ · tổng bao nhiêu?",
+              "prompt": "Top-down: ten red lucky scratch cards from the reference photo laid in two neat rows on a white table. Daylight.",
+              "ref": true
             },
             {
               "giay": "3–20s",
               "hinh": "Cào nhanh, số cộng dồn góc màn hình",
               "loi": "",
-              "chu": "Tổng: 50K… 120K… 370K…"
+              "chu": "Tổng: 50K… 120K… 370K…",
+              "prompt": "Top-down fast rhythm: a hand scratches the cards one after another with a coin, silver flakes piling up. Daylight.",
+              "ref": true
             },
             {
               "giay": "20–25s",
               "hinh": "Kết quả",
               "loi": "Tổng cộng 680 nghìn!",
-              "chu": "680K 🎉"
+              "chu": "680K 🎉",
+              "prompt": "Close-up: the hand fans out all ten scratched cards and taps them on the table. Daylight.",
+              "ref": true
             },
             {
               "giay": "25–28s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Product close-up: a fresh stack of red lucky cards next to a pink peony. Slow push-in.",
+              "ref": true
             }
           ],
           "caption": "Vận may đầu năm của mình 🍀",
@@ -2621,7 +3193,12 @@
           "san_pham_id": "1737478599220102192",
           "cta": "Ghim: Đoán tổng trước khi xem hết nha",
           "prompt_ai": "Hands scratching 10 lucky cards in a row, running total overlay, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc nhanh, hồi hộp",
+            "tag": "[suspenseful] [excited]",
+            "ghi_chu": "Tổng tiền cộng dồn: chữ CapCut.",
+            "kich_ban": "[suspenseful] [excited] Mở 10 thẻ liên tiếp nhé\n…\n[suspenseful] [excited] Tổng cộng 680 nghìn!"
+          }
         }
       ]
     },
@@ -2776,25 +3353,36 @@
               "giay": "0–5s",
               "hinh": "Lịch cũ 2026 trên tường",
               "loi": "Chỉ còn vài tuần nữa là sang 2027 rồi",
-              "chu": "Nhà mình thay lịch chưa? 📅"
+              "chu": "Nhà mình thay lịch chưa? 📅",
+              "prompt": "Medium shot: an old paper wall calendar from last year hangs crookedly on a white apartment wall with a few pages left. Daylight.",
+              "ref": false
             },
             {
               "giay": "5–14s",
               "hinh": "Gỡ lịch cũ, treo tranh lịch tráng gương",
               "loi": "Năm nay mình thay bằng tranh lịch tráng gương",
-              "chu": "Vừa là lịch · vừa là tranh"
+              "chu": "Vừa là lịch · vừa là tranh",
+              "prompt": [
+                "Close-up: hands take down the old calendar.",
+                "Medium shot: a woman (seen from behind) lifts the large framed mirrored Tết calendar painting from the reference photo — carved wood-look frame, golden God of Wealth and goat cart — and hangs it on the wall."
+              ],
+              "ref": true
             },
             {
               "giay": "14–24s",
               "hinh": "Cận hoạ tiết, phản chiếu ánh sáng",
               "loi": "Mặt tráng gương sang, hình may mắn",
-              "chu": "Tráng gương · hoạ tiết tài lộc"
+              "chu": "Tráng gương · hoạ tiết tài lộc",
+              "prompt": "Close-up: camera glides slowly across the golden relief of the calendar painting from the reference photo; reflections of ceiling lights move across the glossy surface. Indoor light.",
+              "ref": true
             },
             {
               "giay": "24–30s",
               "hinh": "Toàn cảnh phòng khách",
               "loi": "Link ở giỏ hàng nha",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Wide shot of a bright apartment living room with the calendar painting on the wall above a wooden cabinet, slow push-in. Warm daylight.",
+              "ref": true
             }
           ],
           "caption": "Năm mới thay lịch mới cho nhà thêm sang 📅",
@@ -2809,7 +3397,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Nhà bạn treo lịch ở phòng nào?",
           "prompt_ai": "Living room wall with mirrored Tet calendar painting 2027, golden reflections, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 35, giọng Bắc, xưng \"các bác\", chậm rãi",
+            "tag": "[warm] [chatty]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [chatty] Chỉ còn vài tuần nữa là sang 2027 rồi\n…\n[warm] [chatty] Năm nay mình thay bằng tranh lịch tráng gương\n…\n[warm] [chatty] Mặt tráng gương sang, hình may mắn\n…\n[warm] [chatty] Link ở giỏ hàng nha"
+          }
         },
         {
           "ten": "Hướng treo lịch hợp phong thuỷ",
@@ -2822,25 +3415,33 @@
               "giay": "0–4s",
               "hinh": "Cầm tranh lịch",
               "loi": "Treo lịch Tết hướng nào cho may?",
-              "chu": "Treo lịch đúng hướng 🧭"
+              "chu": "Treo lịch đúng hướng 🧭",
+              "prompt": "Close-up: hands hold the framed calendar painting from the reference photo against a living room wall. Daylight.",
+              "ref": true
             },
             {
               "giay": "4–14s",
               "hinh": "Chỉ các vị trí: phòng khách, đối diện cửa",
               "loi": "Phòng khách, tầm mắt, tránh đối diện nhà vệ sinh",
-              "chu": "✅ Phòng khách · tầm mắt"
+              "chu": "✅ Phòng khách · tầm mắt",
+              "prompt": "Handheld walk through a Vietnamese apartment: the camera pans across the living room wall at eye level, then past the bathroom door. Daylight, natural movement.",
+              "ref": false
             },
             {
               "giay": "14–20s",
               "hinh": "Treo lên",
               "loi": "",
-              "chu": "❌ Tránh nhà vệ sinh"
+              "chu": "❌ Tránh nhà vệ sinh",
+              "prompt": "Medium shot: the calendar painting from the reference photo is hung at eye level in the living room, hands straightening it. Daylight.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cận",
               "loi": "Lịch ở giỏ hàng",
-              "chu": "Lưu lại 📌"
+              "chu": "Lưu lại 📌",
+              "prompt": "Close-up: the hanging calendar painting, camera slowly pulls back. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại để Tết treo lịch cho chuẩn 📌",
@@ -2855,7 +3456,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Nhà bạn treo lịch ở đâu?",
           "prompt_ai": "Person hanging mirrored calendar at eye level in living room, compass graphic, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 40, giọng Bắc, kiểu chia sẻ phong thủy nhẹ nhàng",
+            "tag": "[calm] [knowledgeable]",
+            "ghi_chu": "Dấu ✅ / ❌ vị trí: chữ CapCut.",
+            "kich_ban": "[calm] [knowledgeable] Treo lịch Tết hướng nào cho may?\n…\n[calm] [knowledgeable] Phòng khách, tầm mắt, tránh đối diện nhà vệ sinh\n…\n[calm] [knowledgeable] Lịch ở giỏ hàng"
+          }
         },
         {
           "ten": "Quà biếu sếp dưới 300K",
@@ -2868,25 +3474,33 @@
               "giay": "0–4s",
               "hinh": "Hộp quà gói",
               "loi": "Biếu sếp gì dưới 300 nghìn mà sang?",
-              "chu": "Quà biếu sếp < 300K 🎁"
+              "chu": "Quà biếu sếp < 300K 🎁",
+              "prompt": "Close-up: a large gift box wrapped in red paper with a gold ribbon on an office desk. Daylight.",
+              "ref": true
             },
             {
               "giay": "4–14s",
               "hinh": "Mở hộp tranh lịch tráng gương",
               "loi": "Tranh lịch tráng gương, treo cả năm",
-              "chu": "Treo cả năm = nhớ cả năm"
+              "chu": "Treo cả năm = nhớ cả năm",
+              "prompt": "Close-up: hands untie the ribbon and lift the lid to reveal the framed calendar painting from the reference photo nested in foam. Daylight.",
+              "ref": true
             },
             {
               "giay": "14–20s",
               "hinh": "Đóng hộp, thắt nơ",
               "loi": "",
-              "chu": "Hộp đẹp · có túi"
+              "chu": "Hộp đẹp · có túi",
+              "prompt": "Close-up: hands close the box and tie the gold ribbon into a bow, then place it into a matching paper bag. Daylight.",
+              "ref": true
             },
             {
               "giay": "20–24s",
               "hinh": "Cận",
               "loi": "Link ở giỏ",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Product shot: the open box showing the calendar painting, slow orbit. Office daylight.",
+              "ref": true
             }
           ],
           "caption": "Quà biếu Tết vừa túi tiền mà vẫn sang 🎁",
@@ -2901,7 +3515,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Bạn hay biếu sếp gì?",
           "prompt_ai": "Elegant gift box opened revealing mirrored Tet calendar, office desk, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Bắc, tinh tế, kiểu tư vấn",
+            "tag": "[polished]",
+            "ghi_chu": "",
+            "kich_ban": "[polished] Biếu sếp gì dưới 300 nghìn mà sang?\n…\n[polished] Tranh lịch tráng gương, treo cả năm\n…\n[polished] Link ở giỏ"
+          }
         },
         {
           "ten": "Lịch 2027 có gì đặc biệt?",
@@ -2914,25 +3533,33 @@
               "giay": "0–4s",
               "hinh": "Cận lịch tháng 2/2027",
               "loi": "Năm 2027 có mấy kỳ nghỉ dài?",
-              "chu": "Lịch nghỉ 2027 📅"
+              "chu": "Lịch nghỉ 2027 📅",
+              "prompt": "Extreme close-up of a red tear-off calendar block on a wall, a finger flips a page. Daylight. Numbers kept soft-focused.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Khoanh đỏ Tết: mùng 1 = 6/2",
               "loi": "Mùng một Tết là ngày 6 tháng 2",
-              "chu": "Mùng 1 Tết = 06/02/2027"
+              "chu": "Mùng 1 Tết = 06/02/2027",
+              "prompt": "Close-up: a hand circles a spot on a printed calendar sheet with a red marker. Daylight, shallow depth of field.",
+              "ref": false
             },
             {
               "giay": "14–22s",
               "hinh": "Khoanh 30/4, 2/9",
               "loi": "Lễ 30/4 và 2/9 cũng dài",
-              "chu": "30/4 · 2/9"
+              "chu": "30/4 · 2/9",
+              "prompt": "Close-up: the red marker circles two more spots on another page. Daylight.",
+              "ref": false
             },
             {
               "giay": "22–26s",
               "hinh": "Toàn bộ tranh lịch",
               "loi": "Lịch tráng gương này ở giỏ",
-              "chu": "Lưu lại 📌"
+              "chu": "Lưu lại 📌",
+              "prompt": "Medium shot: the full calendar painting from the reference photo on a wall, slow push-in. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Lưu lịch nghỉ 2027 lại nha cả nhà 📌📅",
@@ -2947,7 +3574,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Bạn được nghỉ Tết mấy ngày?",
           "prompt_ai": "Close-up calendar February 2027 with red circle around 6th, Tet, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc rõ ràng, kiểu bản tin",
+            "tag": "[informative]",
+            "ghi_chu": "Ngày tháng cụ thể (06/02/2027, 30/4, 2/9): chèn chữ CapCut — AI không vẽ số chính xác.",
+            "kich_ban": "[informative] Năm 2027 có mấy kỳ nghỉ dài?\n…\n[informative] Mùng một Tết là ngày 6 tháng 2\n…\n[informative] Lễ 30/4 và 2/9 cũng dài\n…\n[informative] Lịch tráng gương này ở giỏ"
+          }
         },
         {
           "ten": "Thay lịch cùng ông bà",
@@ -2960,25 +3592,33 @@
               "giay": "0–5s",
               "hinh": "Ông đứng ghế treo lịch",
               "loi": "",
-              "chu": "Năm nào ông cũng là người treo lịch mới"
+              "chu": "Năm nào ông cũng là người treo lịch mới",
+              "prompt": "Medium shot: an elderly Vietnamese man in a grey cardigan stands on a small wooden stool reaching toward a wall; a teenage grandson steadies the stool. Seen from the side. Warm daylight.",
+              "ref": false
             },
             {
               "giay": "5–14s",
               "hinh": "Cháu đỡ ghế, đưa lịch",
               "loi": "",
-              "chu": "Năm nay cháu treo giúp ông"
+              "chu": "Năm nay cháu treo giúp ông",
+              "prompt": "Close-up: the grandson hands the framed calendar painting from the reference photo up to the grandfather's hands. Warm light.",
+              "ref": true
             },
             {
               "giay": "14–22s",
               "hinh": "Ông ngắm lịch, cười",
               "loi": "Lịch đẹp quá",
-              "chu": "Thêm một năm bình an 🧧"
+              "chu": "Thêm một năm bình an 🧧",
+              "prompt": "Medium shot from behind: the grandfather steps back and looks at the hung calendar painting, hands clasped behind his back; the grandson puts an arm around him. Warm light.",
+              "ref": true
             },
             {
               "giay": "22–25s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up of the calendar painting's golden goat cart detail. Slow push-in.",
+              "ref": true
             }
           ],
           "caption": "Có những việc nhỏ mà thành truyền thống ❤️",
@@ -2993,7 +3633,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Nhà bạn ai là người treo lịch?",
           "prompt_ai": "Grandfather and grandchild hanging new calendar together, warm home, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "2 giọng: Ông 72 tuổi (giọng Bắc trầm) + cháu 18",
+            "tag": "[warm] [nostalgic]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [nostalgic] Lịch đẹp quá"
+          }
         },
         {
           "ten": "Đập hộp tranh lịch 2027",
@@ -3006,25 +3651,33 @@
               "giay": "0–3s",
               "hinh": "Hộp lịch còn niêm",
               "loi": "",
-              "chu": "Unbox tranh lịch 2027"
+              "chu": "Unbox tranh lịch 2027",
+              "prompt": "Close-up: a sealed cardboard box with a printed Tết illustration on a wooden table; hands cut the tape with a box cutter. Daylight.",
+              "ref": true
             },
             {
               "giay": "3–12s",
               "hinh": "Mở hộp, lấy tranh, quà kèm",
               "loi": "",
-              "chu": "Tặng kèm: đinh treo · túi"
+              "chu": "Tặng kèm: đinh treo · túi",
+              "prompt": "Top-down: hands lift the framed calendar painting from the reference photo out of foam, then a small bag of wall hooks and a gift bag. Daylight.",
+              "ref": true
             },
             {
               "giay": "12–18s",
               "hinh": "Lia phản chiếu",
               "loi": "",
-              "chu": "Mặt gương bóng loáng ✨"
+              "chu": "Mặt gương bóng loáng ✨",
+              "prompt": "Close-up: camera moves slowly across the glossy surface of the calendar painting, ceiling lights reflecting. Indoor light.",
+              "ref": true
             },
             {
               "giay": "18–22s",
               "hinh": "Treo lên",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Medium shot: the painting hung on a wall. Steady.",
+              "ref": true
             }
           ],
           "caption": "Unbox tranh lịch 2027 🧧",
@@ -3039,7 +3692,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Bạn thích mẫu nào?",
           "prompt_ai": "Unboxing mirrored 2027 calendar painting, hands, gift extras, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Không voice — chỉ nhạc / âm thanh",
+            "tag": "",
+            "ghi_chu": "Unbox: tiếng thật + nhạc nhẹ.",
+            "kich_ban": ""
+          }
         }
       ]
     },
@@ -3167,19 +3825,25 @@
               "giay": "0–5s",
               "hinh": "Nền cành đào + chữ to ngày dương/âm",
               "loi": "Thông báo: hôm nay thứ Bảy ngày 5/12, tức 27/10 âm lịch",
-              "chu": "Thứ 7 · 05/12 · 27/10 âm"
+              "chu": "Thứ 7 · 05/12 · 27/10 âm",
+              "prompt": "Drone shot slowly descending over a yellow French-colonial building in Saigon decorated for Tết with red lanterns, a red gate with dragons and pink blossom trees, crowds below. Bright morning light, real drone footage look.",
+              "ref": false
             },
             {
               "giay": "5–9s",
               "hinh": "Số ngày to nhấp nháy",
               "loi": "Còn 62 ngày nữa là Giao thừa Tết Đinh Mùi 2027",
-              "chu": "CÒN 62 NGÀY 🧧"
+              "chu": "CÒN 62 NGÀY 🧧",
+              "prompt": "Drone shot slowly orbiting a Tết flower street with pink peach blossoms and yellow mai, red banners, people walking. Midday light.",
+              "ref": false
             },
             {
               "giay": "9–12s",
               "hinh": "Logo kênh",
               "loi": "Mấy tuần nữa thôi là Tết về đến nhà rồi",
-              "chu": "Follow để đếm ngược mỗi ngày"
+              "chu": "Follow để đếm ngược mỗi ngày",
+              "prompt": "Static shot: a red-and-gold Tết backdrop with paper fans and golden firework sparkles gently moving, empty center space for text. Subtle motion.",
+              "ref": false
             }
           ],
           "caption": "Thông báo từ Tết Nhà Mình 📢🧧",
@@ -3194,7 +3858,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Bạn đang mong Tết vì điều gì?",
           "prompt_ai": "Tet countdown graphic with peach blossom branch, big number 62, red and gold, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc chuẩn kiểu phát thanh viên",
+            "tag": "[announcer] [warm]",
+            "ghi_chu": "Khung chữ ngày dương / âm / số ngày còn lại: làm template CapCut, mỗi ngày chỉ đổi số.",
+            "kich_ban": "[announcer] [warm] Thông báo: hôm nay thứ Bảy ngày 5/12, tức 27/10 âm lịch\n…\n[announcer] [warm] Còn 62 ngày nữa là Giao thừa Tết Đinh Mùi 2027\n…\n[announcer] [warm] Mấy tuần nữa thôi là Tết về đến nhà rồi"
+          }
         },
         {
           "ten": "Đếm ngược + việc cần làm hôm nay",
@@ -3207,19 +3876,25 @@
               "giay": "0–4s",
               "hinh": "Số ngày to",
               "loi": "Còn 62 ngày nữa là Tết",
-              "chu": "CÒN 62 NGÀY"
+              "chu": "CÒN 62 NGÀY",
+              "prompt": "Close-up: a red tear-off calendar on a wall, a finger flips one page; numbers soft-focused. Morning light.",
+              "ref": false
             },
             {
               "giay": "4–10s",
               "hinh": "Checklist hiện ra",
               "loi": "Việc hôm nay: lên danh sách người cần lì xì",
-              "chu": "✅ Hôm nay: danh sách lì xì"
+              "chu": "✅ Hôm nay: danh sách lì xì",
+              "prompt": "Top-down: a notebook with a checklist (illegible handwriting) next to a stack of mini red envelopes from the reference photo; a pen ticks one line. Daylight.",
+              "ref": true
             },
             {
               "giay": "10–14s",
               "hinh": "Logo",
               "loi": "Mai mình nhắc việc tiếp",
-              "chu": "Follow để nhận việc mỗi ngày"
+              "chu": "Follow để nhận việc mỗi ngày",
+              "prompt": "Static red-and-gold Tết backdrop with subtle sparkle motion and empty space for text.",
+              "ref": false
             }
           ],
           "caption": "Mỗi ngày một việc, Tết đến không vội 🧧",
@@ -3234,7 +3909,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Bạn đã làm được việc nào?",
           "prompt_ai": "Tet countdown with checklist card, minimal red gold design, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc, gọn, kiểu nhắc việc",
+            "tag": "[helpful]",
+            "ghi_chu": "",
+            "kich_ban": "[helpful] Còn 62 ngày nữa là Tết\n…\n[helpful] Việc hôm nay: lên danh sách người cần lì xì\n…\n[helpful] Mai mình nhắc việc tiếp"
+          }
         },
         {
           "ten": "Đếm ngược bằng giọng ông bà",
@@ -3247,19 +3927,25 @@
               "giay": "0–5s",
               "hinh": "Ảnh bà (AI minh hoạ) ngồi hiên nhà",
               "loi": "Bà thông báo: còn 62 ngày nữa là Tết",
-              "chu": "Bà thông báo 📢"
+              "chu": "Bà thông báo 📢",
+              "prompt": "Medium shot: an elderly Vietnamese grandmother in a brown áo bà ba sits on a wooden bench on the porch of an old tile-roofed house, gazing down the lane; peach blossom branch beside her. Soft afternoon light. She does not speak.",
+              "ref": false
             },
             {
               "giay": "5–10s",
               "hinh": "Hiên nhà, cành đào",
               "loi": "Các cháu nhớ về nhé",
-              "chu": "Các cháu nhớ về nhé 🥹"
+              "chu": "Các cháu nhớ về nhé 🥹",
+              "prompt": "Close-up: the grandmother's wrinkled hands rest on her knees holding a folded red envelope; a gentle breeze moves the peach blossoms. Warm light.",
+              "ref": false
             },
             {
               "giay": "10–13s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Tết là để về"
+              "chu": "Tết là để về",
+              "prompt": "Wide shot: the old house porch at dusk with a lit red lantern, slow push-in. Warm.",
+              "ref": false
             }
           ],
           "caption": "Bà đang đợi đó 🥹🧧",
@@ -3274,7 +3960,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Tag người cần về nhà Tết này",
           "prompt_ai": "Illustrated Vietnamese grandmother sitting on porch with peach blossoms, warm, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Bà 75 tuổi (giọng Bắc chậm, run nhẹ, ấm)",
+            "tag": "[elderly] [tender]",
+            "ghi_chu": "Bà không nhép môi — voice như lời gọi vọng.",
+            "kich_ban": "[elderly] [tender] Bà thông báo: còn 62 ngày nữa là Tết\n…\n[elderly] [tender] Các cháu nhớ về nhé"
+          }
         },
         {
           "ten": "Đếm ngược + lời chúc của ngày",
@@ -3287,19 +3978,25 @@
               "giay": "0–4s",
               "hinh": "Số ngày",
               "loi": "Còn 62 ngày nữa là Tết",
-              "chu": "CÒN 62 NGÀY"
+              "chu": "CÒN 62 NGÀY",
+              "prompt": "Static red-and-gold Tết backdrop with a slowly opening pink peach blossom branch on one side. Soft motion.",
+              "ref": false
             },
             {
               "giay": "4–10s",
               "hinh": "Lời chúc hiện chữ thư pháp",
               "loi": "Chúc bạn hôm nay bình an, làm việc thuận lợi",
-              "chu": "\"Bình an – thuận lợi\""
+              "chu": "\"Bình an – thuận lợi\"",
+              "prompt": "Close-up: a calligraphy brush writes a stroke in black ink on red paper (characters abstract, not readable). Warm light.",
+              "ref": false
             },
             {
               "giay": "10–13s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Lưu lại làm hình nền 📌"
+              "chu": "Lưu lại làm hình nền 📌",
+              "prompt": "Slow motion petals falling past soft bokeh lights. Warm tones.",
+              "ref": false
             }
           ],
           "caption": "Lời chúc hôm nay dành cho bạn 🌸",
@@ -3314,7 +4011,12 @@
           "san_pham_id": "1731153697547979003",
           "cta": "Ghim: Gửi lời chúc này cho ai?",
           "prompt_ai": "Calligraphy wish card on red background with blossoms, countdown number, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 25, giọng Bắc dịu, chúc nhẹ nhàng",
+            "tag": "[gentle]",
+            "ghi_chu": "",
+            "kich_ban": "[gentle] Còn 62 ngày nữa là Tết\n…\n[gentle] Chúc bạn hôm nay bình an, làm việc thuận lợi"
+          }
         },
         {
           "ten": "Đếm ngược phiên bản lương thưởng",
@@ -3327,19 +4029,25 @@
               "giay": "0–4s",
               "hinh": "Số ngày",
               "loi": "Còn 62 ngày là Tết",
-              "chu": "CÒN 62 NGÀY ĐẾN TẾT"
+              "chu": "CÒN 62 NGÀY ĐẾN TẾT",
+              "prompt": "Close-up: an office desk calendar with days crossed out in red, a hand crosses another one. Fluorescent light.",
+              "ref": false
             },
             {
               "giay": "4–9s",
               "hinh": "Dấu hỏi to",
               "loi": "Còn bao nhiêu ngày là có thưởng thì… chưa biết",
-              "chu": "Thưởng Tết: ??? 🥲"
+              "chu": "Thưởng Tết: ??? 🥲",
+              "prompt": "Medium shot from behind: an office worker leans back in a chair and stares at a laptop screen (blurred), shoulders slumped. Office light.",
+              "ref": false
             },
             {
               "giay": "9–13s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Comment công ty bạn thưởng chưa"
+              "chu": "Comment công ty bạn thưởng chưa",
+              "prompt": "Static red-and-gold Tết backdrop with a big empty center. Subtle sparkle.",
+              "ref": false
             }
           ],
           "caption": "Tết thì biết ngày, thưởng thì chưa 🥲",
@@ -3354,7 +4062,12 @@
           "san_pham_id": "1738220843952669906",
           "cta": "Ghim: Công ty bạn báo thưởng chưa?",
           "prompt_ai": "Funny countdown graphic with question mark bonus, office meme style, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nam 27, giọng Bắc dân văn phòng, hài nhẹ",
+            "tag": "[deadpan] [funny]",
+            "ghi_chu": "",
+            "kich_ban": "[deadpan] [funny] Còn 62 ngày là Tết\n…\n[deadpan] [funny] Còn bao nhiêu ngày là có thưởng thì… chưa biết"
+          }
         },
         {
           "ten": "Đếm ngược bằng mâm ngũ quả",
@@ -3367,19 +4080,25 @@
               "giay": "0–4s",
               "hinh": "Mâm ngũ quả quay xoay",
               "loi": "Còn 62 ngày nữa là bày mâm ngũ quả",
-              "chu": "CÒN 62 NGÀY"
+              "chu": "CÒN 62 NGÀY",
+              "prompt": "Slow 360-degree orbit around a Vietnamese five-fruit tray (bananas, pomelo, dragon fruit, kumquats, custard apple) on a wooden altar with incense. Warm light.",
+              "ref": false
             },
             {
               "giay": "4–10s",
               "hinh": "Cận từng quả",
               "loi": "Nhà bạn bày theo kiểu Bắc hay Nam?",
-              "chu": "Bắc hay Nam? 🍊🍌"
+              "chu": "Bắc hay Nam? 🍊🍌",
+              "prompt": "Close-up glides across each fruit on the tray. Warm light, shallow depth of field.",
+              "ref": false
             },
             {
               "giay": "10–13s",
               "hinh": "Logo",
               "loi": "",
-              "chu": "Follow đếm ngược mỗi ngày"
+              "chu": "Follow đếm ngược mỗi ngày",
+              "prompt": "Wide shot of a tidy ancestral altar with the fruit tray and two red candles. Warm.",
+              "ref": false
             }
           ],
           "caption": "Đếm ngược tới ngày bày mâm ngũ quả 🍊",
@@ -3394,7 +4113,12 @@
           "san_pham_id": "1734443501993559366",
           "cta": "Ghim: Mâm ngũ quả nhà bạn có quả gì?",
           "prompt_ai": "Rotating Vietnamese five-fruit tray on altar, warm light, countdown overlay, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Bắc ấm",
+            "tag": "[warm]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] Còn 62 ngày nữa là bày mâm ngũ quả\n…\n[warm] Nhà bạn bày theo kiểu Bắc hay Nam?"
+          }
         }
       ]
     },
@@ -3540,25 +4264,36 @@
               "giay": "0–4s",
               "hinh": "Cầm set decor, nhìn camera",
               "loi": "Bây giờ decor Tết có sớm quá không cả nhà?",
-              "chu": "Decor Tết bây giờ có sớm không? 🤔"
+              "chu": "Decor Tết bây giờ có sớm không? 🤔",
+              "prompt": "Medium shot: a young Vietnamese woman with bangs and a black bow in her hair, black dress, sits on a beige sofa in front of a plain white wall, holding a flat pack of red felt decorations, tilting her head curiously, mouth closed. Soft daylight.",
+              "ref": false
             },
             {
               "giay": "4–12s",
               "hinh": "Cận số 2 hình con dê",
               "loi": "Mình thích nhất số 2 cách điệu con dê Đinh Mùi",
-              "chu": "Số \"2\" hình con dê 🐐"
+              "chu": "Số \"2\" hình con dê 🐐",
+              "prompt": "Close-up: hands hold up the red felt \"2\" shaped like a goat head from the decor set in the reference photo against the white wall. Daylight.",
+              "ref": true
             },
             {
               "giay": "12–28s",
               "hinh": "Dán quạt nhung lên tường",
               "loi": "Quạt gấp sẵn, chất nhung, dán là xong",
-              "chu": "Gấp sẵn · nhung · dán 30s"
+              "chu": "Gấp sẵn · nhung · dán 30s",
+              "prompt": [
+                "Close-up: hands open a pre-folded red paper fan into a full circle and press it onto the white wall.",
+                "Wide timelapse: the white wall gradually fills with a ring of red paper fans, red lanterns and plum blossom felt pieces."
+              ],
+              "ref": true
             },
             {
               "giay": "28–34s",
               "hinh": "Toàn cảnh tường",
               "loi": "Link ở giỏ hàng",
-              "chu": "Link giỏ hàng 👇"
+              "chu": "Link giỏ hàng 👇",
+              "prompt": "Wide shot: the finished wall — a ring of red paper fans with red felt \"Tết 2027\" in the center, the woman sits below and opens her palms in a ta-da gesture. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Decor sớm cho nhà có không khí Tết 🐐🧧",
@@ -3573,7 +4308,12 @@
           "san_pham_id": "1733808735086741197",
           "cta": "Ghim: Nhà bạn decor từ khi nào?",
           "prompt_ai": "Wall decorated with velvet fan ornaments and 2027 numbers stylized as goat, red gold, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 23, giọng Bắc trẻ, dễ thương",
+            "tag": "[playful] [curious]",
+            "ghi_chu": "",
+            "kich_ban": "[playful] [curious] Bây giờ decor Tết có sớm quá không cả nhà?\n…\n[playful] [curious] Mình thích nhất số 2 cách điệu con dê Đinh Mùi\n…\n[playful] [curious] Quạt gấp sẵn, chất nhung, dán là xong\n…\n[playful] [curious] Link ở giỏ hàng"
+          }
         },
         {
           "ten": "Decor góc nhỏ 200K",
@@ -3586,25 +4326,33 @@
               "giay": "0–4s",
               "hinh": "Góc phòng trọ trống",
               "loi": "Góc Tết phòng trọ chỉ 200 nghìn",
-              "chu": "Góc Tết phòng trọ 200K"
+              "chu": "Góc Tết phòng trọ 200K",
+              "prompt": "Wide shot: a small, plain Vietnamese rented room corner with a single bed, a desk and a bare wall. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–16s",
               "hinh": "Dán set quạt, treo liễn 3D",
               "loi": "",
-              "chu": "Set quạt + liễn 3D"
+              "chu": "Set quạt + liễn 3D",
+              "prompt": "Timelapse: hands stick red paper fans and hang a pair of 3D felt hanging scrolls from the reference photo on the bare wall. Daylight.",
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Bật đèn nháy, ngồi chụp ảnh",
               "loi": "",
-              "chu": "Góc sống ảo ✨"
+              "chu": "Góc sống ảo ✨",
+              "prompt": "Evening: a string of warm fairy lights switches on; a young woman sits on the bed and takes a selfie, seen from behind. Cozy.",
+              "ref": false
             },
             {
               "giay": "22–25s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up of the hanging scroll felt texture. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Ở trọ cũng phải có Tết 🏠🧧",
@@ -3619,7 +4367,12 @@
           "san_pham_id": "1737876628439139629",
           "cta": "Ghim: Bạn ăn Tết ở trọ hay về quê?",
           "prompt_ai": "Small rented room corner decorated with Tet paper fans and 3D hanging scrolls, fairy lights, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 21, giọng Nam sinh viên, vui",
+            "tag": "[cheerful]",
+            "ghi_chu": "",
+            "kich_ban": "[cheerful] Góc Tết phòng trọ chỉ 200 nghìn"
+          }
         },
         {
           "ten": "Ý nghĩa con dê năm Đinh Mùi",
@@ -3632,25 +4385,33 @@
               "giay": "0–4s",
               "hinh": "Cận số 2 hình dê",
               "loi": "Năm Đinh Mùi decor con dê có ý nghĩa gì?",
-              "chu": "Con dê năm Đinh Mùi 🐐"
+              "chu": "Con dê năm Đinh Mùi 🐐",
+              "prompt": "Close-up: a red felt number \"2\" with a stylized goat head and curled horns stuck on a plain white wall, camera slowly pushes in. Soft daylight, visible felt fibers.",
+              "ref": false
             },
             {
               "giay": "4–14s",
               "hinh": "Chữ giải thích",
               "loi": "Dê tượng trưng bình an, sung túc, hiền hoà",
-              "chu": "Bình an · Sung túc · Hiền hoà"
+              "chu": "Bình an · Sung túc · Hiền hoà",
+              "prompt": "A real baby goat stands calmly in green grass in soft morning light, gentle breeze. Realistic nature footage.",
+              "ref": false
             },
             {
               "giay": "14–22s",
               "hinh": "Treo đèn lồng dê",
               "loi": "",
-              "chu": "Đèn lồng dê tài lộc"
+              "chu": "Đèn lồng dê tài lộc",
+              "prompt": "Medium shot: hands hang a red goat-shaped Tết lantern from the reference photo near a window. Daylight.",
+              "ref": true
             },
             {
               "giay": "22–25s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up: the goat lantern glowing softly at dusk. Warm.",
+              "ref": true
             }
           ],
           "caption": "Năm Mùi decor dê cho may mắn 🐐",
@@ -3665,7 +4426,12 @@
           "san_pham_id": "1738026000037873524",
           "cta": "Ghim: Bạn tuổi gì?",
           "prompt_ai": "Goat-shaped red lantern and decor for year of the goat 2027, symbolic, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 28, giọng Bắc, kiến thức nhẹ nhàng",
+            "tag": "[informative]",
+            "ghi_chu": "",
+            "kich_ban": "[informative] Năm Đinh Mùi decor con dê có ý nghĩa gì?\n…\n[informative] Dê tượng trưng bình an, sung túc, hiền hoà"
+          }
         },
         {
           "ten": "Decor cửa hàng hút khách",
@@ -3678,25 +4444,33 @@
               "giay": "0–4s",
               "hinh": "Mặt tiền shop/quán cafe",
               "loi": "Chủ shop decor Tết thế này",
-              "chu": "Decor shop hút khách 🏮"
+              "chu": "Decor shop hút khách 🏮",
+              "prompt": "Wide shot: the glass storefront of a small Vietnamese café with wooden tables, no Tết decorations yet. Daylight.",
+              "ref": false
             },
             {
               "giay": "4–16s",
               "hinh": "Treo set quạt, chữ 2027",
               "loi": "",
-              "chu": "Set decor quán cafe"
+              "chu": "Set decor quán cafe",
+              "prompt": "Timelapse: staff hang red paper fans and the felt \"Tết 2027\" set from the reference photo on the café wall. Daylight.",
+              "ref": true
             },
             {
               "giay": "16–22s",
               "hinh": "Khách chụp ảnh",
               "loi": "Khách vào là chụp ảnh liền",
-              "chu": "Khách check-in liền 📸"
+              "chu": "Khách check-in liền 📸",
+              "prompt": "Medium shot: two young customers take photos of each other in front of the decorated wall, seen from the side, laughing. Warm café light.",
+              "ref": false
             },
             {
               "giay": "22–25s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up: the decorated wall detail, slow pan. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Decor Tết cho quán, khách check-in mỏi tay 📸",
@@ -3711,7 +4485,12 @@
           "san_pham_id": "1733808735086741197",
           "cta": "Ghim: Bạn kinh doanh gì?",
           "prompt_ai": "Small cafe storefront decorated with Tet fans and 2027 ornaments, customers taking photos, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Nam chủ quán, tự tin",
+            "tag": "[confident]",
+            "ghi_chu": "",
+            "kich_ban": "[confident] Chủ shop decor Tết thế này\n…\n[confident] Khách vào là chụp ảnh liền"
+          }
         },
         {
           "ten": "Lỗi decor Tết hay gặp",
@@ -3724,31 +4503,41 @@
               "giay": "0–3s",
               "hinh": "Tường decor lộn xộn",
               "loi": "3 lỗi decor Tết hay gặp",
-              "chu": "3 lỗi decor rối mắt ❌"
+              "chu": "3 lỗi decor rối mắt ❌",
+              "prompt": "Wide shot: a living room wall cluttered with many mismatched Tết decorations in random colors and sizes. Daylight.",
+              "ref": false
             },
             {
               "giay": "3–9s",
               "hinh": "Quá nhiều màu",
               "loi": "Một, quá nhiều màu",
-              "chu": "① Quá nhiều màu"
+              "chu": "① Quá nhiều màu",
+              "prompt": "Close-up: a pile of decorations in clashing pink, purple, gold and green. Daylight.",
+              "ref": false
             },
             {
               "giay": "9–15s",
               "hinh": "Treo lệch",
               "loi": "Hai, treo không cân",
-              "chu": "② Không cân"
+              "chu": "② Không cân",
+              "prompt": "Close-up: a red paper fan hung crookedly on a wall, a hand tilts it to show the imbalance. Daylight.",
+              "ref": false
             },
             {
               "giay": "15–21s",
               "hinh": "Không có điểm nhấn",
               "loi": "Ba, thiếu điểm nhấn",
-              "chu": "③ Thiếu điểm nhấn"
+              "chu": "③ Thiếu điểm nhấn",
+              "prompt": "Wide shot: a plain white wall with only a few small scattered stickers, no focal point. Daylight.",
+              "ref": false
             },
             {
               "giay": "21–26s",
               "hinh": "Sửa: set đồng bộ đỏ vàng",
               "loi": "Dùng set đồng bộ là đẹp",
-              "chu": "✅ Set đồng bộ · link giỏ"
+              "chu": "✅ Set đồng bộ · link giỏ",
+              "prompt": "Wide shot: the same wall redone with a coordinated red-and-gold ring of paper fans and the \"Tết 2027\" felt set from the reference photo. Slow push-in. Daylight.",
+              "ref": true
             }
           ],
           "caption": "Lưu lại để decor Tết không bị rối 📌",
@@ -3763,7 +4552,12 @@
           "san_pham_id": "1733808735086741197",
           "cta": "Ghim: Nhà bạn mắc lỗi nào?",
           "prompt_ai": "Before after: cluttered colorful Tet wall vs coordinated red gold decor set, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 26, giọng Bắc, kiểu sai – đúng",
+            "tag": "[light-hearted]",
+            "ghi_chu": "",
+            "kich_ban": "[light-hearted] 3 lỗi decor Tết hay gặp\n…\n[light-hearted] Một, quá nhiều màu\n…\n[light-hearted] Hai, treo không cân\n…\n[light-hearted] Ba, thiếu điểm nhấn\n…\n[light-hearted] Dùng set đồng bộ là đẹp"
+          }
         },
         {
           "ten": "Cả nhà cùng decor cuối tuần",
@@ -3776,25 +4570,36 @@
               "giay": "0–5s",
               "hinh": "Cả nhà bày đồ ra sàn",
               "loi": "Cuối tuần cả nhà decor Tết sớm",
-              "chu": "Cuối tuần decor Tết 🏠"
+              "chu": "Cuối tuần decor Tết 🏠",
+              "prompt": "Top-down: a living room floor covered with red paper fans, felt cutouts and lanterns spilled from a box. Daylight.",
+              "ref": false
             },
             {
               "giay": "5–18s",
               "hinh": "Mỗi người một việc, nhạc vui",
               "loi": "",
-              "chu": "Bố treo · mẹ dán · con xếp"
+              "chu": "Bố treo · mẹ dán · con xếp",
+              "prompt": [
+                "Medium shot: a father on a step stool hangs a red lantern while a mother sticks paper fans on the wall.",
+                "Close-up: a child's hands arrange felt plum blossoms on the wall from the decor set in the reference photo."
+              ],
+              "ref": true
             },
             {
               "giay": "18–24s",
               "hinh": "Cả nhà chụp ảnh trước tường",
               "loi": "Xong rồi!",
-              "chu": "Tết sớm ở nhà mình 🧧"
+              "chu": "Tết sớm ở nhà mình 🧧",
+              "prompt": "Medium shot from behind: the family of three stands in front of the finished red decorated wall, the mother holds a phone up for a selfie. Warm.",
+              "ref": false
             },
             {
               "giay": "24–27s",
               "hinh": "Cận",
               "loi": "",
-              "chu": "Link giỏ hàng"
+              "chu": "Link giỏ hàng",
+              "prompt": "Close-up of the decorated wall, slow orbit. Warm light.",
+              "ref": true
             }
           ],
           "caption": "Decor Tết là để cả nhà ở bên nhau 🧧",
@@ -3809,7 +4614,12 @@
           "san_pham_id": "1733808735086741197",
           "cta": "Ghim: Nhà bạn ai mê decor nhất?",
           "prompt_ai": "Family decorating living room together for Tet on weekend, joyful, 9:16",
-          "giong_doc": "Giọng nữ miền Bắc/Nam ấm, nói nhanh vừa phải; nhạc Tết nhẹ (âm lượng 20%)"
+          "voice": {
+            "giong": "Nữ 30, giọng Bắc ấm, gia đình",
+            "tag": "[warm] [happy]",
+            "ghi_chu": "",
+            "kich_ban": "[warm] [happy] Cuối tuần cả nhà decor Tết sớm\n…\n[warm] [happy] Xong rồi!"
+          }
         }
       ]
     }

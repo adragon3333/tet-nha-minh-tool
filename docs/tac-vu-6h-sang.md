@@ -17,7 +17,7 @@ Việc cần làm: đọc kỹ và làm đúng từng bước trong file QUY-TRI
 2. `node scrape.js` rồi `node scrape.js --thang`.
 3. `node prep.js`.
 4. Viết data/analysis/<ngày>.json (nội dung gốc lấy từ lời thoại + ảnh bìa + khung hình dashboard/img/f/<id>/, sản phẩm, kịch bản, lịch đăng). Kiểm tra mọi id có trong kho.
-5. Viết data/bien-the/<ngày>.js: 10 video thắng mới × 6 bản xào lại, rồi `node merge-variants.js <ngày>`.
+5. Viết data/bien-the/<ngày>.js: 10 video thắng mới × 6 bản xào lại; viết data/prompt/<ngày>-*.js: prompt video AI từng cảnh (chân thật, bám video mẫu, không chữ/không lời) + giọng ElevenLabs cho từng bản; rồi `node merge-variants.js <ngày>`.
 6. `node build.js`, mở dashboard (preview "tet-dashboard" trong .claude/launch.json), tóm tắt ngắn.
 
 Không mua hàng, không đăng video, không nhắn tin thay người dùng.

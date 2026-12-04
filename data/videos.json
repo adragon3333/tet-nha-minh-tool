@@ -1787,7 +1787,7 @@
     "music": "âm thanh gốc - Tết🌸 — Tết🌸",
     "originalSound": true,
     "isPhoto": false,
-    "views": 865,
+    "views": 884,
     "likes": 76,
     "comments": 62,
     "shares": 17,
@@ -1805,7 +1805,8 @@
       }
     ],
     "sources": [
-      "#baolixitet2027"
+      "#baolixitet2027",
+      "lì xì đinh mùi"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -1816,9 +1817,18 @@
         "saves": 38,
         "shares": 17,
         "comments": 62
+      },
+      {
+        "at": 1796378538103,
+        "views": 884,
+        "likes": 76,
+        "saves": 38,
+        "shares": 17,
+        "comments": 62
       }
     ],
-    "line": "li-xi"
+    "line": "li-xi",
+    "slideTitles": []
   },
   "7714981641826946310": {
     "id": "7714981641826946310",
@@ -9639,7 +9649,7 @@
     "originalSound": true,
     "isPhoto": false,
     "views": 72700,
-    "likes": 484,
+    "likes": 485,
     "comments": 33,
     "shares": 270,
     "saves": 215,
@@ -9656,7 +9666,8 @@
       }
     ],
     "sources": [
-      "?lì xì gieo quẻ"
+      "?lì xì gieo quẻ",
+      "lì xì gieo quẻ"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -9672,6 +9683,14 @@
         "at": 1796375267740,
         "views": 72700,
         "likes": 484,
+        "saves": 215,
+        "shares": 270,
+        "comments": 33
+      },
+      {
+        "at": 1796378469636,
+        "views": 72700,
+        "likes": 485,
         "saves": 215,
         "shares": 270,
         "comments": 33
@@ -9761,7 +9780,7 @@
     "music": "âm thanh gốc - 🧧🌸Tết Quê Tôi🌸🧧 — 🧧🌸Tết Quê Tôi🌸🧧",
     "originalSound": true,
     "isPhoto": false,
-    "views": 705,
+    "views": 706,
     "likes": 3,
     "comments": 1,
     "shares": 10,
@@ -9779,7 +9798,8 @@
       }
     ],
     "sources": [
-      "?lì xì gieo quẻ"
+      "?lì xì gieo quẻ",
+      "lì xì gieo quẻ"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -9790,9 +9810,18 @@
         "saves": 0,
         "shares": 10,
         "comments": 1
+      },
+      {
+        "at": 1796378469637,
+        "views": 706,
+        "likes": 3,
+        "saves": 0,
+        "shares": 10,
+        "comments": 1
       }
     ],
-    "line": "li-xi"
+    "line": "li-xi",
+    "slideTitles": []
   },
   "7713421844858047745": {
     "id": "7713421844858047745",
@@ -9812,7 +9841,7 @@
     "music": "nhạc nền - nhactet2025 — Nhạc Tết 2026 Bính Ngọ",
     "originalSound": true,
     "isPhoto": false,
-    "views": 341400,
+    "views": 341500,
     "likes": 1364,
     "comments": 97,
     "shares": 496,
@@ -9830,7 +9859,8 @@
       }
     ],
     "sources": [
-      "?lì xì gieo quẻ"
+      "?lì xì gieo quẻ",
+      "lì xì gieo quẻ"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -9853,6 +9883,14 @@
       {
         "at": 1796377244813,
         "views": 341400,
+        "likes": 1364,
+        "saves": 393,
+        "shares": 496,
+        "comments": 97
+      },
+      {
+        "at": 1796378469636,
+        "views": 341500,
         "likes": 1364,
         "saves": 393,
         "shares": 496,
@@ -10135,14 +10173,15 @@
     "music": "âm thanh gốc - TAYTATeam — TAYTATeam",
     "originalSound": true,
     "isPhoto": false,
-    "views": 9085,
+    "views": 9089,
     "likes": 18,
     "comments": 2,
     "shares": 11,
     "saves": 5,
     "products": [],
     "sources": [
-      "?lì xì đinh mùi"
+      "?lì xì đinh mùi",
+      "lì xì đinh mùi"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -10153,9 +10192,18 @@
         "saves": 5,
         "shares": 11,
         "comments": 2
+      },
+      {
+        "at": 1796378539795,
+        "views": 9089,
+        "likes": 18,
+        "saves": 5,
+        "shares": 11,
+        "comments": 2
       }
     ],
-    "line": "li-xi"
+    "line": "li-xi",
+    "slideTitles": []
   },
   "7714559752801422610": {
     "id": "7714559752801422610",
@@ -17080,7 +17128,7 @@
     "likes": 26400,
     "comments": 345,
     "shares": 6640,
-    "saves": 7396,
+    "saves": 7397,
     "products": [
       {
         "id": "1738220843952669906",
@@ -17094,7 +17142,8 @@
       }
     ],
     "sources": [
-      "#lixitet"
+      "#lixitet",
+      "xem-video"
     ],
     "firstSeen": "2026-12-04",
     "snapshots": [
@@ -17111,6 +17160,14 @@
         "views": 3700000,
         "likes": 26400,
         "saves": 7396,
+        "shares": 6640,
+        "comments": 345
+      },
+      {
+        "at": 1796378513836,
+        "views": 3700000,
+        "likes": 26400,
+        "saves": 7397,
         "shares": 6640,
         "comments": 345
       }
@@ -21796,5 +21853,592 @@
       }
     ],
     "line": "cam-xuc"
+  },
+  "7700144829459680530": {
+    "id": "7700144829459680530",
+    "url": "https://www.tiktok.com/@pinkycherry05/video/7700144829459680530",
+    "author": "pinkycherry05",
+    "authorName": "PinkyCherry",
+    "authorFollowers": 8601,
+    "desc": "Lì xì gieo quẻ vừa hồi hợp vừa dui quá nè cả nhà ơi 🧧✨ #xuhuong #baolixi #baolixi2027 #lixitet #baolixitet ",
+    "hashtags": [
+      "xuhuong",
+      "baolixi",
+      "baolixi2027",
+      "lixitet",
+      "baolixitet"
+    ],
+    "createTime": 1792829694,
+    "duration": 24,
+    "music": "nhạc nền - HH Music 🎧🍀 — HH Music 🎧🎶",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 7810,
+    "likes": 161,
+    "comments": 51,
+    "shares": 56,
+    "saves": 39,
+    "products": [
+      {
+        "id": "1731153697547979003",
+        "title": "Bao Lì Xì Gieo Quẻ Tết 2027, Bộ Gồm Hộp Và 12 Quẻ Rút Lộc May Mắn - LX02",
+        "shortTitle": "Bao Lì Xì Gieo Quẻ Tết 2027",
+        "category": "Phong bì & vật dụng gửi thư",
+        "categoryPath": "Máy tính & thiết bị văn phòng › Văn phòng phẩm & đồ dùng văn phòng › Phong bì & vật dụng gửi thư",
+        "sellerId": "7494596115468945659",
+        "price": 0,
+        "source": "TikTok Shop"
+      }
+    ],
+    "slideTitles": [],
+    "sources": [
+      "lì xì gieo quẻ"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378469638,
+        "views": 7810,
+        "likes": 161,
+        "saves": 39,
+        "shares": 56,
+        "comments": 51
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7714192018884267271": {
+    "id": "7714192018884267271",
+    "url": "https://www.tiktok.com/@huyenlizzie90/video/7714192018884267271",
+    "author": "huyenlizzie90",
+    "authorName": "Huyền Lizzie",
+    "authorFollowers": 728200,
+    "desc": "Nhớ lắm , yêu lắm 🥰🥰🥰 Vai diễn đầy cảm xúc, nhiều trải nghiệm , sự cố gắng và nỗ lực của tôi . Biết ơn thật nhiều 🫶🏻 #huyenlizzie #cannhakhongmaiche ",
+    "hashtags": [
+      "huyenlizzie",
+      "cannhakhongmaiche"
+    ],
+    "createTime": 1796100309,
+    "duration": 24,
+    "music": "âm thanh gốc - Huyền Lizzie — Huyền Lizzie",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 325000,
+    "likes": 17400,
+    "comments": 256,
+    "shares": 375,
+    "saves": 335,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "xem-video"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378487682,
+        "views": 325000,
+        "likes": 17400,
+        "saves": 335,
+        "shares": 375,
+        "comments": 256
+      }
+    ],
+    "line": "trang-tri"
+  },
+  "7714164144756296967": {
+    "id": "7714164144756296967",
+    "url": "https://www.tiktok.com/@nhipsong.kinhte/video/7714164144756296967",
+    "author": "nhipsong.kinhte",
+    "authorName": "Nhịp Sống Kinh Tế",
+    "authorFollowers": 13100,
+    "desc": "TỔNG BÍ THƯ, CHỦ TỊCH NƯỚC TÔ LÂM GẶP GỠ CÁC ĐỐI TÁC QUỐC TẾ TRONG CHUYẾN KHẢO SÁT APEC TẠI PHÚ QUỐC Trong chuyến khảo sát các công trình trọng điểm phục vụ APEC 2027 tại Phú Quốc, Tổng Bí thư, Chủ tịch nước Tô Lâm đã gặp gỡ hãng kiến trúc Mỹ SOM và tập đoàn Cirque du Soleil đang đồng hành cùng Sun Group, gợi mở tầm nhìn đưa đảo Ngọc vươn tầm thế giới. #PhuQuoc #APEC2027 #ToLam #SunGroup #DoiTacQuocTe #fyp",
+    "hashtags": [],
+    "createTime": 1796093820,
+    "duration": 83,
+    "music": "original sound - Nhịp Sống Kinh Tế — Nhịp Sống Kinh Tế",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 350700,
+    "likes": 8422,
+    "comments": 100,
+    "shares": 211,
+    "saves": 347,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "xem-video"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378488739,
+        "views": 350700,
+        "likes": 8422,
+        "saves": 347,
+        "shares": 211,
+        "comments": 100
+      }
+    ],
+    "line": "cam-xuc",
+    "transcript": "[0:00] tổng bí thư chủ tịch nước\n[0:01] tô Lâm gặp gỡ các đối tác quốc tế trong chuyến khảo sát APEX\n[0:03] tại Phú Quốc chiều 29/11\n[0:06] trong khuôn khổ chuyến công tác tại đặc khu Phú Quốc\n[0:08] tỉnh An Giang\n[0:08] tổng bí thư\n[0:09] chủ tịch nước tô Lâm cùng các đồng chí lãnh đạo Đảng\n[0:11] nhà nước đã khảo sát tiến độ triển khai các dự án\n[0:13] công trình trọng điểm phục vụ hội nghị cấp Cao APEX 2.027\n[0:17] bên cạnh việc kiểm tra tiến độ thi công\n[0:18] người đứng đầu Đảng nhà nước cũng dành thời gian gặp gỡ\n[0:21] trao đổi với các đối tác quốc tế đang đồng hành cùng săn\n[0:23] group trong quá trình kiến tạo diện mạo mới Cho đảo Ngọc\n[0:26] trong chuyến khảo sát\n[0:27] tổng bí thư\n[0:27] chủ tịch nước tô Lâm đã gặp gỡ đại diện suất du soleil\n[0:30] tập đoàn nghệ thuật trình diễn danh tiếng đến từ Canada\n[0:32] đối tác sẽ cùng săn group\n[0:33] sáng tạo và sản xuất chương trình biểu diễn quy mô lớn\n[0:35] tại nhà biểu diễn đa năng 4.030 chỗ ngồi\n[0:37] tại tổ hợp APEX 2.027\n[0:40] trong không khí cởi mở của cuộc gặp\n[0:41] tổng bí thư chủ\n[0:42] tịch nước bày tỏ niềm vui\n[0:43] trước sự hiện diện của sukju soleil\n[0:45] tại Việt Nam tôi rất cảm ơn các bạn đã đến đây\n[0:47] tôi cũng đã từng đến Canada\n[0:49] nhưng chưa được xem các bạn biểu diễn\n[0:50] rất mừng vì sẽ được xem các bạn biểu diễn ở Việt\n[0:52] Nam tổng bí thư chủ tịch nước chia sẻ\n[0:55] đề cập đến tiềm năng phát triển du lịch của đảo Ngọc\n[0:57] tổng bí thư chủ\n[0:58] tịch nước kỳ vọng\n[0:58] trong tương Lai\n[0:59] Phú Quốc có thể đón 30 đến 50.000.000 lượt khách\n[1:01] đặt vấn đề để show diễn\n[1:02] do sức du soloi\n[1:03] đồng sáng tạo sẽ thu hút được đông đảo du khách đến với hòn\n[1:05] đảo 30/11\n[1:07] Sun Group và subzulay chính thức ký kết hợp\n[1:09] tác chiến lược nhằm đồng sáng\n[1:10] tạo và sản xuất một chương trình nghệ thuật\n[1:12] trình diễn quy mô lớn tại Phú Quốc\n[1:13] sự hợp tác đánh dấu bước tiến mới trong hành trình\n[1:15] đưa những sản phẩm nghệ thuật\n[1:16] giải trí đẳng cấp quốc tế đến Việt Nam\n[1:18] đồng thời tạo thêm sức hút Cho Phú Quốc trước\n[1:20] trong và sau APEX 2.027"
+  },
+  "7714669029134241037": {
+    "id": "7714669029134241037",
+    "url": "https://www.tiktok.com/@lacasaigon.vn/video/7714669029134241037",
+    "author": "lacasaigon.vn",
+    "authorName": "La Cà Sài Gòn",
+    "authorFollowers": 517400,
+    "desc": "Lộ Diện Linh Vật \"Đinh Mùi\" Khổng Lồ Đầu Tiên Ở Sài Gòn Nè Cả Nhà #lacasaigon.#sukiensaigon #linhvat2027 #xuandinhmui2027 #tet2027 ",
+    "hashtags": [
+      "lacasaigon",
+      "sukiensaigon",
+      "linhvat2027",
+      "xuandinhmui2027",
+      "tet2027"
+    ],
+    "createTime": 1796211374,
+    "duration": 25,
+    "music": "âm thanh gốc - La Cà Sài Gòn — La Cà Sài Gòn",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 129000,
+    "likes": 3897,
+    "comments": 192,
+    "shares": 1973,
+    "saves": 273,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378538103,
+        "views": 129000,
+        "likes": 3897,
+        "saves": 273,
+        "shares": 1973,
+        "comments": 192
+      }
+    ],
+    "line": "cam-xuc"
+  },
+  "7714949419522706740": {
+    "id": "7714949419522706740",
+    "url": "https://www.tiktok.com/@linhtetnhacoembe/video/7714949419522706740",
+    "author": "linhtetnhacoembe",
+    "authorName": "Linh Tẹt | Nhà có em bé 🍼",
+    "authorFollowers": 3202,
+    "desc": "🥰mẫu lì xì mới dự là hot nè mấy bà @Xưởng Bao Lì Xì Thịnh Gia  #baolixitet #lixitet #linhtetnhacoembe #dontet2027 ",
+    "hashtags": [
+      "baolixitet",
+      "lixitet",
+      "linhtetnhacoembe",
+      "dontet2027"
+    ],
+    "createTime": 1796276648,
+    "duration": 19,
+    "music": "âm thanh gốc - Tết Đinh Mùi 2027 — Tết Đinh Mùi 2027",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 1160,
+    "likes": 21,
+    "comments": 8,
+    "shares": 5,
+    "saves": 8,
+    "products": [
+      {
+        "id": "1738679559761855829",
+        "title": "Set 6 Bao Lì Xì Dê Kim Ngân Phú Quý Tết Đinh Mùi 2027 Thiết Kế Độc Quyền, Giấy C150 Cán Màng Mờ Cao Cấp",
+        "shortTitle": "Set Bao Lì Xì",
+        "category": "Phong bì & vật dụng gửi thư",
+        "categoryPath": "Máy tính & thiết bị văn phòng › Văn phòng phẩm & đồ dùng văn phòng › Phong bì & vật dụng gửi thư",
+        "sellerId": "7495030861668320597",
+        "price": 0,
+        "source": "TikTok Shop"
+      }
+    ],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378538513,
+        "views": 1160,
+        "likes": 21,
+        "saves": 8,
+        "shares": 5,
+        "comments": 8
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7713533969458810133": {
+    "id": "7713533969458810133",
+    "url": "https://www.tiktok.com/@em.be.sonic/video/7713533969458810133",
+    "author": "em.be.sonic",
+    "authorName": "Mẹ và em Sonic 👦",
+    "authorFollowers": 1549,
+    "desc": "Lì xì Tết Đinh Mùi 2027 🧧🧨 #lixi #lixitet #tet #dinhmui2027 #xuhuong ",
+    "hashtags": [
+      "lixi",
+      "lixitet",
+      "tet",
+      "dinhmui2027",
+      "xuhuong"
+    ],
+    "createTime": 1795947086,
+    "duration": 22,
+    "music": "âm thanh gốc - Tết 2027 🧧🧧 — Tết 2027 🧧🧧",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 259,
+    "likes": 50,
+    "comments": 47,
+    "shares": 13,
+    "saves": 33,
+    "products": [
+      {
+        "id": "1738301788154922374",
+        "title": "Set 36 Cái Bao Lì Xì Xuân Thanh Nhã Tết 2027 Thiết Kế Độc Quyền Vẽ Tay Sang Trọng Mix 6 Mẫu Hoa Sen Hoa Đào Tối Giản Biếu Tặng",
+        "shortTitle": "Bao Lì Xì Xuân Thanh Nhã",
+        "category": "Phong bì & vật dụng gửi thư",
+        "categoryPath": "Máy tính & thiết bị văn phòng › Văn phòng phẩm & đồ dùng văn phòng › Phong bì & vật dụng gửi thư",
+        "sellerId": "7495002220941641094",
+        "price": 0,
+        "source": "TikTok Shop"
+      }
+    ],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378539123,
+        "views": 259,
+        "likes": 50,
+        "saves": 33,
+        "shares": 13,
+        "comments": 47
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7707234376954006802": {
+    "id": "7707234376954006802",
+    "url": "https://www.tiktok.com/@tayta_diy/video/7707234376954006802",
+    "author": "tayta_diy",
+    "authorName": "TAYTATeam",
+    "authorFollowers": 3344,
+    "desc": "💥 MỚI TOANH 💥 Linh Vật Đinh Mùi 2027 đã có tại TAYTA #tet2027 #baolixitet #dinhmui #xuhuong #blxhottrend ",
+    "hashtags": [
+      "tet2027",
+      "baolixitet",
+      "dinhmui",
+      "xuhuong",
+      "blxhottrend"
+    ],
+    "createTime": 1794484800,
+    "duration": 25,
+    "music": "âm thanh gốc - TAYTATeam — TAYTATeam",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 171,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378539253,
+        "views": 171,
+        "likes": 3,
+        "saves": 0,
+        "shares": 1,
+        "comments": 0
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7701574935436643604": {
+    "id": "7701574935436643604",
+    "url": "https://www.tiktok.com/@nina_nguyennn/video/7701574935436643604",
+    "author": "nina_nguyennn",
+    "authorName": "Nina Unbox ౨ৎ⋆ ｡⋆",
+    "authorFollowers": 8688,
+    "desc": "Lì xì tết chủ đề Gấm Vóc Non Sông #lixitet #lixitet2027 #dinhmui2027 #tet2027 #luckymoney ",
+    "hashtags": [
+      "lixitet",
+      "lixitet2027",
+      "dinhmui2027",
+      "tet2027",
+      "luckymoney"
+    ],
+    "createTime": 1793162657,
+    "duration": 17,
+    "music": "nhạc nền - Lê Thị Khánh Huyền — Lê Thị Khánh Huyền",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 245500,
+    "likes": 570,
+    "comments": 30,
+    "shares": 155,
+    "saves": 154,
+    "products": [
+      {
+        "id": "1738098041496372729",
+        "title": "Bao Lì Xì Tết 2027 - Gấm Vóc Non Sông hàng thiết kế độc quyền (hàng loại 1) hottrend",
+        "shortTitle": "Bao Lì Xì Tết 2027",
+        "category": "Phong bì & vật dụng gửi thư",
+        "categoryPath": "Máy tính & thiết bị văn phòng › Văn phòng phẩm & đồ dùng văn phòng › Phong bì & vật dụng gửi thư",
+        "sellerId": "7494976473266751993",
+        "price": 0,
+        "source": "TikTok Shop"
+      }
+    ],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378539796,
+        "views": 245500,
+        "likes": 570,
+        "saves": 154,
+        "shares": 155,
+        "comments": 30
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7712344271956888853": {
+    "id": "7712344271956888853",
+    "url": "https://www.tiktok.com/@trangsuctantien/video/7712344271956888853",
+    "author": "trangsuctantien",
+    "authorName": "Trang sức Tân Tiến",
+    "authorFollowers": 82200,
+    "desc": "🧧 Lì xì năm Đinh Mùi 2027 có gì đặc biệt mà nhìn là muốn sưu tầm đủ bộ? #TrangSucTanTien #LiXiVang24K #Vang24k #Tet2027 #DinhMui2027 #LocVangDauXuan",
+    "hashtags": [],
+    "createTime": 1795670092,
+    "duration": 37,
+    "music": "âm thanh gốc - Trang sức Tân Tiến — Trang sức Tân Tiến",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 169600,
+    "likes": 3900,
+    "comments": 66,
+    "shares": 220,
+    "saves": 260,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378539886,
+        "views": 169600,
+        "likes": 3900,
+        "saves": 260,
+        "shares": 220,
+        "comments": 66
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7713070827926752532": {
+    "id": "7713070827926752532",
+    "url": "https://www.tiktok.com/@innhanhtemnhanthuduc/video/7713070827926752532",
+    "author": "innhanhtemnhanthuduc",
+    "authorName": "In nhanh tem nhãn",
+    "authorFollowers": 4351,
+    "desc": "Bao lì xì ĐINH MÙI đã về #innhanhtemnhan #trending #baolixi #baolixi2027 #dinhmui ",
+    "hashtags": [
+      "innhanhtemnhan",
+      "trending",
+      "baolixi",
+      "baolixi2027",
+      "dinhmui"
+    ],
+    "createTime": 1795839252,
+    "duration": 24,
+    "music": "Tết Bình An 2026. Đại Mèo Remix — 🌸 🌸 Gió Xuân 2027 🌸 🌸",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 222,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378540013,
+        "views": 222,
+        "likes": 1,
+        "saves": 0,
+        "shares": 0,
+        "comments": 0
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7714882072145333524": {
+    "id": "7714882072145333524",
+    "url": "https://www.tiktok.com/@em.be.sonic/video/7714882072145333524",
+    "author": "em.be.sonic",
+    "authorName": "Mẹ và em Sonic 👦",
+    "authorFollowers": 1549,
+    "desc": "Lì xì Tết nha 🧨🧧 #lixi #baolixi #tet #tetdinhmui #futurebook ",
+    "hashtags": [
+      "lixi",
+      "baolixi",
+      "tet",
+      "tetdinhmui",
+      "futurebook"
+    ],
+    "createTime": 1796260967,
+    "duration": 23,
+    "music": "Ngày Xuân Long Phụng Sum Vầy — Miền Tây Remix",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 322,
+    "likes": 66,
+    "comments": 62,
+    "shares": 9,
+    "saves": 34,
+    "products": [
+      {
+        "id": "1729981208226925196",
+        "title": "Combo 15 Bao Lì Xì Tết Đinh Mùi 2027 FUTUREBOOK (10 TẶNG 5), giấy C160 cán màng Kim Tuyến",
+        "shortTitle": "Bao Lì Xì Tết Đinh Mùi",
+        "category": "Phong bì & vật dụng gửi thư",
+        "categoryPath": "Máy tính & thiết bị văn phòng › Văn phòng phẩm & đồ dùng văn phòng › Phong bì & vật dụng gửi thư",
+        "sellerId": "7494849408291998348",
+        "price": 0,
+        "source": "TikTok Shop"
+      }
+    ],
+    "slideTitles": [],
+    "sources": [
+      "lì xì đinh mùi"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378540377,
+        "views": 322,
+        "likes": 66,
+        "saves": 34,
+        "shares": 9,
+        "comments": 62
+      }
+    ],
+    "line": "li-xi"
+  },
+  "7714741582959742229": {
+    "id": "7714741582959742229",
+    "url": "https://www.tiktok.com/@thanh.chuccccc/video/7714741582959742229",
+    "author": "thanh.chuccccc",
+    "authorName": "tchucc",
+    "authorFollowers": 143,
+    "desc": "toản tập này ngại nhìn bcuoi đinn 😝#cannhakhongmaiche#duyhung#huyenlizzie#viral#xuhuong",
+    "hashtags": [
+      "cannhakhongmaiche",
+      "duyhung",
+      "huyenlizzie",
+      "viral",
+      "xuhuong"
+    ],
+    "createTime": 1796228254,
+    "duration": 34,
+    "music": "âm thanh gốc - 𝔁𝓮𝓷𝓱 — 𝔁𝓮𝓷𝓱",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 127700,
+    "likes": 14900,
+    "comments": 54,
+    "shares": 2752,
+    "saves": 531,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "xem-video"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378555477,
+        "views": 127700,
+        "likes": 14900,
+        "saves": 531,
+        "shares": 2752,
+        "comments": 54
+      }
+    ],
+    "line": "trang-tri",
+    "transcript": "[0:00] SAO ạ cô sấy cái tóc đi không lạnh\n[0:06] nhà tôi không có máy sấy mà tóc tôi cũng nhanh khô mà\n[0:14] tôi mua cái máy sấy\n[0:16] dùng đi\n[0:19] anh mua làm gì tốn tiền thế ạ\n[0:22] tốn gì\n[0:24] thằng nào Cho dùng\n[0:26] mùa đông gội đầu nóng lạnh những thứ phục vụ Cho cuộc sống\n[0:31] đừng tiết kiệm quá"
+  },
+  "7714831349198130452": {
+    "id": "7714831349198130452",
+    "url": "https://www.tiktok.com/@tt.2027180/video/7714831349198130452",
+    "author": "tt.2027180",
+    "authorName": "Tết 2027",
+    "authorFollowers": 633,
+    "desc": "bị tuột xích rồi😁 #taoquan #xuan2027 #haitet #tet ",
+    "hashtags": [
+      "taoquan",
+      "xuan2027",
+      "haitet",
+      "tet"
+    ],
+    "createTime": 1796249158,
+    "duration": 71,
+    "music": "âm thanh gốc - Tết 2027 — Tết 2027",
+    "originalSound": true,
+    "isPhoto": false,
+    "views": 185300,
+    "likes": 9187,
+    "comments": 130,
+    "shares": 1796,
+    "saves": 384,
+    "products": [],
+    "slideTitles": [],
+    "sources": [
+      "xem-video"
+    ],
+    "firstSeen": "2026-12-04",
+    "snapshots": [
+      {
+        "at": 1796378570442,
+        "views": 185300,
+        "likes": 9187,
+        "saves": 384,
+        "shares": 1796,
+        "comments": 130
+      }
+    ],
+    "line": "cam-xuc",
+    "transcript": "[0:00] thế chúng mày có biết vì SAO chúng mày có mặt ở đây không dạ\n[0:02] cháu biết ạ là vì cháu học hành hơn một số đứa\n[0:05] không phải là vì bố bọn cháu đưa bọn cháu lên đây\n[0:08] thế vì SAO\n[0:09] chúng mày vẫn chưa được bổ nhiễm\n[0:11] dạ thưa chú là vì là vì chúng cháu vì bố chúng mày\n[0:16] bố chúng mày đưa chúng mày lên đây\n[0:18] chiếm chỗ của những cái người có năng lực thực sự\n[0:21] Cho nên giá trị duy nhất của chúng mày là bố chúng mày\n[0:25] nhưng thưa chú cháu có năng lực\n[0:27] cả năm qua cháu cố gắng rồi ạ\n[0:28] không cần mày cố gắng bố mày cố gắng là đủ rồi\n[0:33] nếu chúng mày là những đứa có tự trọng ấy\n[0:35] thì chúng mày phải tự biết đi trên đôi chân của mình nhá\n[0:38] đừng trông chờ vào người khác\n[0:40] rõ chưa dạ chú quá đáng vừa đi\n[0:43] ngày bố cháu còn đương chức\n[0:44] không bao giờ chú có thái độ như này với bọn cháu à\n[0:46] thế ngày bố cháu còn đương chức thì\n[0:48] thì thái độ của chú thế nào\n[0:50] thái độ khác chú sang chơi\n[0:51] chú bế rồi các kiểu xinh xinh xinh\n[0:54] thế bây giờ lại\n[0:55] bây giờ thì cũng vẫn xinh xinh xinh xinh xinh\n[1:00] chú đánh cháu đúng không đúng cháu đánh mày đấy\n[1:01] cháu mách bố cháu đấy bố mày tuột xích rồi"
   }
 }

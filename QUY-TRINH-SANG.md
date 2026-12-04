@@ -60,11 +60,22 @@ Cho **10 video thắng mới nhiều view nhất** (hoặc tất cả nếu ít 
 - Bản 1 giữ nguyên khung gốc (cùng hook, nhịp, phân cảnh) đổi lời sang giọng Tết Nhà Mình.
 - Các bản sau giữ "lý do thắng" nhưng đổi **một** biến: người nói / bối cảnh (văn phòng, phòng trọ, ông bà) / dạng (ASMR, trước–sau, liệt kê, thử thách, hài, kể chuyện) / mục đích (kéo view vs gắn giỏ).
 - Lời và chữ trên màn hình phải dựa trên nội dung gốc đã đọc, **không chép nguyên văn**; mỗi bản gắn `san_pham_id` có trong kho.
+### 5b. Prompt video AI + voice cho từng bản → `data/prompt/<ngày>-*.js`
+Người dùng tạo hình bằng AI video (Kling / Veo / Hailuo…) và **voice riêng bằng ElevenLabs** — không dùng tiếng của video AI.
+Mẫu: `data/prompt/2026-12-04-a.js`. Mỗi bản: `V(giọng, tag cảm xúc ElevenLabs, [prompt cảnh 1..n], ghi chú)` — **số prompt = số cảnh**.
+Trước khi viết: xem ảnh bìa + khung hình video mẫu, ghi lại bối cảnh / ánh sáng / đạo cụ / kiểu tay để prompt bám sát video gốc.
+Mỗi prompt (tiếng Anh) là **một clip liền 5–8s** và phải:
+- tả cụ thể: cỡ cảnh + góc máy, chủ thể, hành động đơn giản hợp vật lý, bối cảnh nhà/phố Việt có chi tiết thật, ánh sáng, chuyển động máy;
+- **không chữ, không số, không người nói vào camera** (quay sau vai / tay / nghiêng; voice lồng sau); chữ & số làm trong CapCut;
+- cảnh có sản phẩm dùng `R('...')` → image-to-video với ảnh sản phẩm thật, tả sản phẩm là "from the reference photo";
+- cảnh dài hơn 8s: mảng `['shot A', 'shot B']`.
+Phần phong cách "quay thật bằng điện thoại" + danh sách cần tránh nằm ở `config.json → prompt_video`, dashboard tự ghép khi copy.
+
 Rồi chạy:
 ```
 node merge-variants.js <ngày>
 ```
-(kiểm tra id video / sản phẩm, gộp vào `video_thang[].bien_the`).
+(kiểm tra id video / sản phẩm, số prompt khớp số cảnh, gộp vào `video_thang[].bien_the`; lời voice tự ghép từ cột lời thoại).
 
 ## 6. Dựng dashboard & báo
 ```
