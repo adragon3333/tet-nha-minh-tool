@@ -527,7 +527,7 @@ function renderProducts(){
       <div class="hang-nut">
         ${an ? `<button class="nut on" onclick="openScript('${p.id}')">${ic('scroll')} ${an.kich_ban.length} kịch bản</button>` : ''}
         <button class="nut" onclick="vmProduct='${p.id}';show('vm');renderVideos()">${ic('film')} Video mẫu</button>
-        <a class="nut" href="https://www.tiktok.com/view/product/${p.id}" target="_blank">${ic('cart')} Mở sản phẩm</a>
+        <a class="nut" href="https://shop.tiktok.com/vn/pdp/${p.id}" target="_blank">${ic('cart')} Mở sản phẩm</a>
       </div></div>`;
   }).join('') : '<div class="trong">Không có sản phẩm trong nhóm này.</div>';
 }
@@ -627,7 +627,7 @@ function renderScripts(){
     ${it.kb.length > 1 ? variantPicker(it.kb, scriptIdx, 'pickScript') : ''}
     ${kbHTML(it.kb[scriptIdx], 0)}
     ${it.p.product_id && it.kb[scriptIdx]?.dang_id ? postedHTML(it.p.product_id, it.kb[scriptIdx]) : ''}
-    ${it.p.product_id ? `<div class="hang-nut"><a class="nut" target="_blank" href="https://www.tiktok.com/view/product/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
+    ${it.p.product_id ? `<div class="hang-nut"><a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
     ${refs.length ? `<div class="panel-dau" style="padding:18px 0 10px"><h2>${ic('trophy')} Video mẫu đã thắng dùng để xào lại</h2></div><div class="tg-tran">${refs.map(vCard).join('')}</div>` : ''}`;
 }
 function pickScript(j){ scriptIdx = j; renderScripts(); }
@@ -706,7 +706,7 @@ function openVideo(id, tab){
       ${why ? `<div class="ly-do" style="margin-top:6px">${ic('brain')}<span>${esc(why)}</span></div>` : ''}
       ${p.views !== undefined ? `<div class="sp-so">${ic('eye')} <b>${fmt(p.views)}</b> · <b>${p.videos?.length || 0}</b> video · <b>${p.creatorCount || 0}</b> kênh · điểm <b>${p.score}</b></div>` : ''}</div>
       <div style="display:flex;flex-direction:column;gap:6px">
-        <a class="nut" target="_blank" href="https://www.tiktok.com/view/product/${p.id}">${ic('cart')} Mở</a>
+        <a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${p.id}">${ic('cart')} Mở</a>
         ${(A()?.san_pham || []).some(s => s.product_id === p.id) ? `<button class="nut" onclick="openScript('${p.id}')">${ic('scroll')} Kịch bản</button>` : ''}
       </div></div>`;
   const tabs = [['goc', 'film', '① Nội dung gốc'], ['xoa', 'spark', `② Xào lại (${vars.length})`], ['sp', 'cart', `③ Sản phẩm (${gp.length || cart.length})`]];
