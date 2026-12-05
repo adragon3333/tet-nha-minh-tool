@@ -10,7 +10,8 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
-    proxy: { '/api': API, '/img': API, '/vid': API },
+    // có dấu / ở cuối: '/vid' trơn sẽ khớp nhầm cả trang /video/<id>
+    proxy: { '/api/': API, '/img/': API, '/vid/': API },
   },
   build: { outDir: 'dist', emptyOutDir: true },
 });

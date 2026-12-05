@@ -1,12 +1,14 @@
-import { Link } from 'react-router';
-import { age, ddmm, fmt, hideOnError, imgV, tagCls } from '../lib/format';
+import { Link, useLocation } from 'react-router';
+import { age, ddmm, fmt, hideOnError, imgV, ngaySearch, tagCls } from '../lib/format';
 import type { Line, Video } from '../lib/types';
 import { Icon } from './Icon';
 
 /** Thẻ video kiểu MYTOOL: ảnh bìa + dấu mộc THẮNG/THUA/CHỜ 48H/ĐANG NỔ ở góc */
 export function VideoCard({ v, line, soBan, lamLai }: { v: Video; line?: Line; soBan: number; lamLai: boolean }) {
+  const loc = useLocation();
+  // bg = trang đang xem: hộp chi tiết mở chồng lên, đóng lại thì về đúng chỗ (giữ bộ lọc, vị trí cuộn)
   return (
-    <Link className={`tran-the ${tagCls(v.tag)}`} to={`/video/${v.id}`} title={v.desc}>
+    <Link className={`tran-the ${tagCls(v.tag)}`} to={{ pathname: `/video/${v.id}`, search: ngaySearch(loc.search) }} state={{ bg: loc.state?.bg || loc }} title={v.desc}>
       <div className="tran-anh">
         <img src={imgV(v.id)} loading="lazy" onError={hideOnError} alt="" />
         <span className={`dau-moc ${tagCls(v.tag)}`}>{v.tag}</span>

@@ -17,5 +17,7 @@ export const imgP = (id: string) => `/img/p/${id}.jpg`;
 export const hideOnError = (e: SyntheticEvent<HTMLImageElement>) => { e.currentTarget.style.visibility = 'hidden'; };
 
 // Đường dẫn
+/** Chỉ giữ ?ngay=… khi chuyển trang (bộ lọc của trang này không mang sang trang khác) */
+export const ngaySearch = (search: string) => { const n = new URLSearchParams(search).get('ngay'); return n ? `?ngay=${n}` : ''; };
 export const TAG_SLUG: Record<Tag, string> = { 'THẮNG': 'thang', 'ĐANG NỔ': 'dang-no', 'CHỜ 48H': 'cho-48h', 'THUA': 'thua' };
 export const SLUG_TAG = Object.fromEntries(Object.entries(TAG_SLUG).map(([k, v]) => [v, k])) as Record<string, Tag>;

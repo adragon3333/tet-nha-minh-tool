@@ -302,3 +302,13 @@ input.nut{cursor:text;font:500 12.5px var(--f-chu)} input.nut::placeholder{color
 @media (max-width:900px){.thanh-tren{gap:10px;padding:0 12px}.logo .chu-logo{display:none}nav.tabs a.tab{padding:0 9px}.song .chu-song{display:none}.trang{padding:14px 12px 30px}}
 @media (max-width:620px){nav.tabs a.tab span{display:none}}
 a.tran-the,a.kb-muc{color:inherit;text-decoration:none}
+
+/* Bản React: tab / bản xào là link (để có đường dẫn riêng) — giữ y kiểu nút cũ */
+.tg-tab a{display:flex;align-items:center;gap:6px;border:0;background:none;padding:6px 12px;border-radius:8px;font:600 12.5px var(--f-chu);color:var(--mo);cursor:pointer;text-decoration:none!important}
+.tg-tab a.on{background:var(--the3);color:var(--chu);box-shadow:0 0 0 1px var(--vien2)}
+.tg-tab a:hover{color:var(--chu)}
+a.bt{display:block;color:var(--chu);text-decoration:none!important}
+/* hộp chi tiết mở bằng keyframe (React gắn sẵn .hien khi mount) */
+.hop-lon-lop.mo-vao{opacity:1;pointer-events:auto;transition:none}
+.hop-lon-lop.mo-vao .hop-lon{animation:hop-vao .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hop-vao{from{transform:translateY(10px) scale(.985)}to{transform:none}}

@@ -1,25 +1,39 @@
 import { useEffect } from 'react';
-import { Outlet, Route, Routes, useLocation } from 'react-router';
+import { Outlet, Route, Routes, useLocation, type Location } from 'react-router';
 import { TABS, TopBar } from './components/TopBar';
+import { VideoModal } from './components/VideoModal';
 import { useData } from './lib/api';
+import { ngaySearch } from './lib/format';
 import { ChienTich } from './pages/ChienTich';
 import { DangChuyen } from './pages/DangChuyen';
 
-// Mỗi trang 1 đường dẫn — giống hệt dashboard cũ để link cũ vẫn dùng được
+// Mỗi trang 1 đường dẫn — giống hệt dashboard cũ để link cũ vẫn dùng được.
+// /video/<id>… là hộp chi tiết mở CHỒNG lên trang nền: bấm từ trong app thì nền = trang đang xem (state.bg),
+// mở thẳng link (tải lại, gửi link) thì nền = Chiến tích.
 export function App() {
+  const loc = useLocation();
+  const isVideo = loc.pathname.startsWith('/video/');
+  const bg: Partial<Location> | undefined = (loc.state as { bg?: Location } | null)?.bg
+    || (isVideo ? { pathname: '/chien-tich', search: ngaySearch(loc.search) } : undefined);
   return (
-    <Routes>
-      <Route element={<Layout />}>
-        <Route index element={<DangChuyen ten="Chiến trường" />} />
-        <Route path="san-pham" element={<DangChuyen ten="Sản phẩm" />} />
-        <Route path="kich-ban/*" element={<DangChuyen ten="Kịch bản" />} />
-        <Route path="chien-tich" element={<ChienTich />} />
-        <Route path="lich-dang" element={<DangChuyen ten="Lịch đăng" />} />
-        <Route path="xuong" element={<DangChuyen ten="Xưởng" />} />
-        <Route path="video/:id/*" element={<DangChuyen ten="Chi tiết video" />} />
-        <Route path="*" element={<DangChuyen ten="Không tìm thấy trang" />} />
-      </Route>
-    </Routes>
+    <>
+      <Routes location={bg || loc}>
+        <Route element={<Layout />}>
+          <Route index element={<DangChuyen ten="Chiến trường" />} />
+          <Route path="san-pham" element={<DangChuyen ten="Sản phẩm" />} />
+          <Route path="kich-ban/*" element={<DangChuyen ten="Kịch bản" />} />
+          <Route path="chien-tich" element={<ChienTich />} />
+          <Route path="lich-dang" element={<DangChuyen ten="Lịch đăng" />} />
+          <Route path="xuong" element={<DangChuyen ten="Xưởng" />} />
+          <Route path="*" element={<DangChuyen ten="Không tìm thấy trang" />} />
+        </Route>
+      </Routes>
+      {isVideo && (
+        <Routes>
+          <Route path="/video/:id/*" element={<VideoModal />} />
+        </Routes>
+      )}
+    </>
   );
 }
 
