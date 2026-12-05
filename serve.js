@@ -20,6 +20,7 @@ const { DATA, cfg, readJSON, writeJSON, today, tagVideos, norm } = require('./li
 const { IMG, itemToVideo, fetchTranscript, mergeVideo } = require('./tiktok');
 const theoDoi = require('./theo-doi');
 const xuong = require('./xuong');
+const { buildPayload } = require('./payload');
 const { execFile } = require('child_process');
 // Dựng lại dashboard/index.html sau khi ghi video đã đăng
 const rebuild = () => new Promise(r => execFile(process.execPath, [path.join(__dirname, 'build.js')], { cwd: __dirname }, e => { if (e) log('error', 'build: ' + e.message); r(); }));
@@ -136,6 +137,7 @@ http.createServer(async (req, res) => {
     if (req.method === 'OPTIONS') return json(204, {});
     try {
       if (p === '/api/status' && req.method === 'GET') return json(200, status);
+      if (p === '/api/data' && req.method === 'GET') return json(200, buildPayload());   // app React (web/)
       if (p === '/api/config' && req.method === 'GET') {
         const c = cfg();
         return json(200, { keywords: c.nguon.tu_khoa_tim_kiem, hashtags: c.nguon.hashtag, competitors: c.nguon.kenh_doi_thu, own: theoDoi.ownHandles(), extension: c.extension || {} });

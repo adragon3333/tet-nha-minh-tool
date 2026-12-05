@@ -6,6 +6,12 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["serve.js"],
       "port": 4527
+    },
+    {
+      "name": "tet-web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["web/node_modules/vite/bin/vite.js", "web", "--config", "web/vite.config.ts"],
+      "port": 5173
     }
   ]
 }
