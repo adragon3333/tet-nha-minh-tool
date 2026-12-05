@@ -98,11 +98,20 @@ export interface LamLai {
   capcut?: string[];
 }
 
+/** Video kênh mình đã đăng (data/kenh-minh.json), chấm THẮNG/THUA cùng luật 48h */
+export interface OwnVideo extends Omit<Video, 'tag'> {
+  tag: Tag | 'CHƯA QUÉT';
+  kb?: { product_id?: string; dang_id?: string; ten?: string; ngay_kb?: string };
+}
+export interface DangRow { id: string; ten: string; dang: number; thang: number; no: number; cho: number; thua: number; tile: number | null; viewTV: number }
+
 export interface Payload {
   builtAt: number;
   kenh: { ten?: string; ngay_tet: string };
   lines: Line[];
   promptCfg: { phong_cach?: string; tranh?: string; cong_cu?: string; voice?: string };
+  dangCfg: { ds?: { id: string; ten: string }[] };
+  kenhMinh: { bang: DangRow[]; videos: OwnVideo[] };
   videos: Video[];
   products: Product[];
   analyses: Record<string, Analysis | null>;

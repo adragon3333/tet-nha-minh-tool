@@ -6,6 +6,7 @@ import { useData } from './lib/api';
 import { ngaySearch } from './lib/format';
 import { ChienTich } from './pages/ChienTich';
 import { DangChuyen } from './pages/DangChuyen';
+import { KichBan } from './pages/KichBan';
 
 // Mỗi trang 1 đường dẫn — giống hệt dashboard cũ để link cũ vẫn dùng được.
 // /video/<id>… là hộp chi tiết mở CHỒNG lên trang nền: bấm từ trong app thì nền = trang đang xem (state.bg),
@@ -21,7 +22,7 @@ export function App() {
         <Route element={<Layout />}>
           <Route index element={<DangChuyen ten="Chiến trường" />} />
           <Route path="san-pham" element={<DangChuyen ten="Sản phẩm" />} />
-          <Route path="kich-ban/*" element={<DangChuyen ten="Kịch bản" />} />
+          <Route path="kich-ban/*" element={<KichBan />} />
           <Route path="chien-tich" element={<ChienTich />} />
           <Route path="lich-dang" element={<DangChuyen ten="Lịch đăng" />} />
           <Route path="xuong" element={<DangChuyen ten="Xưởng" />} />
