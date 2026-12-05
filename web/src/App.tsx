@@ -5,6 +5,7 @@ import { VideoModal } from './components/VideoModal';
 import { useData } from './lib/api';
 import { ngaySearch } from './lib/format';
 import { ChienTich } from './pages/ChienTich';
+import { ChienTruong } from './pages/ChienTruong';
 import { DangChuyen } from './pages/DangChuyen';
 import { KichBan } from './pages/KichBan';
 import { LichDang } from './pages/LichDang';
@@ -22,7 +23,7 @@ export function App() {
     <>
       <Routes location={bg || loc}>
         <Route element={<Layout />}>
-          <Route index element={<DangChuyen ten="Chiến trường" />} />
+          <Route index element={<ChienTruong />} />
           <Route path="san-pham" element={<SanPham />} />
           <Route path="kich-ban/*" element={<KichBan />} />
           <Route path="chien-tich" element={<ChienTich />} />
