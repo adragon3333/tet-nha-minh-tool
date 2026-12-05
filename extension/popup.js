@@ -12,7 +12,7 @@ async function load() {
     const r = await fetch('http://127.0.0.1:4527/api/status');
     const j = await r.json();
     $('#conn').innerHTML = `<small>Kết nối dashboard</small><span class="ok">● Đã kết nối</span> · nhận lần cuối ${j.lastIngest ? ago(j.lastIngest) : 'chưa có'}`;
-  } catch { $('#conn').innerHTML = '<small>Kết nối dashboard</small><span class="loi">● Chưa chạy</span> — mở terminal trong thư mục tool, chạy <b>node serve.js</b>'; }
+  } catch { $('#conn').innerHTML = '<small>Kết nối dashboard</small><span class="loi">● Chưa chạy</span> — mở terminal trong thư mục tool, chạy <b>npm start</b>'; }
   if (d.last && !d.last.ok) $('#conn').innerHTML += `<div class="loi" style="font-size:11.5px">${d.last.error}</div>`;
 }
 const save = () => chrome.runtime.sendMessage({ type: 'settings', settings: { auto: $('#auto').checked, everyMin: +$('#every').value } });

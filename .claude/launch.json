@@ -4,12 +4,6 @@
     {
       "name": "tet-dashboard",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["serve.js"],
-      "port": 4527
-    },
-    {
-      "name": "tet-server",
-      "runtimeExecutable": "node",
       "runtimeArgs": ["server/node_modules/tsx/dist/cli.mjs", "server/src/main.ts"],
       "port": 4527
     },

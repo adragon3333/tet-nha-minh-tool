@@ -718,7 +718,7 @@ function postedHTML(pid, kb){
       <button class="nut on" id="ddBtn" onclick="ghiDaDang('${pid}','${esc(kb.dang_id)}')">${ic('trophy')} Ghi video đã đăng</button></div></div>`;
 }
 async function apiDaDang(path, body){
-  if (location.protocol === 'file:') throw new Error('Mở dashboard qua http://localhost:4527 (node serve.js) để ghi');
+  if (location.protocol === 'file:') throw new Error('Mở dashboard qua http://localhost:4527 (npm start) để ghi');
   const r = await fetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || j.error) throw new Error(j.error || 'HTTP ' + r.status);

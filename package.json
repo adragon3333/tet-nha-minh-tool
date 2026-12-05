@@ -1,0 +1,19 @@
+{
+  "name": "tet-nha-minh-tool",
+  "private": true,
+  "description": "Lệnh hằng ngày của tool Tết Nhà Mình (chạy ở thư mục gốc). Lần đầu: npm install (tự cài server/ và web/).",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix web install",
+    "start": "node server/node_modules/tsx/dist/cli.mjs server/src/main.ts",
+    "dev": "node server/node_modules/tsx/dist/cli.mjs watch server/src/main.ts",
+    "web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build && npm --prefix server run build",
+    "scrape": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/scrape.ts",
+    "prep": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/prep.ts",
+    "theo-doi": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/theo-doi.ts",
+    "merge": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/merge-variants.ts",
+    "kiem-tra": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/kiem-tra-kich-ban.ts",
+    "dashboard-cu": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/build-dashboard.ts",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix web run typecheck"
+  }
+}

@@ -97,7 +97,7 @@ Ví dụ:
 
 Tự chấm trước khi lưu: **đọc to cả lời**. Nghe như người thật nói chuyện, không vấp, có ít nhất 1 câu làm người xem thấy nhà mình trong đó → mới đạt.
 
-Sau khi ghi file, chạy **`node kiem-tra-kich-ban.js <ngày>`** (merge-variants cũng tự chạy). Hết lỗi mới báo người dùng.
+Sau khi ghi file, chạy **`npm run kiem-tra -- <ngày>`** (merge-variants cũng tự chạy). Hết lỗi mới báo người dùng.
 Lệnh này kiểm tra: đủ Mở bài / Thân bài / Kết bài, lời không vượt ~4 tiếng/giây, kết bài có lời chúc, không có câu quảng cáo cấm, mở bài không trùng nhau, sản phẩm có `nghien_cuu`, mỗi sản phẩm đủ 6 dạng D1–D6.
 
 ## 4. Prompt video AI + voice → `data/prompt/<ngày>-a.js`, `-b.js`…
@@ -119,13 +119,12 @@ Voice (ElevenLabs v3):
 - Lời voice tự ghép từ cột `loi` của các cảnh; ghi chú `(cười)` trong lời → tự đổi thành `[cười]`.
 - ~4 tiếng/giây → lời mỗi cảnh phải vừa thời lượng cảnh.
 
-## 5. Ghép + dựng
+## 5. Ghép
 ```
-node merge-variants.js <ngày>
-node build.js
+npm run merge -- <ngày>
 ```
 - Merge kiểm tra id video / sản phẩm và số prompt = số cảnh. Có cảnh báo → sửa rồi chạy lại.
-- Mở dashboard (`node serve.js` → http://localhost:4527), bấm 1 video thắng → tab "Xào lại" kiểm tra prompt + voice hiển thị đúng.
+- Mở dashboard (`npm start` → http://localhost:4527, app React đọc thẳng data, không cần build), bấm 1 video thắng → tab "Xào lại" kiểm tra prompt + voice hiển thị đúng.
 
 ## 6. Báo người dùng (ngắn, gạch đầu dòng)
 - Số video đã xào, số bản, số prompt.

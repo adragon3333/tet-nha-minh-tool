@@ -19,10 +19,10 @@
   **nghiên cứu sản phẩm trước** → lời thoại **Mở bài (chào + hook) → Thân bài → Kết bài (giỏ hàng + lời chúc)**, mềm mại, như kể cho người nhà →
   **"thiên biến vạn hoá"**: giữ khung, nhưng mỗi sản phẩm / mỗi bản đổi kiểu mở bài, lời chào, người nói, khoảnh khắc Tết, câu chúc.
   **Mỗi sản phẩm 6 kịch bản = 6 dạng video cố định D1–D6** (`config.json → dang_kich_ban`): người dùng đăng cả 6 để xem dạng nào win, rồi bám dạng đó làm tiếp.
-  Chi tiết: skill `/xao-content` mục 3a–3c; kiểm tra bằng `node kiem-tra-kich-ban.js <ngày>`.
-- **Theo dõi dạng nào win**: người dùng đăng xong dán link vào ô "Ghi video đã đăng" dưới kịch bản (tab Kịch bản) → `data/kenh-minh.json` (kho riêng, không trộn vào video thị trường) → bảng "Dạng video nào đang win" chấm THẮNG/THUA theo cùng luật 48h. Dạng nào win thì bám dạng đó làm tiếp. `node theo-doi.js [--bang]`.
-- **Xưởng video** (tab Xưởng trong dashboard, `xuong.js` + `/api/xuong`): sản phẩm win → Start → 6 video D1–D6, mỗi video 2 shot × 10s (prompt tự tách từ cảnh kịch bản) → tự ghép 20s bằng ffmpeg vào `dashboard/vid/` (data, không commit). Tạo shot qua cầu nối DM AI Studio của người dùng (`xuong-muse.js`, cổng 4528) hoặc tải file shot lên tay.
-- Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về `serve.js`.
+  Chi tiết: skill `/xao-content` mục 3a–3c; kiểm tra bằng `npm run kiem-tra -- <ngày>`.
+- **Theo dõi dạng nào win**: người dùng đăng xong dán link vào ô "Ghi video đã đăng" dưới kịch bản (tab Kịch bản) → `data/kenh-minh.json` (kho riêng, không trộn vào video thị trường) → bảng "Dạng video nào đang win" chấm THẮNG/THUA theo cùng luật 48h. Dạng nào win thì bám dạng đó làm tiếp. `npm run theo-doi [-- --bang]`.
+- **Xưởng video** (tab Xưởng, `server/src/xuong.ts` + `/api/xuong`, giao diện `web/src/pages/Xuong.tsx`): sản phẩm win → Start → 6 video D1–D6, mỗi video 2 shot × 10s (prompt tự tách từ cảnh kịch bản) → tự ghép 20s bằng ffmpeg vào `dashboard/vid/` (data, không commit). Tạo shot qua cầu nối DM AI Studio của người dùng (`server/src/muse.ts`, cổng 4528) hoặc tải file shot lên tay.
+- Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về máy chủ (`/api/ingest`, cổng 4527).
 
 ## Git
 - Repo: https://github.com/adragon3333/tet-nha-minh-tool (công khai).
@@ -30,16 +30,16 @@
   **Từ nay commit chỉ code, không kèm data** (sắp chuyển lên VPS). Khi làm việc đó: thêm data vào `.gitignore`, hỏi trước khi gỡ data đã có trên repo.
 
 ## Cách chạy
-- `node serve.js` → http://localhost:4527 (preview `tet-dashboard` trong `.claude/launch.json`). Không cần npm install.
+- Toàn bộ code là **TypeScript** (người dùng chốt 05/12/2026, nhánh `react`): máy chủ Fastify 5 ở `server/`, app React 19 + Vite ở `web/`. Không còn file JS chạy bằng `node xxx.js` (trừ `collect-snippet.js` là đoạn chạy trong trình duyệt và `extension/`).
+- Lệnh chạy ở thư mục gốc (xem `package.json`); lần đầu: `npm install` (tự cài `server/` + `web/`).
+  - `npm start` → http://localhost:4527 (preview `tet-dashboard` trong `.claude/launch.json`): app React (`web/dist`) + API + cầu nối DM AI Studio 4528. Extension gửi về đây.
+  - Hằng ngày: `npm run scrape [-- --thang]`, `npm run prep`, `npm run theo-doi [-- --bang]`, `npm run kiem-tra -- <ngày>`, `npm run merge -- <ngày>` (script ở `server/src/scripts/`).
+  - App đọc thẳng data qua `GET /api/data` → **không cần build sau khi ghi data**. Chỉ build lại (`npm run build`) khi sửa code giao diện.
+  - Sửa giao diện: `npm run dev` (máy chủ tự khởi động lại) + `npm run web` → http://localhost:5173 (tự chuyển `/api` `/img` `/vid` sang 4527).
+  - Kiểm tra kiểu: `npm run typecheck`. Biến môi trường `TNM_ROOT` = chạy trên bản sao thư mục (thử nghiệm, VPS); `PORT` = đổi cổng.
+- Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn trang giống bản cũ.
+- Dashboard tĩnh cũ (`dashboard/template.html` → `index.html`) chỉ còn để dự phòng: `npm run dashboard-cu`; máy chủ tự dựng lại sau khi ghi video đã đăng.
 - Quy trình hằng ngày: `QUY-TRINH-SANG.md`. Tác vụ 6h sáng: `docs/tac-vu-6h-sang.md`.
-- Sau khi sửa `dashboard/template.html` luôn chạy `node build.js`.
-- **Đang chuyển dashboard sang React 19 + TypeScript + Vite** (thư mục `web/`, nhánh `react`; người dùng chốt 05/12/2026).
-  Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn giống bản cũ. Đã chuyển đủ 6 trang + hộp chi tiết video (Xưởng: động cơ hàng chờ ở `web/src/lib/xuong.ts`, chạy ngầm cho cả app).
-- **Máy chủ mới: `server/` (TypeScript + Fastify 5)** — thay `serve.js` + `xuong-muse.js`, cùng API, cùng cổng (4527 + cầu nối 4528) → extension không phải sửa.
-  Chạy: `cd server; npm install; npm run dev` → http://localhost:4527 (phục vụ app React đã build ở `web/dist`, nên `cd web; npm run build` trước).
-  Khi sửa giao diện: thêm `cd web; npm run dev` → http://localhost:5173 (tự chuyển `/api` `/img` `/vid` sang 4527). VPS: `npm run build; npm start` trong `server/`.
-  Script dòng lệnh (`prep.js`, `scrape.js`, `build.js`, `theo-doi.js`, …) và `serve.js` cũ vẫn là JS, dùng `lib.js`/`tiktok.js` gốc — sửa logic chung thì sửa cả `server/src/` cho khớp (bước sau: chuyển nốt sang TS).
-
 ## Giới hạn an toàn
 - Gặp CAPTCHA / trang xác minh TikTok: **không giải**, bỏ qua nguồn đó.
 - Không đăng nhập hộ, không mua hàng, không đăng video, không nhắn tin / bình luận thay người dùng.

@@ -13,12 +13,12 @@
 //   POST /api/xuong/them    { product_id, day }  ·  POST /api/xuong/bo { product_id }
 //   POST /api/xuong/shot    { product_id, dang_id, shot, patch }
 //   POST /api/xuong/clip?pid=&d=&s=   body = file video của shot → đủ 2 shot thì tự ghép (ffmpeg)
-import { execFile } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import fastifyStatic from '@fastify/static';
 import Fastify, { type FastifyError } from 'fastify';
 import { DATA, IMG, ROOT, VID, cfg, norm, readJSON, tagVideos, today, writeJSON, type VideoRec } from './lib.js';
+import { buildDashboard } from './dashboard-cu.js';
 import { buildPayload } from './payload.js';
 import * as theoDoi from './theo-doi.js';
 import { fetchTranscript, itemToVideo, mergeVideo } from './tiktok.js';
@@ -37,7 +37,7 @@ let chain: Promise<unknown> = Promise.resolve();
 const serial = <T>(fn: () => T | Promise<T>): Promise<T> => { const p = chain.then(fn, fn); chain = p.catch(() => {}); return p; };
 
 // Dựng lại dashboard cũ (dashboard/index.html) sau khi ghi video đã đăng — giữ bản cũ còn dùng được
-const rebuild = () => new Promise<void>(r => execFile(process.execPath, [path.join(ROOT, 'build.js')], { cwd: ROOT }, e => { if (e) log('error', 'build: ' + e.message); r(); }));
+const rebuild = async () => { try { buildDashboard(); } catch (e) { log('error', 'build: ' + (e as Error).message); } };
 
 const TET = ['tết', 'tet', 'lì xì', 'li xi', 'lixi', 'xuân', 'đinh mùi', 'năm mới', '2027', 'giỏ quà', 'hộp quà', 'quà biếu', 'mứt', 'câu đối', 'đào', 'mai', 'áo dài', 'đèn lồng', 'sắm'];
 const isTet = (t: string) => { const s = norm(t); return TET.some(k => s.includes(k)); };

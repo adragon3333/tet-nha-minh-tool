@@ -3,7 +3,7 @@
 1. Mở Chrome (đang đăng nhập TikTok) → gõ `chrome://extensions` → bật **Chế độ dành cho nhà phát triển** (góc phải trên).
 2. Bấm **Tải tiện ích đã giải nén** (Load unpacked) → chọn thư mục `tet-nha-minh-tool/extension`.
 3. Ghim biểu tượng extension lên thanh công cụ, bấm vào để xem trạng thái.
-4. Đảm bảo dashboard đang chạy: trong thư mục `tet-nha-minh-tool` chạy `node serve.js` (hoặc để Claude mở cấu hình `tet-dashboard`).
+4. Đảm bảo dashboard đang chạy: trong thư mục `tet-nha-minh-tool` chạy `npm start` (hoặc để Claude mở cấu hình `tet-dashboard`).
    Popup báo "● Đã kết nối" là xong.
 
 ## Extension làm gì

@@ -1,6 +1,6 @@
 // Theo dõi video kênh Tết Nhà Mình đã đăng theo kịch bản → dạng video (D1–D6) nào win.
 // Kho riêng: data/kenh-minh.json (không trộn với video thị trường trong videos.json).
-// (Lệnh dòng lệnh `node theo-doi.js [--bang]` vẫn ở bản JS gốc.)
+// Dòng lệnh: npm run theo-doi [-- --bang]  (scripts/theo-doi.ts)
 import path from 'node:path';
 import { DATA, HttpError, cfg, median, readJSON, tagVideos, writeJSON, type Config, type VideoRec } from './lib.js';
 import { UA, itemToVideo, mergeVideo, type ScannedVideo } from './tiktok.js';
@@ -30,7 +30,7 @@ export async function resolve(link: unknown) {
   return { id, url: `https://www.tiktok.com${u.pathname.split('?')[0]}` };
 }
 
-async function fetchItem(url: string): Promise<ScannedVideo> {
+export async function fetchItem(url: string): Promise<ScannedVideo> {
   const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'vi-VN,vi;q=0.9' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const m = (await r.text()).match(/<script id="__UNIVERSAL_DATA_FOR_REHYDRATION__"[^>]*>([\s\S]*?)<\/script>/);
@@ -93,4 +93,30 @@ export function summary(config = cfg()) {
   });
   const videos = vids.map(({ snapshots, ...v }) => ({ ...v, growth: (snapshots || []).map(s => [s.at, s.views]) }));
   return { bang, videos };
+}
+
+// Quét lại số liệu video đã đăng dưới 7 ngày (bỏ qua video vừa quét trong 3 giờ)
+export async function refresh() {
+  const db = load();
+  const week = Date.now() / 1000 - 7 * 86400, fresh = Date.now() - 3 * 3600e3;
+  const ids = Object.keys(db).filter(id => db[id].createTime > week && !(((db[id].snapshots || []).slice(-1)[0]?.at ?? 0) > fresh));
+  console.log(`Quét lại ${ids.length}/${Object.keys(db).length} video kênh mình...`);
+  let ok = 0;
+  for (const id of ids) {
+    try {
+      const v = await fetchItem(db[id].url);
+      const meta = { kb: db[id].kb, addedAt: db[id].addedAt, url: db[id].url };
+      await mergeVideo(db, v, 'kenh-minh', cfg());
+      Object.assign(db[id], meta); ok++;
+    } catch (e) { console.log(`  ${id}: ${(e as Error).message}`); }
+    await new Promise(r => setTimeout(r, 1200));
+  }
+  save(db);
+  console.log(`Xong: ${ok} cập nhật.`);
+}
+
+export function printTable() {
+  const { bang } = summary();
+  console.log('Dạng                              Đăng Thắng Nổ Chờ Thua  Tỉ lệ  View TV');
+  for (const r of bang) console.log(`${(r.id + ' ' + r.ten).padEnd(34)}${String(r.dang).padStart(4)}${String(r.thang).padStart(6)}${String(r.no).padStart(3)}${String(r.cho).padStart(4)}${String(r.thua).padStart(5)}  ${(r.tile == null ? '—' : r.tile + '%').padStart(5)}  ${r.viewTV}`);
 }

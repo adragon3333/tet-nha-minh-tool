@@ -3,8 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-/** Thư mục gốc của tool (chứa config.json, data/, dashboard/, web/) */
-export const ROOT = path.resolve(import.meta.dirname, '..', '..');
+/** Thư mục gốc của tool (chứa config.json, data/, dashboard/, web/). TNM_ROOT: chạy trên bản sao (thử nghiệm / VPS) */
+export const ROOT = process.env.TNM_ROOT ? path.resolve(process.env.TNM_ROOT) : path.resolve(import.meta.dirname, '..', '..');
 export const DATA = path.join(ROOT, 'data');
 export const DASH = path.join(ROOT, 'dashboard');
 export const IMG = path.join(DASH, 'img');

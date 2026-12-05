@@ -1,7 +1,7 @@
 # Quy trình chạy mỗi sáng — Tết Nhà Mình
 
-Tác vụ hẹn giờ (Claude) làm lần lượt các bước dưới đây. Mọi lệnh chạy trong thư mục `tet-nha-minh-tool`.
-Máy chủ `node serve.js` (cấu hình `tet-dashboard`, cổng 4527) phải đang chạy để extension Chrome gửi dữ liệu về.
+Tác vụ hẹn giờ (Claude) làm lần lượt các bước dưới đây. Mọi lệnh chạy trong thư mục `tet-nha-minh-tool` (lần đầu trên máy mới: `npm install`).
+Máy chủ `npm start` (cấu hình `tet-dashboard`, cổng 4527) phải đang chạy để extension Chrome gửi dữ liệu về.
 
 ## 0. Dữ liệu từ extension Chrome (chạy ngầm, không cần làm gì)
 Extension `extension/` trong Chrome đã đăng nhập TikTok của người dùng tự gửi về `/api/ingest`:
@@ -19,16 +19,16 @@ Cuối cùng chạy **ĐOẠN 2**, ghi vào `data/inbox/<YYYY-MM-DD>.txt`. Gặp
 
 ## 2. Cập nhật số liệu + lời thoại
 ```
-node scrape.js
-node scrape.js --thang
-node theo-doi.js
+npm run scrape
+npm run scrape -- --thang
+npm run theo-doi
 ```
-`theo-doi.js`: quét lại video **kênh mình** đã đăng theo kịch bản (`data/kenh-minh.json`) → bảng dạng D1–D6 nào win. TikTok hay trả trang chống bot cho máy chủ → **không lách**; extension Chrome tự cập nhật view khi quét kênh của bạn. Báo cáo sáng ghi kèm `node theo-doi.js --bang` (dạng nào đang win).
+`npm run theo-doi`: quét lại video **kênh mình** đã đăng theo kịch bản (`data/kenh-minh.json`) → bảng dạng D1–D6 nào win. TikTok hay trả trang chống bot cho máy chủ → **không lách**; extension Chrome tự cập nhật view khi quét kênh của bạn. Báo cáo sáng ghi kèm `npm run theo-doi -- --bang` (dạng nào đang win).
 Quét lại video dưới 7 ngày tuổi (để CHỜ 48H thành THẮNG/THUA; bỏ qua video extension vừa cập nhật trong 3 giờ), rồi lấy lời thoại cho video THẮNG / ĐANG NỔ còn thiếu.
 
 ## 3. Chấm điểm sản phẩm
 ```
-node prep.js
+npm run prep
 ```
 Tạo `data/brief/<ngày>.json`: top sản phẩm kèm video bằng chứng, `video_thang_day_du` (mọi video thắng: caption, lời thoại, ảnh bìa, giỏ hàng).
 
@@ -62,7 +62,7 @@ Chọn **8–12 sản phẩm** đáng làm nhất (có video thắng → nhiều
 `KICH_BAN` = `{dang_id, ten, goc_nhin, dang, thoi_luong, hook, canh:[{phan,giay,hinh,loi,chu}], caption, hashtag[], cta, prompt_ai, giong_doc, san_pham_id}`.
 `san_pham[].nghien_cuu` = `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac, hinh_dang_en, mau_win_en}`.
 
-Ghi xong chạy `node kiem-tra-kich-ban.js <ngày>` và sửa đến khi hết lỗi.
+Ghi xong chạy `npm run kiem-tra -- <ngày>` và sửa đến khi hết lỗi.
 
 ## 5. Xào 5–10 content cho mỗi video thắng (Claude) → `data/bien-the/<ngày>.js`
 Cho **10 video thắng mới nhiều view nhất** (hoặc tất cả nếu ít hơn): mỗi video **6 bản** (5–10), xuất `module.exports = { "<video_id>": [KICH_BAN × 6] }` (xem mẫu `data/bien-the/2026-12-04.js`, có hàm `K(...)` viết gọn).
@@ -82,12 +82,9 @@ Phần phong cách "quay thật bằng điện thoại" + danh sách cần trán
 
 Rồi chạy:
 ```
-node merge-variants.js <ngày>
+npm run merge -- <ngày>
 ```
 (kiểm tra id video / sản phẩm, số prompt khớp số cảnh, gộp vào `video_thang[].bien_the`; lời voice tự ghép từ cột lời thoại; cuối cùng tự chạy kiểm tra kịch bản — còn lỗi thì sửa rồi chạy lại).
 
 ## 6. Dựng dashboard & báo
-```
-node build.js
-```
-Mở `http://localhost:4527`, rồi tóm tắt: số video mới (extension + quét), top 3 sản phẩm, số video thắng mới, số bản xào lại, cảnh báo CAPTCHA nếu có.
+Mở `http://localhost:4527` (app React đọc thẳng data qua `/api/data`, **không cần build**; nếu máy chủ chưa chạy: `npm start`), rồi tóm tắt: số video mới (extension + quét), top 3 sản phẩm, số video thắng mới, số bản xào lại, cảnh báo CAPTCHA nếu có.

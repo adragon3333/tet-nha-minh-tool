@@ -34,6 +34,6 @@ task = engine.video_engine.add_prompt_task(
 
 Body chỉ chứa đường dẫn (vài trăm byte) nên giới hạn 64KB hiện tại vẫn đủ.
 
-Sau khi sửa: khởi động lại DM AI Studio và cầu nối (`node xuong-muse.js` hoặc `node serve.js`), bật nút **Ảnh sản phẩm → video** trong tab Xưởng.
+Sau khi sửa: khởi động lại DM AI Studio và cầu nối (`npm start` ở thư mục tool), bật nút **Ảnh sản phẩm → video** trong tab Xưởng.
 
 Lưu ý: nếu DM AI Studio chưa sửa mà vẫn bật nút, API bỏ qua ảnh → video vẫn chỉ theo chữ (không báo lỗi). Kiểm tra trong hàng đợi DM AI Studio xem tác vụ có đính kèm ảnh không.

@@ -37,7 +37,7 @@ async function flush() {
     const r = await api('/api/ingest', { page, items });
     await bump('sent', r.added || 0);
     await set({ last: { at: Date.now(), ...r, ok: true } });
-  } catch (e) { await set({ last: { at: Date.now(), ok: false, error: 'Không kết nối được dashboard (đã chạy node serve.js chưa?)' } }); }
+  } catch (e) { await set({ last: { at: Date.now(), ok: false, error: 'Không kết nối được dashboard (đã chạy npm start chưa?)' } }); }
 }
 
 let autoTab = null, autoResolve = null;
