@@ -115,13 +115,32 @@ export interface Payload {
   builtAt: number;
   kenh: { ten?: string; ngay_tet: string };
   lines: Line[];
-  promptCfg: { phong_cach?: string; tranh?: string; cong_cu?: string; voice?: string };
+  promptCfg: { phong_cach?: string; phong_cach_anh?: string; tranh?: string; cong_cu?: string; voice?: string };
   dangCfg: { ds?: { id: string; ten: string }[] };
   kenhMinh: { bang: DangRow[]; videos: OwnVideo[] };
   videos: Video[];
   products: Product[];
   analyses: Record<string, Analysis | null>;
   lamLai: Record<string, LamLai>;
+  /** yêu cầu "tạo prompt giống video mẫu" (Claude xử lý theo lượt) */
+  yeuCau: YeuCau[];
+  /** kết quả: key = `${product_id}__${video_id}` */
+  promptSp: Record<string, PromptSp>;
+}
+
+export interface YeuCau { id: string; product_id: string; video_id: string; ghi_chu?: string; at: number }
+export interface PromptShot {
+  giay: string; ten: string; mau?: number[];
+  khung_dau: string; chuyen_dong: string; khung_cuoi?: string;
+  ref: boolean; loi?: string; chu?: string; ghi_chu?: string;
+}
+export interface PromptSp {
+  product_id: string; video_id: string; yeu_cau_id?: string; ngay: string;
+  tom_tat: string; boi_canh: string; luu_y?: string[];
+  san_pham: { ten: string; hinh_dang_en: string; anh?: string[] };
+  shots: PromptShot[];
+  voice: { giong: string; settings?: string; kich_ban: string };
+  capcut?: string[];
 }
 
 export interface ExtStatus { lastIngest?: number; today?: number; captchaAt?: number }

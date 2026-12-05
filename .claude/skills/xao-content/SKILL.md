@@ -130,3 +130,27 @@ npm run merge -- <ngày>
 - Số video đã xào, số bản, số prompt.
 - Cảnh báo nếu có (thiếu khung hình, thiếu sản phẩm).
 - **Không commit data** (`data/`, `dashboard/img/`, `dashboard/index.html`) — chỉ commit code.
+
+## 7. Prompt "giống video mẫu" theo yêu cầu → `data/prompt-sp/<product_id>__<video_id>.json`
+Người dùng vào **Sản phẩm → Chi tiết** (`/san-pham/<id>`), chọn 1 video mẫu, bấm "Gửi yêu cầu" → `data/yeu-cau-prompt.json`.
+Claude xử lý theo lượt (tác vụ 6h sáng, hoặc khi người dùng nhắn "xử lý yêu cầu prompt"):
+1. `npm run yeu-cau` → liệt kê yêu cầu đang chờ + mọi đầu vào (ảnh sản phẩm, nghiên cứu, khung hình 2 ảnh/giây, lời thoại, ghi chú, đường dẫn file kết quả).
+2. **Xem từng khung hình** (`dashboard/img/f/<video_id>/<n>.jpg`) → lập bảng shot: mỗi lần đổi cảnh / đổi hành động = 1 shot ≤ 10s. Ghi: cỡ cảnh, góc máy, tay đặt đâu, cầm thế nào, động tác từng giây, tốc độ, bối cảnh, ánh sáng, đạo cụ.
+   Chưa có khung hình (< 16) → vẫn viết theo ảnh bìa + lời thoại, ghi rõ trong `luu_y` và nhắc người dùng mở video trong Chrome để extension chụp.
+3. **Xem ảnh sản phẩm thật** (`dashboard/img/p/<pid>.jpg`) → `san_pham.hinh_dang_en`: hình dáng, tỉ lệ, chất liệu, màu, hoa văn, chữ in (tiếng Anh, chính xác, không tô vẽ).
+4. Mỗi shot viết **2 bước** (tiếng Anh):
+   - `khung_dau` = prompt **ảnh tĩnh** khung đầu: cỡ cảnh + góc, vị trí tay + sản phẩm (gọi là "the product from the attached photo"), bối cảnh, ánh sáng — **giống khung hình mẫu** nhưng đúng sản phẩm mình. `ref: true` nếu có sản phẩm.
+   - `chuyen_dong` = prompt **ảnh → video**: chỉ tả chuyển động, theo giây ("0–2s: … 2–5s: …"), tốc độ, chuyển động máy; một hành động đơn giản/giai đoạn.
+   - `khung_cuoi` (tuỳ chọn): trạng thái cuối shot.
+   - `mau`: số thứ tự khung hình mẫu tương ứng (để người dùng so). `loi` / `chu`: lời voice / chữ CapCut của shot.
+   - Không lặp phong cách / danh sách tránh — dashboard tự ghép `phong_cach_anh` / `phong_cach` + `tranh`.
+5. Ghi file JSON:
+```json
+{ "product_id": "...", "video_id": "...", "yeu_cau_id": "yc...", "ngay": "2026-12-05",
+  "tom_tat": "vì sao video mẫu ăn + cách mình làm giống (tiếng Việt)",
+  "boi_canh": "bối cảnh/ánh sáng/đạo cụ giữ theo mẫu (tiếng Việt)", "luu_y": ["..."],
+  "san_pham": { "ten": "...", "hinh_dang_en": "...", "anh": ["img/p/<pid>.jpg"] },
+  "shots": [ { "giay": "0–6s", "ten": "...", "mau": [0,1,2], "khung_dau": "...", "chuyen_dong": "...", "khung_cuoi": "...", "ref": true, "loi": "...", "chu": "...", "ghi_chu": "..." } ],
+  "voice": { "giong": "...", "settings": "...", "kich_ban": "..." }, "capcut": ["..."] }
+```
+6. Chạy lại `npm run yeu-cau` → hết lỗi, yêu cầu biến khỏi danh sách chờ. Trang chi tiết tự hiện kết quả.

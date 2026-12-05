@@ -27,6 +27,22 @@ export function useXoaDaDang() {
   });
 }
 
+/** Gửi yêu cầu Claude viết prompt giống video mẫu cho sản phẩm (xử lý theo lượt) */
+export function useYeuCau() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (b: { product_id: string; video_id: string; ghi_chu?: string }) => postJSON<{ id: string }>('/api/yeu-cau', b),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['data'] }),
+  });
+}
+export function useHuyYeuCau() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => postJSON('/api/yeu-cau/huy', { id }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['data'] }),
+  });
+}
+
 /** Đưa sản phẩm win vào Xưởng video */
 export function useXgThem() {
   const qc = useQueryClient();

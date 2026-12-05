@@ -12,6 +12,15 @@ export function fullPrompt(pc: PC, p: string, ref?: boolean) {
     p + (pc.phong_cach ? `\n\nStyle: ${pc.phong_cach}` : '') + (pc.tranh ? `\nAvoid: ${pc.tranh}` : '');
 }
 
+// ---- prompt "giống video mẫu": bước 1 tạo ẢNH khung đầu, bước 2 cho ảnh đó chuyển động ----
+export const anhPrompt = (pc: PC, s: { khung_dau: string; ref: boolean }) =>
+  (s.ref ? 'Use the attached real product photo as the exact reference for the product.\n\n' : '') +
+  s.khung_dau + (pc.phong_cach_anh ? `\n\nStyle: ${pc.phong_cach_anh}` : '') + (pc.tranh ? `\nAvoid: ${pc.tranh}` : '');
+export const dongPrompt = (pc: PC, s: { chuyen_dong: string; khung_cuoi?: string }) =>
+  'Image-to-video: the attached image is the first frame. Keep everything in it unchanged — the product\'s exact shape, colors and printing, the hands, background and light. Animate only this:\n' +
+  s.chuyen_dong + (s.khung_cuoi ? `\nEnd frame: ${s.khung_cuoi}` : '') +
+  (pc.phong_cach ? `\n\nStyle: ${pc.phong_cach}` : '') + (pc.tranh ? `\nAvoid: ${pc.tranh}` : '');
+
 export const shotLabel = (i: number, j: number, n: number) => `${i + 1}${n > 1 ? String.fromCharCode(65 + j) : ''}`;
 
 export function allPrompts(pc: PC, kb: Script) {

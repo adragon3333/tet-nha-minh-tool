@@ -47,7 +47,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     if (msg.type === 'hello') {
       const s = await settings();
       const isAuto = sender.tab && sender.tab.id === autoTab;
-      return reply({ auto: isAuto, scrolls: isAuto && !/\/video\//.test(sender.tab.url || '') ? s.scrolls : 0, need: (await needList()).map(x => x.id) });
+      return reply({ auto: isAuto, scrolls: isAuto && !/\/video\//.test(sender.tab.url || '') ? s.scrolls : 0, need: (await needList()).map(x => ({ id: x.id, duration: x.duration })) });
     }
     if (msg.type === 'items') {
       const fresh = msg.items.filter(it => !(recent.get(it.id) > Date.now() - 15 * 60000));

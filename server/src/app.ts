@@ -23,6 +23,7 @@ import { buildPayload } from './payload.js';
 import * as theoDoi from './theo-doi.js';
 import { fetchTranscript, itemToVideo, mergeVideo } from './tiktok.js';
 import * as xuong from './xuong.js';
+import * as yeuCau from './yeu-cau.js';
 
 const DBF = path.join(DATA, 'videos.json');
 const STF = path.join(DATA, 'extension-status.json');
@@ -89,19 +90,27 @@ async function ingest(body: IngestBody) {
   return { added, updated, skipped, source: src };
 }
 
+// Khung hình dày (2 ảnh/giây) để dựng lại phân cảnh. Bản cũ chỉ có 8 khung → chụp lại.
+const DU_KHUNG = 16;
+// Video đang "Làm lại y trang" (data/lam-lai/<id>.json) đứng đầu danh sách, rồi tới video THẮNG / ĐANG NỔ nhiều view
 function needFrames() {
+  const lDir = path.join(DATA, 'lam-lai');
+  const lamLai = new Set(fs.existsSync(lDir) ? fs.readdirSync(lDir).filter(f => f.endsWith('.json')).map(f => f.replace('.json', '')) : []);
+  for (const y of yeuCau.dangCho()) lamLai.add(y.video_id);   // video mẫu người dùng vừa chọn để tạo prompt
   const vs = tagVideos(Object.values(readJSON<Record<string, VideoRec>>(DBF, {})), cfg());
-  return vs.filter(v => (v.tag === 'THẮNG' || v.tag === 'ĐANG NỔ') && !v.frames && !v.isPhoto)
-    .sort((a, b) => b.views - a.views).slice(0, 40).map(v => ({ id: v.id, url: v.url, duration: v.duration }));
+  return vs.filter(v => (lamLai.has(v.id) || v.tag === 'THẮNG' || v.tag === 'ĐANG NỔ') && (v.frames || 0) < DU_KHUNG && !v.isPhoto)
+    .sort((a, b) => Number(lamLai.has(b.id)) - Number(lamLai.has(a.id)) || b.views - a.views)
+    .slice(0, 40).map(v => ({ id: v.id, url: v.url, duration: v.duration }));
 }
 
 function saveFrames(body: { id?: string; times?: number[]; frames?: string[] }) {
   const id = String(body.id || '');
   if (!/^\d{10,25}$/.test(id) || !Array.isArray(body.frames) || !body.frames.length) throw new Error('dữ liệu khung hình không hợp lệ');
   const dir = path.join(IMG, 'f', id);
+  fs.rmSync(dir, { recursive: true, force: true });   // bộ khung mới thay hẳn bộ cũ (không lẫn ảnh thừa)
   fs.mkdirSync(dir, { recursive: true });
   let n = 0;
-  for (const f of body.frames.slice(0, 16)) {
+  for (const f of body.frames.slice(0, 80)) {
     const m = String(f).match(/^data:image\/jpeg;base64,(.+)$/);
     if (!m) continue;
     fs.writeFileSync(path.join(dir, n + '.jpg'), Buffer.from(m[1], 'base64'));
@@ -168,6 +177,14 @@ export async function buildApp() {
     await rebuild();
     return r;
   });
+
+  // ---------- yêu cầu tạo prompt giống video mẫu (Claude xử lý theo lượt) ----------
+  app.post<{ Body: { product_id?: string; video_id?: string; ghi_chu?: string } }>('/api/yeu-cau', { bodyLimit: 1e4 }, async req => {
+    const y = await serial(() => yeuCau.them(req.body || {}));
+    log('yeu-cau', `${y.id} ${y.product_id} ← ${y.video_id}`);
+    return y;
+  });
+  app.post<{ Body: { id?: string } }>('/api/yeu-cau/huy', { bodyLimit: 1e4 }, async req => serial(() => yeuCau.huy(req.body || {})));
 
   // ---------- Xưởng ----------
   app.post<{ Body: Parameters<typeof xuong.them>[0] }>('/api/xuong/them', { bodyLimit: 1e4 }, async req => xuong.them(req.body || {}));

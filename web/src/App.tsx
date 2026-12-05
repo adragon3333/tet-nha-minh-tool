@@ -10,6 +10,7 @@ import { DangChuyen } from './pages/DangChuyen';
 import { KichBan } from './pages/KichBan';
 import { LichDang } from './pages/LichDang';
 import { SanPham } from './pages/SanPham';
+import { SanPhamCT } from './pages/SanPhamCT';
 import { Xuong } from './pages/Xuong';
 import { useToast } from './lib/toast';
 import { xgBind, xgStartEngine } from './lib/xuong';
@@ -32,6 +33,7 @@ export function App() {
         <Route element={<Layout />}>
           <Route index element={<ChienTruong />} />
           <Route path="san-pham" element={<SanPham />} />
+        <Route path="san-pham/:id" element={<SanPhamCT />} />
           <Route path="kich-ban/*" element={<KichBan />} />
           <Route path="chien-tich" element={<ChienTich />} />
           <Route path="lich-dang" element={<LichDang />} />

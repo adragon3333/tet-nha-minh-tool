@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, cfg, readJSON, tagVideos, type VideoRec } from './lib.js';
 import * as theoDoi from './theo-doi.js';
+import * as yeuCau from './yeu-cau.js';
 
 const jsonFiles = (dir: string) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort() : []);
 
@@ -26,5 +27,6 @@ export function buildPayload() {
     builtAt: Date.now(), kenh: config.kenh, lines: config.tuyen_noi_dung, rule: config.luat_thang_thua,
     promptCfg: config.prompt_video || {}, dangCfg: config.dang_kich_ban || {}, kenhMinh: theoDoi.summary(config),
     videos, products, analyses, lamLai,
+    yeuCau: yeuCau.load().filter(y => !y.huy), promptSp: yeuCau.ketQua(),
   };
 }

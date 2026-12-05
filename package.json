@@ -13,6 +13,7 @@
     "theo-doi": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/theo-doi.ts",
     "merge": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/merge-variants.ts",
     "kiem-tra": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/kiem-tra-kich-ban.ts",
+    "yeu-cau": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/yeu-cau.ts",
     "dashboard-cu": "node server/node_modules/tsx/dist/cli.mjs server/src/scripts/build-dashboard.ts",
     "typecheck": "npm --prefix server run typecheck && npm --prefix web run typecheck"
   }

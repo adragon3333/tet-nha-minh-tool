@@ -51,14 +51,14 @@ export function SanPham() {
           return (
             <div key={p.id} className={`panel sp-the ${an ? 'goc' : ''}`}>
               <div className="sp-dau">
-                <img src={imgP(p.id)} onError={hideOnError} alt="" />
+                <Link to={`/san-pham/${p.id}${q}`} title="Xem chi tiết · chọn video mẫu để tạo prompt"><img src={imgP(p.id)} onError={hideOnError} alt="" /></Link>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap', alignItems: 'center' }}>
                     {an && <span className="chip vang">#{an.hang} hôm nay</span>}
                     {l && <span className="chip" style={{ color: l.mau }}>#{l.ten}</span>}
                     <span style={{ marginLeft: 'auto' }} className="diem">{diem}<small> ĐIỂM</small></span>
                   </div>
-                  <div className="sp-ten">{an?.ten || p.title}</div>
+                  <Link className="sp-ten" to={`/san-pham/${p.id}${q}`} style={{ display: 'block', color: 'inherit' }}>{an?.ten || p.title}</Link>
                   <div className="thanh-tien"><b style={{ width: `${diem}%` }} /></div>
                   <div className="sp-so">
                     <span><Icon name="eye" /> <b>{fmt(p.views)}</b></span>
@@ -74,6 +74,7 @@ export function SanPham() {
                   <Link className="nut on" to={`/kich-ban/${p.id}${q}`}><Icon name="scroll" /> {an.kich_ban.length} kịch bản</Link>
                   <button className="nut" disabled={xg.isPending} onClick={() => dua(p.id)}><Icon name="film" /> Đưa vào Xưởng</button>
                 </>}
+                <Link className="nut" to={`/san-pham/${p.id}${q}`}><Icon name="spark" /> Chi tiết · tạo prompt</Link>
                 <Link className="nut" to={`/chien-tich?sp=${p.id}${q ? '&' + q.slice(1) : ''}`}><Icon name="film" /> Video mẫu</Link>
                 <a className="nut" href={`https://shop.tiktok.com/vn/pdp/${p.id}`} target="_blank" rel="noreferrer"><Icon name="cart" /> Mở sản phẩm</a>
               </div>

@@ -86,5 +86,11 @@ npm run merge -- <ngày>
 ```
 (kiểm tra id video / sản phẩm, số prompt khớp số cảnh, gộp vào `video_thang[].bien_the`; lời voice tự ghép từ cột lời thoại; cuối cùng tự chạy kiểm tra kịch bản — còn lỗi thì sửa rồi chạy lại).
 
+### 5c. Yêu cầu "prompt giống video mẫu" từ dashboard
+```
+npm run yeu-cau
+```
+Có yêu cầu chờ → viết theo skill `/xao-content` mục 7 → `data/prompt-sp/<product_id>__<video_id>.json`, chạy lại đến khi hết lỗi.
+
 ## 6. Dựng dashboard & báo
 Mở `http://localhost:4527` (app React đọc thẳng data qua `/api/data`, **không cần build**; nếu máy chủ chưa chạy: `npm start`), rồi tóm tắt: số video mới (extension + quét), top 3 sản phẩm, số video thắng mới, số bản xào lại, cảnh báo CAPTCHA nếu có.

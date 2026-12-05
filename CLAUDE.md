@@ -22,6 +22,7 @@
   Chi tiết: skill `/xao-content` mục 3a–3c; kiểm tra bằng `npm run kiem-tra -- <ngày>`.
 - **Theo dõi dạng nào win**: người dùng đăng xong dán link vào ô "Ghi video đã đăng" dưới kịch bản (tab Kịch bản) → `data/kenh-minh.json` (kho riêng, không trộn vào video thị trường) → bảng "Dạng video nào đang win" chấm THẮNG/THUA theo cùng luật 48h. Dạng nào win thì bám dạng đó làm tiếp. `npm run theo-doi [-- --bang]`.
 - **Xưởng video** (tab Xưởng, `server/src/xuong.ts` + `/api/xuong`, giao diện `web/src/pages/Xuong.tsx`): sản phẩm win → Start → 6 video D1–D6, mỗi video 2 shot × 10s (prompt tự tách từ cảnh kịch bản) → tự ghép 20s bằng ffmpeg vào `dashboard/vid/` (data, không commit). Tạo shot qua cầu nối DM AI Studio của người dùng (`server/src/muse.ts`, cổng 4528) hoặc tải file shot lên tay.
+- **Prompt giống video mẫu** (người dùng chốt 05/12/2026): Sản phẩm → Chi tiết (`/san-pham/<id>?video=<id>`) → chọn video mẫu → gửi yêu cầu → Claude viết **theo lượt** (6h sáng hoặc khi được nhắn), không dùng API key. Mỗi shot 2 bước: ảnh khung đầu (kèm ảnh SP thật) → ảnh thành video. `npm run yeu-cau`; skill `/xao-content` mục 7. Khung hình dày 2 ảnh/giây do extension chụp khi người dùng mở video trong Chrome.
 - Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về máy chủ (`/api/ingest`, cổng 4527).
 
 ## Git
