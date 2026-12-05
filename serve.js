@@ -165,7 +165,8 @@ http.createServer(async (req, res) => {
       return json(404, { error: 'not found' });
     } catch (e) { log('error', e.message); return json(500, { error: e.message }); }
   }
-  if (p === '/') p = '/index.html';
+  // Trang của dashboard (/chien-tich, /video/<id>/xao-lai, …) không có đuôi file → trả index.html, trình duyệt tự mở đúng trang
+  if (p === '/' || !path.extname(p)) p = '/index.html';
   const file = path.normalize(path.join(root, p));
   if (!file.startsWith(root)) { res.writeHead(403); return res.end(); }
   if (path.extname(file) === '.mp4') {   // video Xưởng: hỗ trợ tua (Range)

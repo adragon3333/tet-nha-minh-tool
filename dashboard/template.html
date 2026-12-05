@@ -2,6 +2,8 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
+<script>/* mỗi trang 1 đường dẫn (/chien-tich, /video/<id>…): ảnh & api luôn tính từ gốc */ if (location.protocol !== 'file:') document.write('<base href="/">');</script>
+<style>a.tran-the,a.kb-muc{color:inherit;text-decoration:none}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tết Nhà Mình · Trung tâm chỉ huy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -423,6 +425,7 @@ const A = () => D.analyses[day] || null;
 const tagCls = t => ({ 'THẮNG': 'thang', 'THUA': 'thua', 'ĐANG NỔ': 'no' })[t] || 'cho';
 const vById = Object.fromEntries(D.videos.map(v => [v.id, v]));
 const pById = Object.fromEntries(D.products.map(p => [p.id, p]));
+const LL = D.lamLai || {};   // bản "làm lại y trang" video mẫu: data/lam-lai/<id>.json
 const imgV = id => `img/v/${id}.jpg`, imgP = id => `img/p/${id}.jpg`;
 const noImg = "this.style.visibility='hidden'";
 const ddmm = t => { const d = new Date(t * 1000); return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0'); };
@@ -433,18 +436,22 @@ const tagsTxt = kb => (kb.hashtag || []).map(h => '#' + String(h).replace(/^#/, 
 $('#logoIc').innerHTML = ic('gift', 'lon');
 $('#mClose').innerHTML = ic('x');
 const TABS = [['tong', 'map', 'Chiến trường'], ['sp', 'box', 'Sản phẩm'], ['kb', 'scroll', 'Kịch bản'], ['vm', 'trophy', 'Chiến tích'], ['ld', 'cal', 'Lịch đăng'], ['xg', 'film', 'Xưởng']];
-$('#nav').innerHTML = TABS.map(([k, i, t]) => `<a class="tab ${k === 'tong' ? 'on' : ''}" data-t="${k}">${ic(i)}<span>${t}</span></a>`).join('');
-$$('#nav .tab').forEach(b => b.onclick = () => show(b.dataset.t));
+const SLUG = { tong: '', sp: 'san-pham', kb: 'kich-ban', vm: 'chien-tich', ld: 'lich-dang', xg: 'xuong' };
+$('#nav').innerHTML = TABS.map(([k, i, t]) => `<a class="tab ${k === 'tong' ? 'on' : ''}" data-t="${k}" href="${'/' + SLUG[k]}">${ic(i)}<span>${t}</span></a>`).join('');
+let curTab = 'tong', ROUTING = false;
 function show(t){
+  const doi = t !== curTab;
+  curTab = t;
   $$('#nav .tab').forEach(b => b.classList.toggle('on', b.dataset.t === t));
   $$('main > section').forEach(s => s.classList.toggle('an', s.id !== 't-' + t));
-  scrollTo(0, 0);
-  history.replaceState(null, '', t === 'xg' ? '#xuong' : location.pathname);
+  if (doi && !ROUTING) scrollTo(0, 0);
+  if (mId && !ROUTING) closeModal();
+  sync();
 }
 const daysLeft = Math.ceil((new Date(D.kenh.ngay_tet + 'T00:00:00+07:00') - Date.now()) / 864e5);
 $('#countdown').innerHTML = daysLeft > 0 ? `${ic('clock')} CÒN ${daysLeft} NGÀY ĐẾN TẾT` : 'CHÚC MỪNG NĂM MỚI';
 $('#day').innerHTML = days.length ? days.map(d => `<option value="${d}">Phân tích ${d.slice(8)}/${d.slice(5, 7)}</option>`).join('') : '<option>chưa có</option>';
-$('#day').onchange = e => { day = e.target.value; renderAll(); };
+$('#day').onchange = e => { day = e.target.value; renderAll(); sync(); };
 function renderSong(ext){
   const h = (Date.now() - D.builtAt) / 36e5;
   const b = new Date(D.builtAt);
@@ -547,13 +554,13 @@ function renderOverview(){
 // ---------- thẻ video ----------
 function vCard(v){
   const ai = vtAI(v.id), n = variants(ai).length, ln = lineById[v.line];
-  return `<div class="tran-the ${tagCls(v.tag)}" onclick="openVideo('${v.id}')" title="${esc(v.desc)}">
+  return `<a class="tran-the ${tagCls(v.tag)}" href="/video/${v.id}" title="${esc(v.desc)}">
     <div class="tran-anh"><img src="${imgV(v.id)}" loading="lazy" onerror="${noImg}"><span class="dau-moc ${tagCls(v.tag)}">${v.tag}</span>
-      <div class="goc-trai">${n ? `<span class="chip ta">${ic('spark')} ${n} bản xào</span>` : ''}${v.frames ? `<span class="chip xanh">${ic('film')} ${v.frames} khung</span>` : ''}</div>
+      <div class="goc-trai">${LL[v.id] ? `<span class="chip vang">${ic('film')} Làm lại y trang</span>` : ''}${n ? `<span class="chip ta">${ic('spark')} ${n} bản xào</span>` : ''}${v.frames ? `<span class="chip xanh">${ic('film')} ${v.frames} khung</span>` : ''}</div>
       <div class="goc-duoi">${(v.products || []).length ? `<span class="chip vang">${ic('cart')} ${v.products.length} sp</span>` : ''}${v.transcript ? `<span class="chip">${ic('mic')} lời</span>` : ''}</div></div>
     <div class="tran-noi"><b>${esc(v.desc || '(không caption)')}</b>
       <div class="tran-meta"><span>${ic('eye')}${fmt(v.views)}</span><span>${ic('heart')}${fmt(v.likes)}</span><span>${ic('save')}${fmt(v.saves)}</span><span>${ic('clock')}${ddmm(v.createTime)} · ${age(v.ageH)}</span></div>
-      <div class="tran-chan"><span class="chip">@${esc(v.author)}</span>${ln ? `<span class="chip" style="color:${ln.mau};border-color:${ln.mau}55">#${esc(ln.ten)}</span>` : ''}</div></div></div>`;
+      <div class="tran-chan"><span class="chip">@${esc(v.author)}</span>${ln ? `<span class="chip" style="color:${ln.mau};border-color:${ln.mau}55">#${esc(ln.ten)}</span>` : ''}</div></div></a>`;
 }
 
 // ---------- sản phẩm ----------
@@ -585,6 +592,7 @@ function renderProducts(){
         <a class="nut" href="https://shop.tiktok.com/vn/pdp/${p.id}" target="_blank">${ic('cart')} Mở sản phẩm</a>
       </div></div>`;
   }).join('') : '<div class="trong">Không có sản phẩm trong nhóm này.</div>';
+  sync();
 }
 
 // ---------- kịch bản ----------
@@ -684,6 +692,7 @@ function renderScripts(){
     ${it.p.product_id && it.kb[scriptIdx]?.dang_id ? postedHTML(it.p.product_id, it.kb[scriptIdx]) : ''}
     ${it.p.product_id ? `<div class="hang-nut"><button class="nut on" onclick="xgThem('${it.p.product_id}')">${ic('film')} Đưa vào Xưởng · tạo ${it.kb.length} video</button><a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${it.p.product_id}">${ic('cart')} Mở sản phẩm</a></div>` : ''}
     ${refs.length ? `<div class="panel-dau" style="padding:18px 0 10px"><h2>${ic('trophy')} Video mẫu đã thắng dùng để xào lại</h2></div><div class="tg-tran">${refs.map(vCard).join('')}</div>` : ''}`;
+  sync();
 }
 function pickScript(j){ scriptIdx = j; renderScripts(); }
 
@@ -764,7 +773,8 @@ function openVideo(id, tab){
         <a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${p.id}">${ic('cart')} Mở</a>
         ${(A()?.san_pham || []).some(s => s.product_id === p.id) ? `<button class="nut" onclick="openScript('${p.id}')">${ic('scroll')} Kịch bản</button>` : ''}
       </div></div>`;
-  const tabs = [['goc', 'film', '① Nội dung gốc'], ['xoa', 'spark', `② Xào lại (${vars.length})`], ['sp', 'cart', `③ Sản phẩm (${gp.length || cart.length})`]];
+  const tabs = [['goc', 'film', '① Nội dung gốc'], ['xoa', 'spark', `② Xào lại (${vars.length})`], ['sp', 'cart', `③ Sản phẩm (${gp.length || cart.length})`], ...(LL[id] ? [['lam', 'play', '④ Làm lại y trang']] : [])];
+  if (mTab === 'lam' && !LL[id]) mTab = 'goc';
   let body = `<div class="tg-tab">${tabs.map(([k, i, t]) => `<button class="${mTab === k ? 'on' : ''}" onclick="openVideo('${id}','${k}')">${ic(i)}${t}</button>`).join('')}</div><div style="margin-top:14px">`;
   if (mTab === 'goc') {
     const frames = v.frames ? Array.from({ length: v.frames }, (_, i) => `img/f/${id}/${i}.jpg`) : [];
@@ -787,6 +797,8 @@ function openVideo(id, tab){
         <button class="nut" style="margin-left:auto" onclick="copy(variants(vtAI('${id}')).map((k,j)=>'===== BẢN '+(j+1)+' =====\\n'+kbText(k)).join('\\n\\n'))">${ic('copy')} Copy tất cả</button></div>
         ${variantPicker(vars, mVar, 'pickVar')}${kbHTML(vars[mVar], 1)}`;
     } else body += '<div class="trong">Chưa có bản xào lại cho video này. Tác vụ buổi sáng sẽ viết 5–10 bản cho mỗi video THẮNG / ĐANG NỔ mới.</div>';
+  } else if (mTab === 'lam') {
+    body += lamLaiHTML(LL[id]);
   } else {
     body += (gp.length ? `<div class="muc-ngan"><h5>${ic('spark')} AI gợi ý làm content này với</h5>${gp.map(g => g.p ? prodRow(g.p, g.ly_do) : `<div class="gp"><div><b>${esc(g.ten)}</b><div class="mo nho">${esc(g.ly_do)}</div></div></div>`).join('')}</div>` : '') +
       (cart.length ? `<div class="muc-ngan" style="margin-top:14px"><h5>${ic('cart')} Giỏ hàng của video gốc</h5>${cart.map(p => prodRow(p)).join('')}</div>` : '') ||
@@ -811,13 +823,41 @@ function openVideo(id, tab){
       </div></div>
     <div style="min-width:0">${body}</div>`;
   $('#modal').classList.add('hien');
+  sync();
 }
 function pickVar(j){ mVar = j; openVideo(mId, 'xoa'); }
+// ---- làm lại y trang video mẫu: cùng cảnh, cùng nhịp, prompt từng shot + voice ----
+function lamLaiHTML(L){
+  const pid = L.product_id, n = L.shots.length;
+  const tat = () => L.shots.map((s, i) => `=== SHOT ${i + 1} (${s.giay}) · ${s.ten}${s.ref ? ' · dùng ảnh sản phẩm thật' : ''} ===\n${fullPrompt(s.prompt, s.ref)}`).join('\n\n');
+  window.__LL_ALL = tat;
+  return `<div class="ly-do" style="margin-top:0">${ic('brain')}<span><b>Vì sao thắng:</b> ${esc(L.vi_sao)}</span></div>
+    <div class="o-chu"><h5>${ic('film')} Bối cảnh gốc cần giữ</h5>${esc(L.boi_canh)}</div>
+    ${L.luu_y?.length ? `<div class="o-chu" style="white-space:normal"><h5>${ic('zap')} Lưu ý</h5>${L.luu_y.map(x => `<div style="margin-top:4px">• ${esc(x)}</div>`).join('')}</div>` : ''}
+    <div class="hang-nut">
+      <button class="nut on" onclick="copy(__LL_ALL())">${ic('copy')} Copy cả ${n} prompt</button>
+      ${pid ? `<a class="nut" href="${imgP(pid)}" download="san-pham-${pid}.jpg">${ic('cart')} Tải ảnh sản phẩm thật</a>` : ''}
+      <button class="nut" onclick="copy(LL['${L.video_id}'].voice.kich_ban)">${ic('mic')} Copy lời voice</button>
+    </div>
+    <div class="o-chu" style="white-space:normal"><h5>${ic('film')} Prompt từng shot · ${n} clip 5–8s, 9:16, video câm</h5>
+    ${L.shots.map((s, i) => `<div class="the-nho" style="margin-top:8px;padding:10px 12px">
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px"><span class="chip tranh hud">SHOT ${i + 1} · ${esc(s.giay)}</span><b style="font-size:13px">${esc(s.ten)}</b>
+        ${s.ref ? `<span class="chip vang">${ic('cart')} Image-to-video: ảnh SP thật</span>` : `<span class="chip">Text-to-video</span>`}
+        <button class="nut" style="margin-left:auto" onclick="copy(fullPrompt(LL['${L.video_id}'].shots[${i}].prompt, LL['${L.video_id}'].shots[${i}].ref))">${ic('copy')} Copy prompt</button></div>
+      ${s.loi ? `<div class="mo nho" style="margin-bottom:6px">${ic('mic')} Lời gốc lúc này: “${esc(s.loi)}”</div>` : ''}
+      <div class="terminal" style="max-height:none">${esc(s.prompt)}</div>
+      ${s.ghi_chu ? `<div class="ly-do">${ic('brain')}<span>${esc(s.ghi_chu)}</span></div>` : ''}</div>`).join('')}
+    <div class="mo nho" style="margin-top:8px">Khi copy, prompt tự ghép thêm phần <b>Style</b> (quay như thật bằng điện thoại) và <b>Avoid</b>.</div></div>
+    <div class="o-chu" style="white-space:normal"><h5>${ic('mic')} Voice · ElevenLabs</h5>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><span class="chip tim">${esc(L.voice.giong)}</span>${L.voice.settings ? `<span class="chip hud">${esc(L.voice.settings)}</span>` : ''}</div>
+      <div class="terminal" style="max-height:none">${esc(L.voice.kich_ban)}</div></div>
+    ${L.capcut?.length ? `<div class="o-chu" style="white-space:normal"><h5>${ic('type')} Dựng trong CapCut</h5>${L.capcut.map(x => `<div style="margin-top:4px">• ${esc(x)}</div>`).join('')}</div>` : ''}`;
+}
 function origText(id){
   const v = vById[id], ng = vtAI(id)?.noi_dung_goc;
   return `CAPTION: ${v.desc}\n\n` + (ng?.canh_goc ? 'PHÂN CẢNH:\n' + ng.canh_goc.map(c => `[${c.giay}] ${c.hinh} | LỜI: ${c.loi} | CHỮ: ${c.chu}`).join('\n') + '\n\n' : '') + (v.transcript ? 'LỜI THOẠI:\n' + v.transcript : '');
 }
-function closeModal(){ $('#modal').classList.remove('hien'); mId = null; }
+function closeModal(){ $('#modal').classList.remove('hien'); mId = null; sync(); }
 $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
@@ -841,6 +881,7 @@ function renderVideos(){
   const key = { views: v => v.views, speed: v => v.viewsPerHour, new: v => v.createTime, er: v => v.er }[vmSort];
   list = [...list].sort((x, y) => key(y) - key(x));
   $('#vgrid').innerHTML = list.length ? list.slice(0, 300).map(vCard).join('') : '<div class="trong">Không có video phù hợp.</div>';
+  sync();
 }
 
 // ---------- lịch đăng ----------
@@ -1137,9 +1178,117 @@ setInterval(xgCheck, 20000);
 xgCheck(); xgLoad().then(() => { if (xgKey) { xgBomShot(); xgHoiShot(); } });
 
 function renderAll(){ renderOverview(); renderProducts(); renderScripts(); renderVideos(); renderSchedule(); renderXuong(); }
-try { const k = JSON.parse(sessionStorage.getItem('kbPos') || 'null'); if (k) { sessionStorage.removeItem('kbPos'); curScript = k.curScript; scriptIdx = k.scriptIdx; show('kb'); } } catch {}
-renderAll();
-if (location.hash === '#xuong') show('xg');
+
+// ---------- đường dẫn: mỗi trang / bộ lọc / video 1 link riêng, tải lại vẫn giữ nguyên ----------
+//   /                         Chiến trường
+//   /san-pham?tuyen=li-xi     Sản phẩm (lọc tuyến)
+//   /kich-ban/<mục>/ban-2     Kịch bản (mục + bản)
+//   /chien-tich?loc=thang&tuyen=…&sx=speed&sp=<product_id>
+//   /lich-dang · /xuong
+//   /video/<id>[/xao-lai[/ban-3] | /san-pham | /lam-lai]   hộp chi tiết video
+//   ?ngay=YYYY-MM-DD          ngày phân tích (bỏ trống = mới nhất)
+// Mở file trực tiếp (file://) thì dùng #/… thay cho đường dẫn.
+const FILE = location.protocol === 'file:';
+const TAG_SLUG = { 'THẮNG': 'thang', 'ĐANG NỔ': 'dang-no', 'CHỜ 48H': 'cho-48h', 'THUA': 'thua' };
+const SLUG_TAG = Object.fromEntries(Object.entries(TAG_SLUG).map(([k, v]) => [v, k]));
+const MT_SLUG = { goc: '', xoa: 'xao-lai', sp: 'san-pham', lam: 'lam-lai' };
+const SLUG_MT = Object.fromEntries(Object.entries(MT_SLUG).map(([k, v]) => [v, k]));
+const SLUG_TAB = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
+let bgTab = 'vm', syncHen = false;
+function routeUrl(){
+  const q = new URLSearchParams();
+  let p;
+  if (mId) {
+    p = `/video/${mId}` + (MT_SLUG[mTab] ? '/' + MT_SLUG[mTab] : '') + (mTab === 'xoa' && mVar ? `/ban-${mVar + 1}` : '');
+  } else {
+    p = '/' + SLUG[curTab];
+    if (curTab === 'sp' && spLine !== 'all') q.set('tuyen', spLine);
+    if (curTab === 'kb' && curScript) p += `/${encodeURIComponent(curScript)}` + (scriptIdx ? `/ban-${scriptIdx + 1}` : '');
+    if (curTab === 'vm') {
+      if (vmTag !== 'all') q.set('loc', TAG_SLUG[vmTag]);
+      if (vmLine !== 'all') q.set('tuyen', vmLine);
+      if (vmSort !== 'views') q.set('sx', vmSort);
+      if (vmProduct) q.set('sp', vmProduct);
+    }
+  }
+  if (day && day !== days[0]) q.set('ngay', day);
+  const s = q.toString();
+  return p + (s ? '?' + s : '');
+}
+const hienTai = () => FILE ? (location.hash.slice(1) || '/') : location.pathname + location.search;
+function sync(){
+  if (ROUTING || syncHen) return;
+  syncHen = true;
+  queueMicrotask(() => {   // gộp nhiều thay đổi trong 1 lần bấm thành 1 bước lịch sử
+    syncHen = false;
+    if (ROUTING) return;
+    const u = routeUrl();
+    if (u === hienTai()) return;
+    history.pushState({ bg: curTab }, '', FILE ? '#' + u : u);
+    document.title = tieuDe();
+  });
+}
+function tieuDe(){
+  const ten = mId ? `Video @${vById[mId]?.author || ''}` : (TABS.find(t => t[0] === curTab) || [])[2];
+  return `${ten} · Tết Nhà Mình`;
+}
+function applyRoute(){
+  ROUTING = true;
+  try {
+    const raw = hienTai();
+    const [path, qs] = raw.split('?');
+    const q = new URLSearchParams(qs || '');
+    const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
+    const ngay = q.get('ngay');
+    day = ngay && D.analyses[ngay] ? ngay : days[0];
+    if ($('#day').value !== day) $('#day').value = day;
+    let video = null, vt = 'goc', vb = 0;
+    if (seg[0] === 'video') {
+      video = vById[seg[1]] ? seg[1] : null;
+      vt = SLUG_MT[seg[2] || ''] || 'goc';
+      vb = Math.max(0, parseInt((seg[3] || '').replace('ban-', ''), 10) - 1 || 0);
+      curTab = history.state?.bg || bgTab;
+    } else {
+      curTab = SLUG_TAB[seg[0] || ''] ?? 'tong';
+    }
+    spLine = curTab === 'sp' ? (q.get('tuyen') || 'all') : spLine;
+    if (curTab === 'kb' && seg[0] === 'kich-ban') {
+      curScript = seg[1] || null;
+      scriptIdx = Math.max(0, parseInt((seg[2] || '').replace('ban-', ''), 10) - 1 || 0);
+    }
+    if (curTab === 'vm' && seg[0] === 'chien-tich') {
+      vmTag = SLUG_TAG[q.get('loc')] || 'all';
+      vmLine = q.get('tuyen') || 'all';
+      vmSort = ['views', 'speed', 'new', 'er'].includes(q.get('sx')) ? q.get('sx') : 'views';
+      vmProduct = q.get('sp') && pById[q.get('sp')] ? q.get('sp') : null;
+    }
+    renderAll();
+    show(curTab);
+    if (video) { mId = null; mVar = vb; mTab = vt; openVideo(video, vt); mVar = vb; if (vt === 'xoa') openVideo(video, 'xoa'); }
+    else { $('#modal').classList.remove('hien'); mId = null; }
+  } finally { ROUTING = false; }
+  const u = routeUrl();   // chuẩn hoá đường dẫn (vd. mục kịch bản không còn tồn tại)
+  if (u !== hienTai()) history.replaceState({ bg: curTab }, '', FILE ? '#' + u : u);
+  document.title = tieuDe();
+}
+// Bấm link nội bộ: đổi trang không tải lại; Ctrl/giữa chuột vẫn mở tab mới như link thường
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (!a || a.target || a.hasAttribute('download') || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  const href = a.getAttribute('href');
+  if (!href.startsWith('/') || href.startsWith('//') || /\.\w+$/.test(href.split('?')[0])) return;
+  e.preventDefault();
+  if (!/^\/video\//.test(href)) { if (mId) $('#modal').classList.remove('hien'); mId = null; }
+  else bgTab = curTab;
+  history.pushState({ bg: curTab }, '', FILE ? '#' + href : href);
+  applyRoute();
+});
+window.addEventListener('popstate', applyRoute);
+if (FILE) window.addEventListener('hashchange', () => { if (!ROUTING) applyRoute(); });
+// link cũ: /#xuong
+if (!FILE && location.hash === '#xuong') history.replaceState(null, '', '/xuong');
+try { const k = JSON.parse(sessionStorage.getItem('kbPos') || 'null'); if (k) sessionStorage.removeItem('kbPos'); } catch {}
+applyRoute();
 </script>
 </body>
 </html>
