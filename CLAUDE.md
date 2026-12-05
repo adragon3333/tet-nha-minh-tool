@@ -34,8 +34,11 @@
 - Quy trình hằng ngày: `QUY-TRINH-SANG.md`. Tác vụ 6h sáng: `docs/tac-vu-6h-sang.md`.
 - Sau khi sửa `dashboard/template.html` luôn chạy `node build.js`.
 - **Đang chuyển dashboard sang React 19 + TypeScript + Vite** (thư mục `web/`, nhánh `react`; người dùng chốt 05/12/2026).
-  Chạy: `node serve.js` (API, cổng 4527) + `cd web; npm install; npm run dev` → http://localhost:5173. Dữ liệu lấy qua `GET /api/data` (`payload.js`).
-  Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn giống bản cũ. Đã chuyển đủ 6 trang + hộp chi tiết video (Xưởng: động cơ hàng chờ ở `web/src/lib/xuong.ts`, chạy ngầm cho cả app). Còn lại: backend TypeScript + Fastify.
+  Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn giống bản cũ. Đã chuyển đủ 6 trang + hộp chi tiết video (Xưởng: động cơ hàng chờ ở `web/src/lib/xuong.ts`, chạy ngầm cho cả app).
+- **Máy chủ mới: `server/` (TypeScript + Fastify 5)** — thay `serve.js` + `xuong-muse.js`, cùng API, cùng cổng (4527 + cầu nối 4528) → extension không phải sửa.
+  Chạy: `cd server; npm install; npm run dev` → http://localhost:4527 (phục vụ app React đã build ở `web/dist`, nên `cd web; npm run build` trước).
+  Khi sửa giao diện: thêm `cd web; npm run dev` → http://localhost:5173 (tự chuyển `/api` `/img` `/vid` sang 4527). VPS: `npm run build; npm start` trong `server/`.
+  Script dòng lệnh (`prep.js`, `scrape.js`, `build.js`, `theo-doi.js`, …) và `serve.js` cũ vẫn là JS, dùng `lib.js`/`tiktok.js` gốc — sửa logic chung thì sửa cả `server/src/` cho khớp (bước sau: chuyển nốt sang TS).
 
 ## Giới hạn an toàn
 - Gặp CAPTCHA / trang xác minh TikTok: **không giải**, bỏ qua nguồn đó.
