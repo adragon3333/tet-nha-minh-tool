@@ -856,6 +856,14 @@ function renderSchedule(){
 const BR = 'http://127.0.0.1:4528/api/muse';
 const XG_ST = { cho: ['Chưa tạo', ''], hang: ['Chờ gửi', 'xanh'], gui: ['Đang gửi', 'xanh'], dang: ['Đang tạo', 'tim'], tai: ['Đang tải về', 'tim'], xong: ['Xong', 'tot'], loi: ['Lỗi', 'dich'] };
 let XG = {}, xgKey = sessionStorage.getItem('xgKey') || '', xgCong = null, xgBom = false, xgHoi = false;
+// Ảnh → video: gửi kèm ảnh sản phẩm thật (+ khung cuối shot 1 cho shot 2). Cần DM AI Studio có Local API nhận image_paths.
+let xgAnh = localStorage.getItem('xgAnh') === '1';
+function xgDoiAnh(){ xgAnh = !xgAnh; localStorage.setItem('xgAnh', xgAnh ? '1' : '0'); renderXuong(); toast(xgAnh ? 'Bật: gửi kèm ảnh sản phẩm thật' : 'Tắt: chỉ gửi prompt chữ'); }
+// Câu dặn AI cách dùng ảnh: khung nối tiếp làm khung đầu; ảnh shop chỉ để chép đúng hình dáng, không chép bố cục / logo / chữ quảng cáo
+function xgAnhCau(noi){
+  return (noi ? 'IMAGE 1 is the last frame of the previous clip: start this clip exactly from that frame (same scene, same hands, same envelopes, same light) and continue smoothly.\n' : '') +
+    `IMAGE ${noi ? 2 : 1} is the seller's catalog photo of the real product: copy the product's exact shape, colors and printed designs from it. Do NOT copy that photo's layout, background, logo, badge or headline text.\n\n`;
+}
 async function xgApi(p, body){
   const r = await fetch('api/xuong' + p, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : { cache: 'no-store' });
   const j = await r.json().catch(() => ({}));
@@ -882,8 +890,12 @@ function xgPrompt(kb, s){
   const khoang = c => String(c.giay || '').replace(/,/g, '.').split(/[–-]/).map(parseFloat);
   const canh = (kb.canh || []).filter(c => { const [x, y] = khoang(c); return ((x + (isNaN(y) ? x : y)) / 2 < 10) === (s === 1); });
   const lo = s === 1 ? 0 : 10, g = v => Math.round(Math.max(0, Math.min(10, v - lo)) * 10) / 10;
-  const beat = (c, i) => { const [x, y] = khoang(c); return `${i ? g(x) : 0}–${i === canh.length - 1 ? 10 : g(y)}s: ${shots(c)[0] || c.hinh}`; };
-  return fullPrompt(`Shot ${s} of 2 — one continuous 10-second take.\nLook: ${kb.prompt_ai || ''}\nAction timeline:\n${canh.map(beat).join('\n')}\nNo on-screen text, no subtitles, nobody talks to camera (voice-over is added later).`, true);
+  const textOnly = text => String(text || '').replace(/\s+(?:from|in|shown in) (?:the )?(?:attached |reference )+(?:photo|image)\b/gi, '');
+  const beat = (c, i) => { const [x, y] = khoang(c); return `${i ? g(x) : 0}–${i === canh.length - 1 ? 10 : g(y)}s: ${textOnly(shots(c)[0] || c.hinh)}`; };
+  // Chưa gửi được ảnh sản phẩm thật → đặt mô tả hình dáng thật (nghien_cuu.hinh_dang_en) lên đầu; shot 2 nối tiếp đúng bối cảnh shot 1
+  // + phong cách video mẫu đã win (nghien_cuu.mau_win_en): bám sát khung hình, ánh sáng, cách cầm của video win
+  const sp = kb.__pid ? xgSp(kb.__pid, XG[kb.__pid]?.day) : null, hd = sp?.nghien_cuu?.hinh_dang_en, mw = sp?.nghien_cuu?.mau_win_en;
+  return fullPrompt(`${hd ? `PRODUCT — must look exactly like this in every frame: ${hd}\n\n` : ''}${mw ? `MATCH THIS PROVEN LOOK (top priority over the details below): ${mw}\n\n` : ''}Generate and deliver one 10-second vertical 9:16 video clip from this text description, in one continuous take${s === 2 ? ' that continues the previous clip: same room, same table, same lighting, same hands, nails and sleeves' : ''}.\nLook: ${textOnly(kb.prompt_ai)}\nAction timeline:\n${canh.map(beat).join('\n')}\nNo on-screen text, no subtitles, nobody talks to camera (voice-over is added later).`, false);
 }
 function XG_PROMPT(kb, s){ const pid = kb.__pid; return pid ? XG[pid]?.videos?.[kb.dang_id]?.shots?.[s - 1]?.prompt : ''; }
 const xgVoice = kb => kb.voice?.kich_ban || (kb.canh || []).map(c => c.loi).filter(Boolean).join('\n');
@@ -907,11 +919,11 @@ async function xgBo(pid){
 const xgPatch = (pid, d, s, patch) => xgApi('/shot', { product_id: pid, dang_id: d, shot: s, patch });
 
 // Start: mọi shot chưa có file của 6 video → hàng chờ → gửi lần lượt sang DM AI Studio
-async function xgStartSp(pid){
-  if (!xgKey) return xgKetNoi(() => xgStartSp(pid));
+async function xgStartSp(pid, chiDang){
+  if (!xgKey) return xgKetNoi(() => xgStartSp(pid, chiDang));
   const sp = xgSp(pid, XG[pid]?.day);
   const todo = [];
-  for (const kb of xgKbs(sp)) for (const s of [1, 2]) {
+  for (const kb of xgKbs(sp).filter(k => !chiDang || k.dang_id === chiDang)) for (const s of [1, 2]) {
     const sh = xgVid(pid, kb.dang_id).shots[s - 1];
     if (!sh.file && ['cho', 'loi'].includes(sh.status)) todo.push([kb.dang_id, s]);
   }
@@ -938,14 +950,16 @@ async function xgBomShot(){
   try {
     for (;;) {
       const next = Object.entries(XG).flatMap(([pid, sp]) => Object.entries(sp.videos || {}).flatMap(([d, v]) => v.shots.map((sh, i) => ({ pid, d, s: i + 1, sh }))))
-        .find(x => x.sh.status === 'hang');
+        .find(x => x.sh.status === 'hang' && !(xgAnh && x.s === 2 && !XG[x.pid].videos[x.d].shots[0].file));   // bật ảnh: shot 2 chờ shot 1 xong để lấy khung cuối
       if (!next) break;
       const { pid, d, s } = next;
       const kb = xgKbs(xgSp(pid, XG[pid].day)).find(k => k.dang_id === d);
       if (!kb) { await xgPatch(pid, d, s, { status: 'loi', error: 'Không thấy kịch bản của dạng này' }); await xgLoad(); continue; }
       await xgPatch(pid, d, s, { status: 'gui' }); await xgLoad();
       try {
-        const r = await brApi('/videos', { body: { prompt: xgPrompt({ ...kb, __pid: pid }, s), aspect_ratio: '9:16', duration: 10, native_audio: false } });
+        const noi = xgAnh && s === 2;
+        const r = await brApi('/videos', { body: { prompt: (xgAnh ? xgAnhCau(noi) : '') + xgPrompt({ ...kb, __pid: pid }, s), aspect_ratio: '9:16', duration: 10, native_audio: false,
+          ...(xgAnh ? { product_id: pid } : {}), ...(noi ? { tiep_noi: { product_id: pid, dang_id: d } } : {}) } });
         if (!/^TASK_[0-9a-f]{32}$/i.test(r.id || '')) throw new Error('DM AI Studio chưa trả mã tác vụ');
         await xgPatch(pid, d, s, { status: 'dang', task: r.id, progress: 0, error: '' });
       } catch (e) {
@@ -974,7 +988,7 @@ async function xgHoiShot(){
       try { r = await brApi('/videos/' + sh.task); } catch (e) { if (e.status === 401) { xgKey = ''; sessionStorage.removeItem('xgKey'); } if (e.status === 404) { await xgPatch(pid, d, s, { status: 'loi', error: 'DM AI Studio không còn tác vụ này' }); doi = true; } continue; }
       if (r.status === 'completed' && r.downloadable) {
         await xgPatch(pid, d, s, { status: 'tai' });
-        try { const blob = await brApi('/videos/' + sh.task + '/download', { blob: true }); await xgUp(pid, d, s, blob, true); }
+        try { const blob = await brApi('/videos/' + sh.task + '/download', { blob: true }); await xgUp(pid, d, s, blob, true); if (s === 1 && xgAnh) setTimeout(xgBomShot, 500); }
         catch (e) { await xgPatch(pid, d, s, { status: 'loi', error: 'Tải video về lỗi: ' + e.message }); }
         doi = true;
       } else if (r.status === 'completed') {
@@ -1059,7 +1073,8 @@ function xgCard(pid, kb, imgSrc){
     ? `<video src="${preview}?t=${v.finalAt || sh[0].at || 0}" controls playsinline preload="metadata" poster="${imgSrc}"></video>`
     : `<img src="${imgSrc}" onerror="${noImg}"><div class="giua"><b>${st ? pct + '%' : '2 × 10s'}</b><span>${st === 'cho' ? 'đang xếp hàng' : st ? 'đang tạo shot' : 'chưa tạo'}</span></div>`;
   const shotHTML = (s, i) => {
-    const [t, c] = XG_ST[s.status] || XG_ST.cho;
+    let [t, c] = XG_ST[s.status] || XG_ST.cho;
+    if (xgAnh && i === 1 && s.status === 'hang' && !sh[0].file) t = 'Chờ shot 1';
     const chay = ['gui', 'dang', 'tai'].includes(s.status);
     return `<div class="xg-shot"><div class="d">SHOT ${i + 1} · ${i ? '10–20S' : '0–10S'}<span class="chip ${c}">${t}${s.status === 'dang' && s.progress ? ' ' + s.progress + '%' : ''}</span></div>
       <div class="thanh-tien ${chay ? 'chay' : ''}"><b style="width:${s.file ? 100 : chay ? Math.max(8, s.progress || 0) : 0}%"></b></div>
@@ -1077,6 +1092,7 @@ function xgCard(pid, kb, imgSrc){
       ${sh.map(shotHTML).join('')}
       ${v.ghepLoi ? `<div class="loi nho" style="color:#ff8a87">${esc(v.ghepLoi)}</div>` : ''}
       <div class="xg-chan">
+        ${!st && !sh.some(s => s.file) ? `<button class="nut on" title="Chỉ tạo video này (2 shot) để xem trước chất lượng" onclick="xgStartSp('${pid}','${kb.dang_id}')">${ic('play')} Tạo thử</button>` : ''}
         ${v.final ? `<a class="nut on" href="${v.final}" download="tet-nha-minh-${pid}-${kb.dang_id}.mp4">${ic('save')} Tải video</a>` : ''}
         <button class="nut" onclick="copy(xgVoice(xgKbs(xgSp('${pid}',XG['${pid}'].day)).find(k=>k.dang_id==='${kb.dang_id}')))">${ic('mic')} Lời voice</button>
         <button class="nut" onclick="xgSuaPrompt('${pid}','${kb.dang_id}')">${ic('type')} Sửa prompt</button>
@@ -1097,7 +1113,8 @@ function renderXuong(){
       ${trong.has(p.product_id) ? `<span class="chip ta" title="Đã có trong xưởng">${ic('film')}</span>` : `<button class="nut" onclick="xgThem('${p.product_id}')">+ Thêm</button>`}</div>`).join('')
     : '<div class="trong">Ngày này chưa có sản phẩm có kịch bản.</div>');
   const ds = Object.values(XG).sort((a, b) => b.addedAt - a.addedAt);
-  $('#xgBan').innerHTML = ds.length ? ds.map(rec => {
+  const anhBar = `<div class="loc-hang"><button class="nut ${xgAnh ? 'on' : ''}" onclick="xgDoiAnh()" title="Cần DM AI Studio có Local API nhận image_paths">${ic('box')} Ảnh sản phẩm → video: ${xgAnh ? 'BẬT' : 'TẮT'}</button><span class="mo nho">${xgAnh ? 'Gửi kèm ảnh sản phẩm thật; shot 2 đợi shot 1 xong rồi nối tiếp từ khung cuối.' : 'Đang chỉ gửi chữ — AI tự vẽ sản phẩm theo mô tả.'}</span></div>`;
+  $('#xgBan').innerHTML = anhBar + (ds.length ? ds.map(rec => {
     const pid = rec.product_id, sp = xgSp(pid, rec.day), kbs = xgKbs(sp), info = pById[pid];
     const shots = kbs.flatMap(k => xgVid(pid, k.dang_id).shots);
     const coFile = shots.filter(s => s.file).length, xong = kbs.filter(k => xgVid(pid, k.dang_id).final).length;
@@ -1113,7 +1130,7 @@ function renderXuong(){
           <a class="nut" target="_blank" href="https://shop.tiktok.com/vn/pdp/${pid}">${ic('cart')}</a>
           <button class="nut" title="Bỏ khỏi xưởng" onclick="xgBo('${pid}')">${ic('x')}</button></div></div>
       ${kbs.length ? `<div class="xg-6">${kbs.map(k => xgCard(pid, k, img)).join('')}</div>` : '<div class="panel-than"><div class="trong">Sản phẩm này chưa có 6 kịch bản D1–D6.</div></div>'}</div>`;
-  }).join('') : `<div class="panel goc"><div class="panel-than"><div class="trong">Chọn sản phẩm win ở cột trái → <b>+ Thêm</b> → bấm <b>Start</b>: Xưởng tạo 6 video (D1–D6), mỗi video 2 shot × 10s rồi tự ghép thành 20s.</div></div></div>`;
+  }).join('') : `<div class="panel goc"><div class="panel-than"><div class="trong">Chọn sản phẩm win ở cột trái → <b>+ Thêm</b> → bấm <b>Start</b>: Xưởng tạo 6 video (D1–D6), mỗi video 2 shot × 10s rồi tự ghép thành 20s.</div></div></div>`);
 }
 setInterval(() => { xgHoiShot(); }, 5000);
 setInterval(xgCheck, 20000);

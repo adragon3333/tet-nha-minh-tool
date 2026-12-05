@@ -55,6 +55,7 @@ function kiemTra(a) {
     const nc = p.nghien_cuu || {};
     const thieu = NGHIEN_CUU.filter(k => !String(nc[k] || '').trim());
     if (thieu.length) loi.push(`Sản phẩm #${p.hang} "${p.ten}": chưa nghiên cứu (thiếu nghien_cuu.${thieu.join(', ')})`);
+    if (!String(nc.hinh_dang_en || '').trim()) canhBao.push(`Sản phẩm #${p.hang} "${p.ten}": thiếu nghien_cuu.hinh_dang_en — video AI sẽ vẽ sai sản phẩm`);
     const ids = (p.kich_ban || []).map(k => k.dang_id);
     const thieuDang = DANG.filter(id => !ids.includes(id)), trung = ids.filter((id, i) => id && ids.indexOf(id) !== i);
     if (thieuDang.length) loi.push(`Sản phẩm #${p.hang} "${p.ten}": thiếu dạng ${thieuDang.join(', ')} (cần đủ ${DANG.length} dạng, ghi dang_id)`);

@@ -45,9 +45,11 @@ Không nghiên cứu = không viết. Mỗi sản phẩm một hồ sơ riêng, 
 2. **Mở ảnh** `dashboard/img/p/<pid>.jpg`: đếm mẫu, đọc chữ trên sản phẩm, màu, bộ sưu tập, phụ kiện kèm theo.
 3. **Mọi video đang bán sản phẩm** (`products.json → videos`): caption, `transcript`, ảnh bìa, khung hình. Ghi lại người bán khác nhấn vào điểm gì, video nào thắng nhờ góc nào, khách hay hỏi gì.
 4. Ghi hồ sơ vào `san_pham[].nghien_cuu` (trong `data/analysis/<ngày>.json`):
-   `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac}`
+   `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac, hinh_dang_en, mau_win_en}`
    - `diem_an_tien`: điều **nhìn thấy được trong ảnh/video** khiến người xem muốn mua (vd "có bộ chú dê đúng năm Đinh Mùi").
    - `chua_chac`: chi tiết chưa xác minh được (kích thước, chất liệu…) → không khẳng định trong lời thoại.
+   - `hinh_dang_en`: **tiếng Anh**, tả đúng hình dáng thật nhìn từ ảnh sản phẩm: hình khối (vuông / dài / tròn), cỡ ước lượng, màu, các mẫu in, chữ in, bao bì. Xưởng đặt câu này lên đầu mọi prompt shot — công cụ tạo video chưa nhận ảnh nên thiếu câu này là AI tự bịa ra sản phẩm khác.
+   - `mau_win_en`: **tiếng Anh**, tả cách quay của video mẫu đã win (xem ảnh bìa `dashboard/img/v/<id>.jpg` + khung hình): cỡ cảnh, ai cầm (tay trẻ, móng làm đẹp…), ánh sáng, nền, động tác đơn giản. Xưởng ưu tiên câu này hơn chi tiết cảnh. Tránh cảnh thao tác phức tạp (gấp tiền, xé, viết) — AI vẽ tay hỏng.
 Kịch bản phải dùng ít nhất 1 `diem_an_tien` và trả lời ít nhất 1 `thac_mac` hoặc gắn đúng `khoanh_khac_tet` của sản phẩm đó.
 
 ## 3b. Thiên biến vạn hoá — cùng khung, không bản nào giống bản nào

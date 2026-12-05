@@ -60,7 +60,7 @@ Chọn **8–12 sản phẩm** đáng làm nhất (có video thắng → nhiều
 }
 ```
 `KICH_BAN` = `{dang_id, ten, goc_nhin, dang, thoi_luong, hook, canh:[{phan,giay,hinh,loi,chu}], caption, hashtag[], cta, prompt_ai, giong_doc, san_pham_id}`.
-`san_pham[].nghien_cuu` = `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac}`.
+`san_pham[].nghien_cuu` = `{la_gi, cho_ai, khoanh_khac_tet, diem_an_tien, thac_mac, chua_chac, hinh_dang_en, mau_win_en}`.
 
 Ghi xong chạy `node kiem-tra-kich-ban.js <ngày>` và sửa đến khi hết lỗi.
 

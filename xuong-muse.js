@@ -52,8 +52,31 @@ async function readSubmission(req) {
     prompt: fields.prompt.trim(),
     aspect_ratio: fields.aspect_ratio,
     duration: fields.duration,
-    native_audio: fields.native_audio
+    native_audio: fields.native_audio,
+    ...(await referenceImages(fields))
   };
+}
+
+// Ảnh tham chiếu cho image-to-video: chỉ nhận mã, cầu nối tự tìm file trong thư mục dashboard của tool (không nhận đường dẫn tuỳ ý).
+//   product_id → dashboard/img/p/<id>.jpg (ảnh sản phẩm thật)
+//   tiep_noi   → { product_id, dang_id } → dashboard/vid/<id>/<D>-s1-last.jpg (khung cuối shot 1, để shot 2 nối liền)
+// Gửi sang DM AI Studio dạng image_paths (khung nối tiếp đứng trước để làm khung đầu).
+async function referenceImages(fields) {
+  const root = path.join(__dirname, 'dashboard');
+  const paths = [];
+  const add = async (file) => {
+    try { if ((await stat(file)).isFile()) paths.push(file); } catch { throw new SyntaxError('Thiếu ảnh tham chiếu: ' + path.relative(root, file)); }
+  };
+  const t = fields.tiep_noi;
+  if (t !== undefined) {
+    if (!t || !/^\d{10,25}$/.test(String(t.product_id)) || !/^D[1-9]$/.test(String(t.dang_id))) throw new SyntaxError('Thông số nối tiếp không hợp lệ.');
+    await add(path.join(root, 'vid', String(t.product_id), `${t.dang_id}-s1-last.jpg`));
+  }
+  if (fields.product_id !== undefined) {
+    if (!/^\d{10,25}$/.test(String(fields.product_id))) throw new SyntaxError('Mã sản phẩm không hợp lệ.');
+    await add(path.join(root, 'img', 'p', `${fields.product_id}.jpg`));
+  }
+  return paths.length ? { image_paths: paths } : {};
 }
 
 async function outputFile(location) {
@@ -159,4 +182,4 @@ function start() {
 }
 
 if (require.main === module) start();
-module.exports = { server, start };
+module.exports = { server, start, referenceImages };
