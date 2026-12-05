@@ -77,11 +77,17 @@ export interface WinVideoAnalysis {
   kich_ban?: Script;
 }
 
+export interface AnalysedProduct {
+  hang: number; product_id: string; ten: string; tuyen: string; diem: number; ly_do: string; video_mau?: string[]; kich_ban: Script[];
+  /** nghiên cứu sản phẩm: mô tả hình dáng thật + phong cách video mẫu đã win (tiếng Anh, ghép vào prompt Xưởng) */
+  nghien_cuu?: { hinh_dang_en?: string; mau_win_en?: string };
+}
+
 export interface Analysis {
   date: string;
   tom_tat?: string;
   nhan_dinh?: string[];
-  san_pham: { hang: number; product_id: string; ten: string; tuyen: string; diem: number; ly_do: string; video_mau?: string[]; kich_ban: Script[] }[];
+  san_pham: AnalysedProduct[];
   video_thang?: WinVideoAnalysis[];
   video_keo_view?: { ten: string; tuyen: string; dua_tren?: string[]; kich_ban: Script }[];
   lich_dang?: { gio: string; loai: string; noi_dung: string }[];

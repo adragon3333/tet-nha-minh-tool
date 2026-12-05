@@ -1,5 +1,6 @@
 // Các thao tác ghi xuống máy chủ (serve.js). Xong thì tải lại /api/data để màn hình cập nhật, không cần F5.
 import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { xgLoad } from './xuong';
 
 export async function postJSON<T = Record<string, unknown>>(url: string, body: unknown): Promise<T> {
   const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
@@ -31,6 +32,6 @@ export function useXgThem() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: (b: { product_id: string; day?: string }) => postJSON('/api/xuong/them', b),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ['xuong'] }),
+    onSuccess: () => { void xgLoad(); return qc.invalidateQueries({ queryKey: ['data'] }); },
   });
 }

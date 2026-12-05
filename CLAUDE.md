@@ -35,7 +35,7 @@
 - Sau khi sửa `dashboard/template.html` luôn chạy `node build.js`.
 - **Đang chuyển dashboard sang React 19 + TypeScript + Vite** (thư mục `web/`, nhánh `react`; người dùng chốt 05/12/2026).
   Chạy: `node serve.js` (API, cổng 4527) + `cd web; npm install; npm run dev` → http://localhost:5173. Dữ liệu lấy qua `GET /api/data` (`payload.js`).
-  Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn giống bản cũ. Đã chuyển: Chiến tích. Còn lại: hộp chi tiết video → Kịch bản → Sản phẩm → Chiến trường → Lịch đăng → Xưởng; sau đó backend TypeScript + Fastify.
+  Giữ nguyên CSS MYTOOL (`web/src/styles/mytool.css`) và đường dẫn giống bản cũ. Đã chuyển đủ 6 trang + hộp chi tiết video (Xưởng: động cơ hàng chờ ở `web/src/lib/xuong.ts`, chạy ngầm cho cả app). Còn lại: backend TypeScript + Fastify.
 
 ## Giới hạn an toàn
 - Gặp CAPTCHA / trang xác minh TikTok: **không giải**, bỏ qua nguồn đó.

@@ -11,7 +11,8 @@ const { cfg } = require('./lib');
 
 const port = 4528;
 const dashboardPort = cfg().dashboard.cong || 4527;
-const origins = new Set(['localhost', '127.0.0.1'].map(host => `http://${host}:${dashboardPort}`));
+// dashboard cũ (4527) + app React khi chạy `npm run dev` (5173)
+const origins = new Set(['localhost', '127.0.0.1'].flatMap(host => [dashboardPort, 5173].map(p => `http://${host}:${p}`)));
 const desktop = 'http://127.0.0.1:18610';
 const taskPattern = /^\/api\/muse\/videos\/(TASK_[0-9a-f]{32})(\/download)?$/i;
 const defaultOutputs = path.join(homedir(), 'Library', 'Application Support', 'DM AI Studio', 'outputs');
