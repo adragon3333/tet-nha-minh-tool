@@ -7,6 +7,8 @@ import { ngaySearch } from './lib/format';
 import { ChienTich } from './pages/ChienTich';
 import { DangChuyen } from './pages/DangChuyen';
 import { KichBan } from './pages/KichBan';
+import { LichDang } from './pages/LichDang';
+import { SanPham } from './pages/SanPham';
 
 // Mỗi trang 1 đường dẫn — giống hệt dashboard cũ để link cũ vẫn dùng được.
 // /video/<id>… là hộp chi tiết mở CHỒNG lên trang nền: bấm từ trong app thì nền = trang đang xem (state.bg),
@@ -21,10 +23,10 @@ export function App() {
       <Routes location={bg || loc}>
         <Route element={<Layout />}>
           <Route index element={<DangChuyen ten="Chiến trường" />} />
-          <Route path="san-pham" element={<DangChuyen ten="Sản phẩm" />} />
+          <Route path="san-pham" element={<SanPham />} />
           <Route path="kich-ban/*" element={<KichBan />} />
           <Route path="chien-tich" element={<ChienTich />} />
-          <Route path="lich-dang" element={<DangChuyen ten="Lịch đăng" />} />
+          <Route path="lich-dang" element={<LichDang />} />
           <Route path="xuong" element={<DangChuyen ten="Xưởng" />} />
           <Route path="*" element={<DangChuyen ten="Không tìm thấy trang" />} />
         </Route>
