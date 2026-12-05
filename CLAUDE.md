@@ -15,6 +15,13 @@
   Ngưỡng = max(10.000, 3 × trung vị view kênh nếu kênh có ≥ 3 video trong kho, nếu không thì = số follower).
 - Content phải lấy **từ chính video mẫu** (lời thoại, khung hình, ảnh bìa, caption) rồi **xào 5–10 bản / video thắng** (hiện làm 6 bản × 10 video/ngày).
 - Mỗi bản xào phải có **prompt video AI từng cảnh, chân thật và cuốn hút**, bám sát video mẫu — không prompt nửa vời, giả trân. Chi tiết: skill `/xao-content`.
+- **Kịch bản mọi sản phẩm win** (người dùng chốt 05/12/2026, áp dụng cho tất cả, không chỉ 1 sản phẩm):
+  **nghiên cứu sản phẩm trước** → lời thoại **Mở bài (chào + hook) → Thân bài → Kết bài (giỏ hàng + lời chúc)**, mềm mại, như kể cho người nhà →
+  **"thiên biến vạn hoá"**: giữ khung, nhưng mỗi sản phẩm / mỗi bản đổi kiểu mở bài, lời chào, người nói, khoảnh khắc Tết, câu chúc.
+  **Mỗi sản phẩm 6 kịch bản = 6 dạng video cố định D1–D6** (`config.json → dang_kich_ban`): người dùng đăng cả 6 để xem dạng nào win, rồi bám dạng đó làm tiếp.
+  Chi tiết: skill `/xao-content` mục 3a–3c; kiểm tra bằng `node kiem-tra-kich-ban.js <ngày>`.
+- **Theo dõi dạng nào win**: người dùng đăng xong dán link vào ô "Ghi video đã đăng" dưới kịch bản (tab Kịch bản) → `data/kenh-minh.json` (kho riêng, không trộn vào video thị trường) → bảng "Dạng video nào đang win" chấm THẮNG/THUA theo cùng luật 48h. Dạng nào win thì bám dạng đó làm tiếp. `node theo-doi.js [--bang]`.
+- **Xưởng video** (tab Xưởng trong dashboard, `xuong.js` + `/api/xuong`): sản phẩm win → Start → 6 video D1–D6, mỗi video 2 shot × 10s (prompt tự tách từ cảnh kịch bản) → tự ghép 20s bằng ffmpeg vào `dashboard/vid/` (data, không commit). Tạo shot qua cầu nối DM AI Studio của người dùng (`xuong-muse.js`, cổng 4528) hoặc tải file shot lên tay.
 - Extension Chrome (`extension/`) chạy ngầm trên Chrome đã đăng nhập TikTok của người dùng, gửi dữ liệu về `serve.js`.
 
 ## Git

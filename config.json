@@ -184,9 +184,44 @@
   },
   "prompt_video": {
     "ghi_chu": "Dashboard ghép: prompt cảnh + phong_cach + tranh. Mỗi cảnh = 1 clip 5–8s. Cảnh có sản phẩm: image-to-video với ảnh sản phẩm thật (dashboard/img/p/<id>.jpg) làm khung đầu. Chữ, số, logo: thêm trong CapCut. Voice: ElevenLabs riêng — video AI phải im lặng, không nhép môi.",
-    "phong_cach": "Vertical 9:16. Looks like real footage shot on an iPhone by a Vietnamese TikTok creator: natural handheld micro-movement (or tripod when stated), 30fps, real-time speed, true-to-life colors, natural light falloff, realistic skin texture with pores and fine hair, real paper, fabric and wood textures, believable Vietnamese home or street details. One continuous shot, simple physically plausible motion, hands with five fingers moving naturally. Silent clip: no speech, no lip-sync, mouths closed or relaxed, ambient room tone only.",
-    "tranh": "on-screen text, subtitles, captions, watermark, logo, UI, numbers, extra or fused fingers, deformed hands, morphing or melting objects, objects appearing from nowhere, duplicated products, flicker, plastic or waxy skin, airbrushed faces, CGI or 3D render look, cartoon, oversaturated colors, HDR glow, lens flare overload, slow motion unless stated, people talking to camera, gibberish Chinese characters",
+    "phong_cach": "Vertical 9:16. Looks like real footage shot on an iPhone by a Vietnamese TikTok creator: natural handheld micro-movement (or tripod when stated), 30fps, real-time speed, true-to-life colors, natural light falloff, natural but youthful skin, real paper, fabric and wood textures, believable Vietnamese home or street details. One continuous shot, simple physically plausible motion, hands with five fingers moving naturally. HANDS: a young Vietnamese woman in her early 20s, beautiful slim hands, smooth even skin, long slender fingers, glossy nude-pink almond-shaped manicure, one thin gold ring — like a TikTok product-review girl; elegant, slow, simple hand movements. Silent clip: no speech, no lip-sync, mouths closed or relaxed, ambient room tone only.",
+    "tranh": "on-screen text, subtitles, captions, watermark, logo, UI, numbers, old or wrinkled hands, prominent veins, age spots, dry cracked skin, short stubby fingers, chipped nails, extra or fused fingers, deformed hands, morphing or melting objects, objects appearing from nowhere, duplicated products, flicker, plastic or waxy skin, airbrushed faces, CGI or 3D render look, animated or cartoon-style video (printed cartoon designs on the product are fine), oversaturated colors, HDR glow, lens flare overload, slow motion unless stated, people talking to camera, gibberish Chinese characters, complicated hand manipulation, folding paper money",
     "cong_cu": "Kling 2.x / Veo 3 / Hailuo / Runway: chọn 9:16, 5–8s. Veo 3 có âm thanh → tắt hoặc tắt tiếng khi dựng. Image-to-video: tải ảnh sản phẩm làm khung đầu.",
     "voice": "ElevenLabs (Eleven v3 cho tag cảm xúc [warm], [excited]...; hoặc Multilingual v2): ngôn ngữ Vietnamese, Stability 40–50, Similarity 75, Style 20–35, Speaker boost bật. Tốc độ ~4 tiếng/giây; mỗi dòng ứng với khung giây của cảnh. Dấu \"…\" = ngắt nghỉ."
+  },
+  "dang_kich_ban": {
+    "ghi_chu": "Mỗi sản phẩm win viết đủ 6 kịch bản = 6 dạng D1–D6 (cùng khung Mở bài – Thân bài – Kết bài). Đăng lên để xem dạng nào win, rồi nhân bản dạng đó.",
+    "ds": [
+      {
+        "id": "D1",
+        "ten": "Cận tay khoe sản phẩm",
+        "mo_ta": "Quay cận tay cầm, mở, xoè, lật sản phẩm; nhịp chậm, đã mắt."
+      },
+      {
+        "id": "D2",
+        "ten": "Giải đáp thắc mắc",
+        "mo_ta": "Mở bằng một câu hỏi khách hay thắc mắc (nghien_cuu.thac_mac), thân bài thử / trả lời bằng hình."
+      },
+      {
+        "id": "D3",
+        "ten": "Kể chuyện cảm xúc",
+        "mo_ta": "Một câu chuyện nhà mình: kỷ niệm, người thân, xa nhà; sản phẩm là cầu nối."
+      },
+      {
+        "id": "D4",
+        "ten": "Khoảnh khắc gia đình / trò chơi",
+        "mo_ta": "Cả nhà cùng làm một việc ngày Tết: rút, cào, đếm ngược, thi đua; phản ứng vui."
+      },
+      {
+        "id": "D5",
+        "ten": "Trước – sau",
+        "mo_ta": "Cảnh trước (thiếu, nhạt, trống) → cảnh sau khi có sản phẩm."
+      },
+      {
+        "id": "D6",
+        "ten": "Mẹo / liệt kê 3 ý",
+        "mo_ta": "3 cách dùng, 3 chỗ treo, 3 người nên tặng… đánh số rõ ràng."
+      }
+    ]
   }
 }

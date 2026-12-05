@@ -49,3 +49,6 @@ for (const [id, list] of Object.entries(src)) {
 writeJSON(aFile, a);
 console.log(`Prompt cảnh: ${np}`);
 console.log(`Đã gộp ${n} bản xào lại cho ${Object.keys(src).length} video vào ${path.relative(process.cwd(), aFile)}${warn ? ` (${warn} cảnh báo)` : ''}`);
+// Luật kịch bản (nghiên cứu sản phẩm, Mở–Thân–Kết, thiên biến vạn hoá) — chi tiết: node kiem-tra-kich-ban.js <ngày>
+const kt = require('./kiem-tra-kich-ban').kiemTra(a);
+console.log(`Kiểm tra kịch bản: ${kt.loi.length} lỗi, ${kt.canhBao.length} cảnh báo${kt.loi.length ? ` → chạy: node kiem-tra-kich-ban.js ${day}` : ''}`);

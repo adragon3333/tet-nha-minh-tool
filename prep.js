@@ -4,7 +4,8 @@ const path = require('path');
 const { DATA, cfg, readJSON, writeJSON, today, tagVideos, classifyLine } = require('./lib');
 
 const config = cfg();
-const videos = tagVideos(Object.values(readJSON(path.join(DATA, 'videos.json'), {})), config);
+const own = readJSON(path.join(DATA, 'kenh-minh.json'), {});   // video kênh mình không tính vào điểm sản phẩm thị trường
+const videos = tagVideos(Object.values(readJSON(path.join(DATA, 'videos.json'), {})).filter(v => !own[v.id]), config);
 const now = Date.now() / 1000;
 
 const prods = {};
